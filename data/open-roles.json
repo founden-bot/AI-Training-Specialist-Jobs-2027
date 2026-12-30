@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-30T19:07:26.083989+00:00",
-  "refreshed_utc": "2026-12-30 19:08 UTC",
+  "refreshed_utc": "2026-12-30 19:18 UTC",
   "source": "https://aitraining.jobs/open-roles?src=gh-specialists-2027&utm_source=gh-specialists-2027&utm_medium=github-repo&utm_campaign=specialist-openings-2027",
   "total_open": 738,
   "by_discipline": {
@@ -1012,19 +1012,6 @@
       "url": "https://aitraining.jobs/jobs/military-national-security-expert-korean-speaker-645d066e5ece?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
-      "id": "7806c616-b5ae-4ac3-b877-045ff4451dd3",
-      "title": "GPU Kernel and ML Systems Researcher (Research Coding Tasks)",
-      "discipline": "coding",
-      "track": "ml-gpu",
-      "platform": "AfterQuery",
-      "pay": "$50/hr",
-      "pay_hourly_low": 50,
-      "pay_hourly_high": 50,
-      "eligibility": "104 countries excluded",
-      "screening_format": "Screen: interview + skills check",
-      "url": "https://aitraining.jobs/jobs/gpu-kernel-and-ml-systems-researcher-research-coding-tasks-7806c616b5ae?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
-    },
-    {
       "id": "0b66f387-8b20-41d4-80af-0ef0673ed14a",
       "title": "Mechanical / Hardware Design Engineer",
       "discipline": "coding",
@@ -1036,6 +1023,19 @@
       "eligibility": "104 countries excluded",
       "screening_format": "Screen: interview + skills check",
       "url": "https://aitraining.jobs/jobs/mechanical-hardware-design-engineer-0b66f3878b20?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
+    },
+    {
+      "id": "7806c616-b5ae-4ac3-b877-045ff4451dd3",
+      "title": "GPU Kernel and ML Systems Researcher (Research Coding Tasks)",
+      "discipline": "coding",
+      "track": "ml-gpu",
+      "platform": "AfterQuery",
+      "pay": "$50/hr",
+      "pay_hourly_low": 50,
+      "pay_hourly_high": 50,
+      "eligibility": "104 countries excluded",
+      "screening_format": "Screen: interview + skills check",
+      "url": "https://aitraining.jobs/jobs/gpu-kernel-and-ml-systems-researcher-research-coding-tasks-7806c616b5ae?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
       "id": "9ac9c2b6-751a-491a-90f0-9098f7c0210d",
@@ -1181,17 +1181,17 @@
       "url": "https://aitraining.jobs/jobs/networked-systems-researcher-research-coding-tasks-785fbd480bff?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
-      "id": "4d83225b-b0ed-4efa-8200-9b3785731dfe",
-      "title": "Senior Full-Stack Engineer",
+      "id": "ffe75bd9-aa87-4f76-97a0-ff97e9927ce4",
+      "title": "Senior TypeScript Engineer (Codebase Owner)",
       "discipline": "coding",
       "track": "software-swe",
       "platform": "AfterQuery",
-      "pay": "$140/hr",
-      "pay_hourly_low": 140,
-      "pay_hourly_high": 140,
+      "pay": "$75/hr",
+      "pay_hourly_low": 75,
+      "pay_hourly_high": 75,
       "eligibility": "104 countries excluded",
       "screening_format": "Screen: interview + skills check",
-      "url": "https://aitraining.jobs/jobs/senior-full-stack-engineer-4d83225bb0ed?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
+      "url": "https://aitraining.jobs/jobs/senior-typescript-engineer-codebase-owner-ffe75bd9aa87?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
       "id": "cc4f0338-def7-464e-955d-4eb4c7575d9c",
@@ -1207,17 +1207,17 @@
       "url": "https://aitraining.jobs/jobs/senior-software-engineer-llm-evaluation-repository-validation-cc4f0338def7?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
-      "id": "ffe75bd9-aa87-4f76-97a0-ff97e9927ce4",
-      "title": "Senior TypeScript Engineer (Codebase Owner)",
+      "id": "4d83225b-b0ed-4efa-8200-9b3785731dfe",
+      "title": "Senior Full-Stack Engineer",
       "discipline": "coding",
       "track": "software-swe",
       "platform": "AfterQuery",
-      "pay": "$75/hr",
-      "pay_hourly_low": 75,
-      "pay_hourly_high": 75,
+      "pay": "$140/hr",
+      "pay_hourly_low": 140,
+      "pay_hourly_high": 140,
       "eligibility": "104 countries excluded",
       "screening_format": "Screen: interview + skills check",
-      "url": "https://aitraining.jobs/jobs/senior-typescript-engineer-codebase-owner-ffe75bd9aa87?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
+      "url": "https://aitraining.jobs/jobs/senior-full-stack-engineer-4d83225bb0ed?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
       "id": "d416921a-97fa-47a9-bce5-d834df12b8a9",
@@ -2325,19 +2325,6 @@
       "url": "https://aitraining.jobs/jobs/licensed-professional-counselor-expert-0b5e0fd7024f?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "2a5009bf-e78a-45d1-b6a8-da702a3e950a",
-      "title": "Hospitalist Physician",
-      "discipline": "medicine-clinical",
-      "track": "medicine-clinical",
-      "platform": "micro1",
-      "pay": "$100\u2013$120/hr",
-      "pay_hourly_low": 100,
-      "pay_hourly_high": 120,
-      "eligibility": "21 countries excluded",
-      "screening_format": "Screen: The Zara AI interview",
-      "url": "https://aitraining.jobs/jobs/hospitalist-physician-2a5009bfe78a?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "c581a87f-5b5f-4892-bf21-bc4aa896abc8",
       "title": "Licensed Clinical Psychologist",
       "discipline": "medicine-clinical",
@@ -2349,6 +2336,19 @@
       "eligibility": "Only in the United States",
       "screening_format": "Screen: AI interview",
       "url": "https://aitraining.jobs/jobs/licensed-clinical-psychologist-c581a87f5b5f?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "2a5009bf-e78a-45d1-b6a8-da702a3e950a",
+      "title": "Hospitalist Physician",
+      "discipline": "medicine-clinical",
+      "track": "medicine-clinical",
+      "platform": "micro1",
+      "pay": "$100\u2013$120/hr",
+      "pay_hourly_low": 100,
+      "pay_hourly_high": 120,
+      "eligibility": "21 countries excluded",
+      "screening_format": "Screen: The Zara AI interview",
+      "url": "https://aitraining.jobs/jobs/hospitalist-physician-2a5009bfe78a?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "0c4cc20e-01dc-4f19-8c51-b25e26d67589",
@@ -2585,17 +2585,17 @@
       "url": "https://aitraining.jobs/jobs/nurse-practitioner-expert-e95064bde4c7?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "562401cd-d12d-444d-94be-862d8e6cd077",
-      "title": "Radiologist",
+      "id": "c3f992d4-41af-42b0-82c2-a9002196e43c",
+      "title": "Clinical Psychologist",
       "discipline": "medicine-clinical",
       "track": "medicine-clinical",
       "platform": "micro1",
-      "pay": "$50\u2013$90/hr",
+      "pay": "$50\u2013$70/hr",
       "pay_hourly_low": 50,
-      "pay_hourly_high": 90,
-      "eligibility": "21 countries excluded",
+      "pay_hourly_high": 70,
+      "eligibility": "Only in the United States",
       "screening_format": "Screen: The Zara AI interview",
-      "url": "https://aitraining.jobs/jobs/radiologist-562401cdd12d?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+      "url": "https://aitraining.jobs/jobs/clinical-psychologist-c3f992d441af?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "3d2e44fb-7000-406b-aeb3-7bfb87c7523f",
@@ -2611,17 +2611,17 @@
       "url": "https://aitraining.jobs/jobs/case-manager-expert-3d2e44fb7000?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "c3f992d4-41af-42b0-82c2-a9002196e43c",
-      "title": "Clinical Psychologist",
+      "id": "562401cd-d12d-444d-94be-862d8e6cd077",
+      "title": "Radiologist",
       "discipline": "medicine-clinical",
       "track": "medicine-clinical",
       "platform": "micro1",
-      "pay": "$50\u2013$70/hr",
+      "pay": "$50\u2013$90/hr",
       "pay_hourly_low": 50,
-      "pay_hourly_high": 70,
-      "eligibility": "Only in the United States",
+      "pay_hourly_high": 90,
+      "eligibility": "21 countries excluded",
       "screening_format": "Screen: The Zara AI interview",
-      "url": "https://aitraining.jobs/jobs/clinical-psychologist-c3f992d441af?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+      "url": "https://aitraining.jobs/jobs/radiologist-562401cdd12d?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "467e3573-9ac0-4d1b-8f89-40c831bfb275",
@@ -2910,19 +2910,6 @@
       "url": "https://aitraining.jobs/jobs/internal-medicine-physician-f1862709ce35?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "ab15ca6c-d660-4f90-a1c4-10b2e3af1482",
-      "title": "Otolaryngologist (ENT Physician)",
-      "discipline": "medicine-clinical",
-      "track": "medicine-clinical",
-      "platform": "micro1",
-      "pay": null,
-      "pay_hourly_low": null,
-      "pay_hourly_high": null,
-      "eligibility": "21 countries excluded",
-      "screening_format": "Screen: The Zara AI interview",
-      "url": "https://aitraining.jobs/jobs/otolaryngologist-ent-physician-ab15ca6cd660?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "f1e5286d-8abb-4780-a3d6-165cfd3fcc85",
       "title": "General Physician",
       "discipline": "medicine-clinical",
@@ -2934,6 +2921,19 @@
       "eligibility": "Only in the United States",
       "screening_format": "Screen: The Zara AI interview",
       "url": "https://aitraining.jobs/jobs/general-physician-f1e5286d8abb?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "ab15ca6c-d660-4f90-a1c4-10b2e3af1482",
+      "title": "Otolaryngologist (ENT Physician)",
+      "discipline": "medicine-clinical",
+      "track": "medicine-clinical",
+      "platform": "micro1",
+      "pay": null,
+      "pay_hourly_low": null,
+      "pay_hourly_high": null,
+      "eligibility": "21 countries excluded",
+      "screening_format": "Screen: The Zara AI interview",
+      "url": "https://aitraining.jobs/jobs/otolaryngologist-ent-physician-ab15ca6cd660?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "72eb3b2a-4e1f-413f-81a3-324e9487f522",
@@ -3170,19 +3170,6 @@
       "url": "https://aitraining.jobs/jobs/nurse-practitioner-physician-assistant-96068344532e?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "3adce0da-dd05-4530-b838-afc1f7626639",
-      "title": "Medical Expert \u2013 Dermatology",
-      "discipline": "medicine-clinical",
-      "track": "medicine-clinical",
-      "platform": "Turing",
-      "pay": null,
-      "pay_hourly_low": null,
-      "pay_hourly_high": null,
-      "eligibility": "Only in India",
-      "screening_format": "Screen: AI interview",
-      "url": "https://aitraining.jobs/jobs/medical-expert-dermatology-3adce0dadd05?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "497dc2b7-9d6d-49dc-9b15-dd1b06fdc503",
       "title": "Pathologist",
       "discipline": "medicine-clinical",
@@ -3194,6 +3181,19 @@
       "eligibility": "21 countries excluded",
       "screening_format": "Screen: The Zara AI interview",
       "url": "https://aitraining.jobs/jobs/pathologist-497dc2b79d6d?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "3adce0da-dd05-4530-b838-afc1f7626639",
+      "title": "Medical Expert \u2013 Dermatology",
+      "discipline": "medicine-clinical",
+      "track": "medicine-clinical",
+      "platform": "Turing",
+      "pay": null,
+      "pay_hourly_low": null,
+      "pay_hourly_high": null,
+      "eligibility": "Only in India",
+      "screening_format": "Screen: AI interview",
+      "url": "https://aitraining.jobs/jobs/medical-expert-dermatology-3adce0dadd05?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "c57b0fd6-b885-4dab-9645-434b061af957",
@@ -3625,17 +3625,17 @@
       "url": "https://aitraining.jobs/jobs/accounting-professionals-evaluate-ai-generated-financial-work-f985f870d6e0?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "0ae76077-ef85-4fa8-bed1-11d76ed8c89b",
-      "title": "Audit and Controls Reviewer",
+      "id": "93eff4c1-537d-4b6d-a621-b646372fe9de",
+      "title": "Corporate Finance & Financial Modeling Expert",
       "discipline": "finance-accounting",
       "track": "finance-accounting",
       "platform": "micro1",
-      "pay": "$30\u2013$90/hr",
-      "pay_hourly_low": 30,
-      "pay_hourly_high": 90,
+      "pay": "$60\u2013$120/hr",
+      "pay_hourly_low": 60,
+      "pay_hourly_high": 120,
       "eligibility": "21 countries excluded",
       "screening_format": "Screen: The Zara AI interview",
-      "url": "https://aitraining.jobs/jobs/audit-and-controls-reviewer-0ae76077ef85?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+      "url": "https://aitraining.jobs/jobs/corporate-finance-financial-modeling-expert-93eff4c1537d?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "470e8ae8-18f4-4a3d-8cb7-4af029c6825c",
@@ -3742,17 +3742,17 @@
       "url": "https://aitraining.jobs/jobs/finance-experts-develop-investment-scenarios-for-ai-training-e0c49bcb33e5?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "93eff4c1-537d-4b6d-a621-b646372fe9de",
-      "title": "Corporate Finance & Financial Modeling Expert",
+      "id": "0ae76077-ef85-4fa8-bed1-11d76ed8c89b",
+      "title": "Audit and Controls Reviewer",
       "discipline": "finance-accounting",
       "track": "finance-accounting",
       "platform": "micro1",
-      "pay": "$60\u2013$120/hr",
-      "pay_hourly_low": 60,
-      "pay_hourly_high": 120,
+      "pay": "$30\u2013$90/hr",
+      "pay_hourly_low": 30,
+      "pay_hourly_high": 90,
       "eligibility": "21 countries excluded",
       "screening_format": "Screen: The Zara AI interview",
-      "url": "https://aitraining.jobs/jobs/corporate-finance-financial-modeling-expert-93eff4c1537d?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+      "url": "https://aitraining.jobs/jobs/audit-and-controls-reviewer-0ae76077ef85?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "54d85d3b-8b15-4554-82ae-f0a284dcbcd4",
@@ -3820,6 +3820,19 @@
       "url": "https://aitraining.jobs/jobs/corporate-finance-and-fp-a-analyst-1b884091cef4?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
+      "id": "6c8d4846-3b3e-4e84-990f-811c806e6302",
+      "title": "Fund Accountant Expert (Private Equity, Hedge Funds, Fund Administration)",
+      "discipline": "finance-accounting",
+      "track": "finance-accounting",
+      "platform": "AfterQuery",
+      "pay": "$115/hr",
+      "pay_hourly_low": 115,
+      "pay_hourly_high": 115,
+      "eligibility": "Open in 30 countries",
+      "screening_format": "Screen: interview + skills check",
+      "url": "https://aitraining.jobs/jobs/fund-accountant-expert-private-equity-hedge-funds-fund-administration-6c8d48463b3e?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
       "id": "194e116a-2bdb-4f50-8038-d6f8af73b3f0",
       "title": "Investment Banking / Private Equity Expert",
       "discipline": "finance-accounting",
@@ -3831,19 +3844,6 @@
       "eligibility": "104 countries excluded",
       "screening_format": "Screen: interview + skills check",
       "url": "https://aitraining.jobs/jobs/investment-banking-private-equity-expert-194e116a2bdb?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
-      "id": "e0311724-a008-4e92-9e23-fb09121f5cd5",
-      "title": "Finance and Operations Leaders: Interview on Reconciliation Infrastructure",
-      "discipline": "finance-accounting",
-      "track": "finance-accounting",
-      "platform": "Terac",
-      "pay": null,
-      "pay_hourly_low": null,
-      "pay_hourly_high": null,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: AI interview",
-      "url": "https://aitraining.jobs/jobs/finance-and-operations-leaders-interview-on-reconciliation-infrastructure-e0311724a008?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "17513bde-fa38-4b8a-b783-64af4eceab11",
@@ -3859,17 +3859,17 @@
       "url": "https://aitraining.jobs/jobs/finance-expert-ai-trainer-17513bdefa38?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "6c8d4846-3b3e-4e84-990f-811c806e6302",
-      "title": "Fund Accountant Expert (Private Equity, Hedge Funds, Fund Administration)",
+      "id": "119657ed-87a9-4217-b511-b3ddaaf2defc",
+      "title": "Customer Service Specialist (Finance & Insurance)",
       "discipline": "finance-accounting",
       "track": "finance-accounting",
-      "platform": "AfterQuery",
-      "pay": "$115/hr",
-      "pay_hourly_low": 115,
-      "pay_hourly_high": 115,
-      "eligibility": "Open in 30 countries",
-      "screening_format": "Screen: interview + skills check",
-      "url": "https://aitraining.jobs/jobs/fund-accountant-expert-private-equity-hedge-funds-fund-administration-6c8d48463b3e?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+      "platform": "Turing",
+      "pay": null,
+      "pay_hourly_low": null,
+      "pay_hourly_high": null,
+      "eligibility": "Only in the United States",
+      "screening_format": "Screen: AI interview",
+      "url": "https://aitraining.jobs/jobs/customer-service-specialist-finance-insurance-119657ed87a9?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "d575647a-088b-4161-a630-d6e1b7460cef",
@@ -3885,17 +3885,17 @@
       "url": "https://aitraining.jobs/jobs/finance-expert-regulatory-compliance-d575647a088b?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "119657ed-87a9-4217-b511-b3ddaaf2defc",
-      "title": "Customer Service Specialist (Finance & Insurance)",
+      "id": "e0311724-a008-4e92-9e23-fb09121f5cd5",
+      "title": "Finance and Operations Leaders: Interview on Reconciliation Infrastructure",
       "discipline": "finance-accounting",
       "track": "finance-accounting",
-      "platform": "Turing",
+      "platform": "Terac",
       "pay": null,
       "pay_hourly_low": null,
       "pay_hourly_high": null,
-      "eligibility": "Only in the United States",
+      "eligibility": "Says open worldwide",
       "screening_format": "Screen: AI interview",
-      "url": "https://aitraining.jobs/jobs/customer-service-specialist-finance-insurance-119657ed87a9?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+      "url": "https://aitraining.jobs/jobs/finance-and-operations-leaders-interview-on-reconciliation-infrastructure-e0311724a008?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "6385204b-4df2-41b9-a7bd-4ca22280dca1",
@@ -4093,19 +4093,6 @@
       "url": "https://aitraining.jobs/jobs/equity-credit-research-expert-eb1af03a5455?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "e0e5dad0-ad80-46f2-866a-50bbf83d532b",
-      "title": "QuickBooks AI Trainer",
-      "discipline": "finance-accounting",
-      "track": "finance-accounting",
-      "platform": "Applied Work",
-      "pay": null,
-      "pay_hourly_low": null,
-      "pay_hourly_high": null,
-      "eligibility": "Only in the United States",
-      "screening_format": "Screen: Program vetting and calibration",
-      "url": "https://aitraining.jobs/jobs/quickbooks-ai-trainer-e0e5dad0ad80?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "7c9ab532-86ff-4bee-9829-97b8e6a9d9af",
       "title": "Staff & Senior Accountant Expert (Month End Close & Reconciliations)",
       "discipline": "finance-accounting",
@@ -4117,6 +4104,19 @@
       "eligibility": "Open in 30 countries",
       "screening_format": "Screen: interview + skills check",
       "url": "https://aitraining.jobs/jobs/staff-senior-accountant-expert-month-end-close-reconciliations-7c9ab53286ff?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "e0e5dad0-ad80-46f2-866a-50bbf83d532b",
+      "title": "QuickBooks AI Trainer",
+      "discipline": "finance-accounting",
+      "track": "finance-accounting",
+      "platform": "Applied Work",
+      "pay": null,
+      "pay_hourly_low": null,
+      "pay_hourly_high": null,
+      "eligibility": "Only in the United States",
+      "screening_format": "Screen: Program vetting and calibration",
+      "url": "https://aitraining.jobs/jobs/quickbooks-ai-trainer-e0e5dad0ad80?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "3e744a99-96fc-4bea-af01-7527d2061274",
@@ -4717,19 +4717,6 @@
       "url": "https://aitraining.jobs/jobs/audit-and-assurance-expert-ai-evaluation-16f56d709565?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "be50594c-ff70-4495-b319-57108d783c86",
-      "title": "Financial Consulting Expert",
-      "discipline": "finance-accounting",
-      "track": "finance-accounting",
-      "platform": "Turing",
-      "pay": "$100+/hr",
-      "pay_hourly_low": 100,
-      "pay_hourly_high": 100,
-      "eligibility": "Only in the United States",
-      "screening_format": "Screen: AI interview",
-      "url": "https://aitraining.jobs/jobs/financial-consulting-expert-be50594cff70?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "f996908d-5220-454e-8e47-95396df78cd9",
       "title": "Senior Marine Cargo and Draft Surveyor",
       "discipline": "finance-accounting",
@@ -4741,6 +4728,19 @@
       "eligibility": "21 countries excluded",
       "screening_format": "Screen: The Zara AI interview",
       "url": "https://aitraining.jobs/jobs/senior-marine-cargo-and-draft-surveyor-f996908d5220?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "be50594c-ff70-4495-b319-57108d783c86",
+      "title": "Financial Consulting Expert",
+      "discipline": "finance-accounting",
+      "track": "finance-accounting",
+      "platform": "Turing",
+      "pay": "$100+/hr",
+      "pay_hourly_low": 100,
+      "pay_hourly_high": 100,
+      "eligibility": "Only in the United States",
+      "screening_format": "Screen: AI interview",
+      "url": "https://aitraining.jobs/jobs/financial-consulting-expert-be50594cff70?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "4c50717f-990b-4b94-97f4-800e45bc173f",
@@ -5614,19 +5614,6 @@
       "url": "https://aitraining.jobs/jobs/legal-expert-bankruptcy-law-25941ce664de?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "5b754d0e-8693-456b-8314-d8d914693249",
-      "title": "Lawyer",
-      "discipline": "law-legal",
-      "track": "law-legal",
-      "platform": "micro1",
-      "pay": "$90\u2013$130/hr",
-      "pay_hourly_low": 90,
-      "pay_hourly_high": 130,
-      "eligibility": "Only in the United States",
-      "screening_format": "Screen: The Zara AI interview",
-      "url": "https://aitraining.jobs/jobs/lawyer-5b754d0e8693?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "e83bcd17-f1fb-42fe-a58d-e4ce1065eee1",
       "title": "Paralegal and Law School Students",
       "discipline": "law-legal",
@@ -5638,6 +5625,19 @@
       "eligibility": "21 countries excluded",
       "screening_format": "Screen: The Zara AI interview",
       "url": "https://aitraining.jobs/jobs/paralegal-and-law-school-students-e83bcd17f1fb?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "5b754d0e-8693-456b-8314-d8d914693249",
+      "title": "Lawyer",
+      "discipline": "law-legal",
+      "track": "law-legal",
+      "platform": "micro1",
+      "pay": "$90\u2013$130/hr",
+      "pay_hourly_low": 90,
+      "pay_hourly_high": 130,
+      "eligibility": "Only in the United States",
+      "screening_format": "Screen: The Zara AI interview",
+      "url": "https://aitraining.jobs/jobs/lawyer-5b754d0e8693?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "fe4702ef-679c-4a41-8bec-023f4ac60ae9",
@@ -6199,19 +6199,6 @@
       "url": "https://aitraining.jobs/jobs/legal-expert-military-law-41b066fec8a3?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "f640e970-5784-4fba-b0c7-9564351509ba",
-      "title": "Legal Expert (Emerging Company & Venture Capital)",
-      "discipline": "law-legal",
-      "track": "law-legal",
-      "platform": "micro1",
-      "pay": "$80\u2013$180/hr",
-      "pay_hourly_low": 80,
-      "pay_hourly_high": 180,
-      "eligibility": "Only in Canada, the United States",
-      "screening_format": "Screen: The Zara AI interview",
-      "url": "https://aitraining.jobs/jobs/legal-expert-emerging-company-venture-capital-f640e9705784?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "fe6d2c4a-eed5-4494-bd8c-14abda8fb94a",
       "title": "Tax Attorney Expert",
       "discipline": "law-legal",
@@ -6223,6 +6210,19 @@
       "eligibility": "104 countries excluded",
       "screening_format": "Screen: interview + skills check",
       "url": "https://aitraining.jobs/jobs/tax-attorney-expert-fe6d2c4aeed5?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "f640e970-5784-4fba-b0c7-9564351509ba",
+      "title": "Legal Expert (Emerging Company & Venture Capital)",
+      "discipline": "law-legal",
+      "track": "law-legal",
+      "platform": "micro1",
+      "pay": "$80\u2013$180/hr",
+      "pay_hourly_low": 80,
+      "pay_hourly_high": 180,
+      "eligibility": "Only in Canada, the United States",
+      "screening_format": "Screen: The Zara AI interview",
+      "url": "https://aitraining.jobs/jobs/legal-expert-emerging-company-venture-capital-f640e9705784?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "34957424-1208-4d47-b07b-8d719c715657",
@@ -6277,19 +6277,6 @@
       "url": "https://aitraining.jobs/jobs/transactional-attorney-c29380c67582?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "65b4378a-791b-4135-9a66-e1c8a84a9b64",
-      "title": "Tax Practitioner, Federal Individual Income Tax (CPA/EA/Tax Attorney)",
-      "discipline": "law-legal",
-      "track": "law-legal",
-      "platform": "micro1",
-      "pay": "$30\u2013$70/hr",
-      "pay_hourly_low": 30,
-      "pay_hourly_high": 70,
-      "eligibility": "Only in India, the United States",
-      "screening_format": "Screen: The Zara AI interview",
-      "url": "https://aitraining.jobs/jobs/tax-practitioner-federal-individual-income-tax-cpa-ea-tax-attorney-65b4378a791b?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "3a2d8d8d-7bb5-4ff6-b640-30de202f2ecb",
       "title": "Attorney",
       "discipline": "law-legal",
@@ -6301,6 +6288,19 @@
       "eligibility": "Only in the United States",
       "screening_format": "Screen: The Zara AI interview",
       "url": "https://aitraining.jobs/jobs/attorney-3a2d8d8d7bb5?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "65b4378a-791b-4135-9a66-e1c8a84a9b64",
+      "title": "Tax Practitioner, Federal Individual Income Tax (CPA/EA/Tax Attorney)",
+      "discipline": "law-legal",
+      "track": "law-legal",
+      "platform": "micro1",
+      "pay": "$30\u2013$70/hr",
+      "pay_hourly_low": 30,
+      "pay_hourly_high": 70,
+      "eligibility": "Only in India, the United States",
+      "screening_format": "Screen: The Zara AI interview",
+      "url": "https://aitraining.jobs/jobs/tax-practitioner-federal-individual-income-tax-cpa-ea-tax-attorney-65b4378a791b?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "1638713f-788e-4dcd-affc-1bae118c7447",
@@ -6563,19 +6563,6 @@
       "url": "https://aitraining.jobs/jobs/research-mathematician-paper-writing-peer-review-8466fcd812d9?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "211a07cd-8844-4414-b2a5-3efd63191340",
-      "title": "Math Expert, Model Evaluation",
-      "discipline": "stem-phd",
-      "track": "stem-phd",
-      "platform": "Applied Work",
-      "pay": null,
-      "pay_hourly_low": null,
-      "pay_hourly_high": null,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: Program vetting and calibration",
-      "url": "https://aitraining.jobs/jobs/math-expert-model-evaluation-211a07cd8844?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "3559c73e-9cac-4125-aa3c-b8c9f83e256c",
       "title": "Chemistry Expert (PhD/Master's)",
       "discipline": "stem-phd",
@@ -6587,6 +6574,19 @@
       "eligibility": "30 countries excluded",
       "screening_format": "Screen: AI interview",
       "url": "https://aitraining.jobs/jobs/chemistry-expert-phd-master-s-3559c73e9cac?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "211a07cd-8844-4414-b2a5-3efd63191340",
+      "title": "Math Expert, Model Evaluation",
+      "discipline": "stem-phd",
+      "track": "stem-phd",
+      "platform": "Applied Work",
+      "pay": null,
+      "pay_hourly_low": null,
+      "pay_hourly_high": null,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: Program vetting and calibration",
+      "url": "https://aitraining.jobs/jobs/math-expert-model-evaluation-211a07cd8844?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "d85f09d8-0955-469a-9120-5905e74a0706",
@@ -7109,19 +7109,6 @@
       "url": "https://aitraining.jobs/jobs/earth-ocean-climate-science-researcher-task-author-b290e576faf5?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "d8ece11c-4e39-4ee1-b167-c9581ecf3920",
-      "title": "Process & Chemical Plant Engineer",
-      "discipline": "stem-phd",
-      "track": "stem-phd",
-      "platform": "AfterQuery",
-      "pay": "$50/hr",
-      "pay_hourly_low": 50,
-      "pay_hourly_high": 50,
-      "eligibility": "104 countries excluded",
-      "screening_format": "Screen: interview + skills check",
-      "url": "https://aitraining.jobs/jobs/process-chemical-plant-engineer-d8ece11c4e39?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "76fee7e7-1656-41a5-8adb-f94f3417ea24",
       "title": "Mathematics Teacher Expert",
       "discipline": "stem-phd",
@@ -7133,6 +7120,19 @@
       "eligibility": "104 countries excluded",
       "screening_format": "Screen: interview + skills check",
       "url": "https://aitraining.jobs/jobs/mathematics-teacher-expert-76fee7e71656?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "d8ece11c-4e39-4ee1-b167-c9581ecf3920",
+      "title": "Process & Chemical Plant Engineer",
+      "discipline": "stem-phd",
+      "track": "stem-phd",
+      "platform": "AfterQuery",
+      "pay": "$50/hr",
+      "pay_hourly_low": 50,
+      "pay_hourly_high": 50,
+      "eligibility": "104 countries excluded",
+      "screening_format": "Screen: interview + skills check",
+      "url": "https://aitraining.jobs/jobs/process-chemical-plant-engineer-d8ece11c4e39?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "07d728c4-1c58-46b8-bdc9-96ee3d0cda86",
@@ -7148,19 +7148,6 @@
       "url": "https://aitraining.jobs/jobs/electrical-engineering-expert-ai-trainer-07d728c41c58?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "26f31822-757b-4a7c-ab21-3163024bf844",
-      "title": "Physics Expert (PhD/Master's)",
-      "discipline": "stem-phd",
-      "track": "stem-phd",
-      "platform": "Turing",
-      "pay": null,
-      "pay_hourly_low": null,
-      "pay_hourly_high": null,
-      "eligibility": "30 countries excluded",
-      "screening_format": "Screen: AI interview",
-      "url": "https://aitraining.jobs/jobs/physics-expert-phd-master-s-26f31822757b?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "18cebc98-047f-4818-aae3-8d386584c9b7",
       "title": "Materials Science Expert",
       "discipline": "stem-phd",
@@ -7172,6 +7159,19 @@
       "eligibility": "21 countries excluded",
       "screening_format": "Screen: The Zara AI interview",
       "url": "https://aitraining.jobs/jobs/materials-science-expert-18cebc98047f?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "26f31822-757b-4a7c-ab21-3163024bf844",
+      "title": "Physics Expert (PhD/Master's)",
+      "discipline": "stem-phd",
+      "track": "stem-phd",
+      "platform": "Turing",
+      "pay": null,
+      "pay_hourly_low": null,
+      "pay_hourly_high": null,
+      "eligibility": "30 countries excluded",
+      "screening_format": "Screen: AI interview",
+      "url": "https://aitraining.jobs/jobs/physics-expert-phd-master-s-26f31822757b?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "a673b66a-64eb-4f5b-94bf-d301f74f4671",
@@ -7733,19 +7733,6 @@
       "url": "https://aitraining.jobs/jobs/research-physicist-theoretical-computational-or-mathematical-9867a31a715d?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "b1874281-ec62-43ca-ba18-8924fc7cdf09",
-      "title": "Computational Mathematician (Lean 4)",
-      "discipline": "stem-phd",
-      "track": "stem-phd",
-      "platform": "micro1",
-      "pay": "$60\u2013$120/hr",
-      "pay_hourly_low": 60,
-      "pay_hourly_high": 120,
-      "eligibility": "21 countries excluded",
-      "screening_format": "Screen: The Zara AI interview",
-      "url": "https://aitraining.jobs/jobs/computational-mathematician-lean-4-b1874281ec62?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "6d4cb021-fed2-4024-94d1-e3ac774d3b53",
       "title": "Structural Engineer Expert",
       "discipline": "stem-phd",
@@ -7757,6 +7744,19 @@
       "eligibility": "104 countries excluded",
       "screening_format": "Screen: interview + skills check",
       "url": "https://aitraining.jobs/jobs/structural-engineer-expert-6d4cb021fed2?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "88f2e03b-91b1-4155-a65c-6cf8a8d2fbe8",
+      "title": "Pharmacovigilance Expert",
+      "discipline": "stem-phd",
+      "track": "stem-phd",
+      "platform": "micro1",
+      "pay": "$50\u2013$80/hr",
+      "pay_hourly_low": 50,
+      "pay_hourly_high": 80,
+      "eligibility": "21 countries excluded",
+      "screening_format": "Screen: The Zara AI interview",
+      "url": "https://aitraining.jobs/jobs/pharmacovigilance-expert-88f2e03b91b1?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "18a3607f-5140-4cfd-8e87-1df8dc521689",
@@ -7772,17 +7772,17 @@
       "url": "https://aitraining.jobs/jobs/mechanical-engineering-specialist-18a3607f5140?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "88f2e03b-91b1-4155-a65c-6cf8a8d2fbe8",
-      "title": "Pharmacovigilance Expert",
+      "id": "b1874281-ec62-43ca-ba18-8924fc7cdf09",
+      "title": "Computational Mathematician (Lean 4)",
       "discipline": "stem-phd",
       "track": "stem-phd",
       "platform": "micro1",
-      "pay": "$50\u2013$80/hr",
-      "pay_hourly_low": 50,
-      "pay_hourly_high": 80,
+      "pay": "$60\u2013$120/hr",
+      "pay_hourly_low": 60,
+      "pay_hourly_high": 120,
       "eligibility": "21 countries excluded",
       "screening_format": "Screen: The Zara AI interview",
-      "url": "https://aitraining.jobs/jobs/pharmacovigilance-expert-88f2e03b91b1?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+      "url": "https://aitraining.jobs/jobs/computational-mathematician-lean-4-b1874281ec62?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "d3ba6798-2ec9-467f-8915-83deee346e47",
@@ -7837,19 +7837,6 @@
       "url": "https://aitraining.jobs/jobs/optics-and-photonics-specialist-c8ba6038ca46?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "69149412-78f9-4e4c-b10c-63219d4d7aff",
-      "title": "Chemist & Chemical Engineer",
-      "discipline": "stem-phd",
-      "track": "stem-phd",
-      "platform": "AfterQuery",
-      "pay": "$75/hr",
-      "pay_hourly_low": 75,
-      "pay_hourly_high": 75,
-      "eligibility": "104 countries excluded",
-      "screening_format": "Screen: interview + skills check",
-      "url": "https://aitraining.jobs/jobs/chemist-chemical-engineer-6914941278f9?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "e1065951-3143-4d17-b9d8-73bd5756529b",
       "title": "Hardware Expert",
       "discipline": "stem-phd",
@@ -7861,6 +7848,19 @@
       "eligibility": "21 countries excluded",
       "screening_format": "Screen: The Zara AI interview",
       "url": "https://aitraining.jobs/jobs/hardware-expert-e10659513143?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "69149412-78f9-4e4c-b10c-63219d4d7aff",
+      "title": "Chemist & Chemical Engineer",
+      "discipline": "stem-phd",
+      "track": "stem-phd",
+      "platform": "AfterQuery",
+      "pay": "$75/hr",
+      "pay_hourly_low": 75,
+      "pay_hourly_high": 75,
+      "eligibility": "104 countries excluded",
+      "screening_format": "Screen: interview + skills check",
+      "url": "https://aitraining.jobs/jobs/chemist-chemical-engineer-6914941278f9?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "9a271f8e-3677-4673-8528-df282accfbf0",
@@ -8162,19 +8162,6 @@
       "url": "https://aitraining.jobs/jobs/materials-characterisation-scientist-a058d8a8371e?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "28b56872-29c7-428f-b32c-04aa4161afc3",
-      "title": "Mechanical Design Engineer \u2014 Aerospace CNC Parts",
-      "discipline": "stem-phd",
-      "track": "stem-phd",
-      "platform": "micro1",
-      "pay": "$90\u2013$155/hr",
-      "pay_hourly_low": 90,
-      "pay_hourly_high": 155,
-      "eligibility": "21 countries excluded",
-      "screening_format": "Screen: The Zara AI interview",
-      "url": "https://aitraining.jobs/jobs/mechanical-design-engineer-aerospace-cnc-parts-28b5687229c7?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "820f8fec-638a-496a-b0a2-10d524f9ef68",
       "title": "Military Intelligence Expert - Polish Speaking",
       "discipline": "stem-phd",
@@ -8186,6 +8173,19 @@
       "eligibility": "21 countries excluded",
       "screening_format": "Screen: The Zara AI interview",
       "url": "https://aitraining.jobs/jobs/military-intelligence-expert-polish-speaking-820f8fec638a?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "28b56872-29c7-428f-b32c-04aa4161afc3",
+      "title": "Mechanical Design Engineer \u2014 Aerospace CNC Parts",
+      "discipline": "stem-phd",
+      "track": "stem-phd",
+      "platform": "micro1",
+      "pay": "$90\u2013$155/hr",
+      "pay_hourly_low": 90,
+      "pay_hourly_high": 155,
+      "eligibility": "21 countries excluded",
+      "screening_format": "Screen: The Zara AI interview",
+      "url": "https://aitraining.jobs/jobs/mechanical-design-engineer-aerospace-cnc-parts-28b5687229c7?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "a00763fe-fe0a-4283-8c32-a70f8f83a8a5",
@@ -8370,19 +8370,6 @@
       "url": "https://aitraining.jobs/jobs/sensors-electronics-and-communications-sme-da82cc2985ea?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "a512a7c9-18c9-49b9-9f1f-c499bff2af0f",
-      "title": "Senior Mechanical Design Engineer, Humanoid, Industrial & Home Robotics (Machined Components)",
-      "discipline": "stem-phd",
-      "track": "stem-phd",
-      "platform": "micro1",
-      "pay": "$100\u2013$200/hr",
-      "pay_hourly_low": 100,
-      "pay_hourly_high": 200,
-      "eligibility": "48 countries excluded",
-      "screening_format": "Screen: The Zara AI interview",
-      "url": "https://aitraining.jobs/jobs/senior-mechanical-design-engineer-humanoid-industrial-home-robotics-machined-a512a7c918c9?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "74584e70-efbf-42ee-8ccd-ee47c294be74",
       "title": "Senior Protection Engineer (Medium Voltage / Utility Distribution)",
       "discipline": "stem-phd",
@@ -8394,6 +8381,19 @@
       "eligibility": "21 countries excluded",
       "screening_format": "Screen: The Zara AI interview",
       "url": "https://aitraining.jobs/jobs/senior-protection-engineer-medium-voltage-utility-distribution-74584e70efbf?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "a512a7c9-18c9-49b9-9f1f-c499bff2af0f",
+      "title": "Senior Mechanical Design Engineer, Humanoid, Industrial & Home Robotics (Machined Components)",
+      "discipline": "stem-phd",
+      "track": "stem-phd",
+      "platform": "micro1",
+      "pay": "$100\u2013$200/hr",
+      "pay_hourly_low": 100,
+      "pay_hourly_high": 200,
+      "eligibility": "48 countries excluded",
+      "screening_format": "Screen: The Zara AI interview",
+      "url": "https://aitraining.jobs/jobs/senior-mechanical-design-engineer-humanoid-industrial-home-robotics-machined-a512a7c918c9?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "c105d93e-285c-46c4-9e1f-cf9cd7e0a4aa",
@@ -8472,6 +8472,19 @@
       "eligibility": "30 countries excluded",
       "screening_format": "Screen: AI interview",
       "url": "https://aitraining.jobs/jobs/agentic-life-science-expert-8781411af6ae?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "d16aee2b-3ade-482d-99f5-e3bfd98ece07",
+      "title": "Manufacturing Specialist (Fusion360 CAM)",
+      "discipline": "stem-phd",
+      "track": "stem-phd",
+      "platform": "micro1",
+      "pay": "$60\u2013$100/hr",
+      "pay_hourly_low": 60,
+      "pay_hourly_high": 100,
+      "eligibility": "21 countries excluded",
+      "screening_format": "Screen: The Zara AI interview",
+      "url": "https://aitraining.jobs/jobs/manufacturing-specialist-fusion360-cam-d16aee2b3ade?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "ea6512c7-f924-4385-8a4c-496cea2a0037",
@@ -8693,19 +8706,6 @@
       "eligibility": "21 countries excluded",
       "screening_format": "Screen: The Zara AI interview",
       "url": "https://aitraining.jobs/jobs/military-operations-ihl-expert-d900227f405a?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
-      "id": "d16aee2b-3ade-482d-99f5-e3bfd98ece07",
-      "title": "Manufacturing Specialist (Fusion360 CAM)",
-      "discipline": "stem-phd",
-      "track": "stem-phd",
-      "platform": "micro1",
-      "pay": "$60\u2013$100/hr",
-      "pay_hourly_low": 60,
-      "pay_hourly_high": 100,
-      "eligibility": "21 countries excluded",
-      "screening_format": "Screen: The Zara AI interview",
-      "url": "https://aitraining.jobs/jobs/manufacturing-specialist-fusion360-cam-d16aee2b3ade?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "a039da39-8c28-4a2e-8fdc-75be5d03954c",
@@ -9163,19 +9163,6 @@
       "url": "https://aitraining.jobs/jobs/ai-quality-analyst-personalization-russian-4f88d5ee6e12?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "bef8fc84-a00f-4560-a45f-58a30ebe68e0",
-      "title": "Computational Linguist (Korean) - AI Training",
-      "discipline": "bilingual-tier1",
-      "track": "bilingual-tier1",
-      "platform": "Braintrust",
-      "pay": "$50\u2013$90/hr",
-      "pay_hourly_low": 50,
-      "pay_hourly_high": 90,
-      "eligibility": "Open in 50 countries",
-      "screening_format": "Screen: interview + skills check",
-      "url": "https://aitraining.jobs/jobs/computational-linguist-korean-ai-training-bef8fc84a00f?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "8d160e35-5473-40d3-8a2a-b66eab45d4be",
       "title": "AI Data Collection Contributor - Dutch (Netherlands)",
       "discipline": "bilingual-tier1",
@@ -9187,6 +9174,19 @@
       "eligibility": "Only in the Netherlands",
       "screening_format": "Screen: interview + skills check",
       "url": "https://aitraining.jobs/jobs/ai-data-collection-contributor-dutch-netherlands-8d160e355473?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "bef8fc84-a00f-4560-a45f-58a30ebe68e0",
+      "title": "Computational Linguist (Korean) - AI Training",
+      "discipline": "bilingual-tier1",
+      "track": "bilingual-tier1",
+      "platform": "Braintrust",
+      "pay": "$50\u2013$90/hr",
+      "pay_hourly_low": 50,
+      "pay_hourly_high": 90,
+      "eligibility": "Open in 50 countries",
+      "screening_format": "Screen: interview + skills check",
+      "url": "https://aitraining.jobs/jobs/computational-linguist-korean-ai-training-bef8fc84a00f?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "46ea2af6-9a22-41bb-9c43-d346d35fc985",
@@ -9345,19 +9345,6 @@
       "url": "https://aitraining.jobs/jobs/business-analyst-italian-language-fcdecdfcd068?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "eaf05526-d69a-41b3-89af-6de9dc1e636e",
-      "title": "Hong Kong Chinese Prompt Quality Evaluator",
-      "discipline": "bilingual-tier1",
-      "track": "bilingual-tier1",
-      "platform": "Turing",
-      "pay": null,
-      "pay_hourly_low": null,
-      "pay_hourly_high": null,
-      "eligibility": "Open in 83 countries",
-      "screening_format": "Screen: AI interview",
-      "url": "https://aitraining.jobs/jobs/hong-kong-chinese-prompt-quality-evaluator-eaf05526d69a?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "212d5861-25f8-4936-bedb-f2d10f2959cf",
       "title": "AI Quality Analyst (Personalization) - Korean",
       "discipline": "bilingual-tier1",
@@ -9369,6 +9356,19 @@
       "eligibility": "30 countries excluded",
       "screening_format": "Screen: AI interview",
       "url": "https://aitraining.jobs/jobs/ai-quality-analyst-personalization-korean-212d586125f8?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "eaf05526-d69a-41b3-89af-6de9dc1e636e",
+      "title": "Hong Kong Chinese Prompt Quality Evaluator",
+      "discipline": "bilingual-tier1",
+      "track": "bilingual-tier1",
+      "platform": "Turing",
+      "pay": null,
+      "pay_hourly_low": null,
+      "pay_hourly_high": null,
+      "eligibility": "Open in 83 countries",
+      "screening_format": "Screen: AI interview",
+      "url": "https://aitraining.jobs/jobs/hong-kong-chinese-prompt-quality-evaluator-eaf05526d69a?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "47ca49f8-8ac6-4568-8c38-a0e13cec7104",
