@@ -60,6 +60,7 @@ Every listing is read hourly from hiring platforms' own job boards with closed p
 
 - JSON snapshot: [`data/open-roles.json`](data/open-roles.json)
 - CSV snapshot: [`data/open-roles.csv`](data/open-roles.csv)
+- Live 2027 Specialist Platform Shortlist (coding, medicine, law, finance, STEM, languages): https://aitraining.jobs/best-ai-training-platforms?src=gh-specialists-2027&utm_source=github&utm_medium=repo&utm_campaign=q1-2027-shortlist
 - Live hourly Developer JSON / RSS: `https://aitraining.jobs/feeds/developers.json?direct=true` | `https://aitraining.jobs/feeds/developers.xml?direct=true`
 - Live hourly Domain Expert JSON / RSS: `https://aitraining.jobs/feeds/domain-experts.json?direct=true` | `https://aitraining.jobs/feeds/domain-experts.xml?direct=true`
 - Keyless Remote MCP Server (Streamable HTTP, v1.12.0, zero auth): `https://aitraining.jobs/api/mcp` (discovery: `https://aitraining.jobs/.well-known/mcp.json`, Official MCP Registry `jobs.aitraining/ai-training-jobs`). Use `get_role_brief` or `get_specialist_ai_training_guide` for live role briefs, requirements, screening steps, and payout schedules across Turing, AfterQuery, Terac, Fleet AI, SME Careers, and 60+ platforms.
