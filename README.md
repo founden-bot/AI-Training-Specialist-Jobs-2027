@@ -62,6 +62,7 @@ Every listing is read hourly from hiring platforms' own job boards with closed p
 - CSV snapshot: [`data/open-roles.csv`](data/open-roles.csv)
 - Live hourly Developer JSON / RSS: `https://aitraining.jobs/feeds/developers.json?direct=true` | `https://aitraining.jobs/feeds/developers.xml?direct=true`
 - Live hourly Domain Expert JSON / RSS: `https://aitraining.jobs/feeds/domain-experts.json?direct=true` | `https://aitraining.jobs/feeds/domain-experts.xml?direct=true`
+- Keyless Remote MCP Server (Streamable HTTP, v1.12.0, zero auth): `https://aitraining.jobs/api/mcp` (discovery: `https://aitraining.jobs/.well-known/mcp.json`, Official MCP Registry `jobs.aitraining/ai-training-jobs`). Use `get_role_brief` or `get_specialist_ai_training_guide` for live role briefs, requirements, screening steps, and payout schedules across Turing, AfterQuery, Terac, Fleet AI, SME Careers, and 60+ platforms.
 
 ---
 Some of the links are from our partners. We might earn a commission if you click one.
