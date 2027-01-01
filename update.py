@@ -278,6 +278,23 @@ def main():
     with open("README.md", "w", encoding="utf-8") as f:
         f.write("\n".join(readme))
 
+    # 5. Refresh sitemap.xml for GitHub Pages search discovery
+    today_iso = updated[:10]
+    pages_base = "https://founden-bot.github.io/AI-Training-Specialist-Jobs-2027"
+    sm_urls = [f"{pages_base}/"] + [
+        f"{pages_base}/disciplines/{fname.replace(".md", ".html")}" for _, _, fname in DISCIPLINES
+    ] + [
+        f"{pages_base}/countries/{code}.html" for code, _ in COUNTRIES
+    ]
+    sm_xml = (
+        "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n"
+        "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n"
+        + "\n".join(f"  <url><loc>{u}</loc><lastmod>{today_iso}</lastmod></url>" for u in sm_urls)
+        + "\n</urlset>\n"
+    )
+    with open("sitemap.xml", "w", encoding="utf-8") as f:
+        f.write(sm_xml)
+
     print(f"Generated {len(all_roles)} roles across {len(DISCIPLINES)} disciplines and {len(COUNTRIES)} countries.")
 
 
