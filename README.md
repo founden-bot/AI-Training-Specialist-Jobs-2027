@@ -2,7 +2,7 @@
 
 A twice-daily auto-updated directory of **current, direct-paying remote AI training contracts** for practicing specialists: software and ML engineers, physicians, nurses, attorneys, CPAs, STEM PhDs, and bilingual reviewers.
 
-**Last refreshed:** 2027-01-01T15:06:58.785645+00:00 | **Total open direct roles:** 742 | **[Filter live by field and country on AITraining.jobs](https://aitraining.jobs/open-roles?src=gh-specialists-2027&utm_source=gh-specialists-2027&utm_medium=github-repo&utm_campaign=specialist-openings-2027)**
+**Last refreshed:** 2027-01-01T23:06:54.716572+00:00 | **Total open direct roles:** 742 | **[Filter live by field and country on AITraining.jobs](https://aitraining.jobs/open-roles?src=gh-specialists-2027&utm_source=gh-specialists-2027&utm_medium=github-repo&utm_campaign=specialist-openings-2027)**
 
 Every listing is read hourly from hiring platforms' own job boards with closed postings, waitlists, and payout-excluded jurisdictions removed automatically.
 
@@ -37,11 +37,11 @@ Every listing is read hourly from hiring platforms' own job boards with closed p
 | --- | --- | --- | --- | --- |
 | [Software Developer Expert](https://aitraining.jobs/jobs/software-developer-expert-681c82d1e63c?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev) | AfterQuery | $75/hr | 104 countries excluded | Screen: interview + skills check |
 | [Software Engineering Specialist](https://aitraining.jobs/jobs/software-engineering-specialist-752ae4ce3b14?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev) | micro1 | $100–$300/hr | Only in Canada, the United States | Screen: The Zara AI interview |
-| [Machine Learning / Data Science Expert](https://aitraining.jobs/jobs/machine-learning-data-science-expert-1b3a2a83c681?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev) | AfterQuery | $60–$100/hr | 104 countries excluded | Screen: interview + skills check |
 | [AI Chat and Search Evaluator](https://aitraining.jobs/jobs/ai-chat-and-search-evaluator-b3d28d351dbb?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev) | IXO | $15–$38/hr | Only in Canada, Germany, the United States | Screen: AI interview |
+| [Machine Learning / Data Science Expert](https://aitraining.jobs/jobs/machine-learning-data-science-expert-1b3a2a83c681?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev) | AfterQuery | $60–$100/hr | 104 countries excluded | Screen: interview + skills check |
 | [Senior Coding, ML & Security Experts - AI Benchmarking](https://aitraining.jobs/jobs/senior-coding-ml-security-experts-ai-benchmarking-df231f8e32ba?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev) | Braintrust | $1,350/task | Open in 25 countries | Screen: interview + skills check |
-| [SQL & Analytics Engineer Expert](https://aitraining.jobs/jobs/sql-analytics-engineer-expert-a6a3019ed639?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev) | AfterQuery | $60–$100/hr | 104 countries excluded | Screen: interview + skills check |
 | [Software Developers: Interview on AI Assistant Integrations](https://aitraining.jobs/jobs/software-developers-interview-on-ai-assistant-integrations-c0527ace97dd?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev) | Terac | $300 one-time | Only in the United States | Screen: AI interview |
+| [SQL & Analytics Engineer Expert](https://aitraining.jobs/jobs/sql-analytics-engineer-expert-a6a3019ed639?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev) | AfterQuery | $60–$100/hr | 104 countries excluded | Screen: interview + skills check |
 | [Senior Software Engineer, AI Training (Python / TypeScript)](https://aitraining.jobs/jobs/senior-software-engineer-ai-training-python-typescript-4ac1adc4e08f?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev) | Applied Work | See listing | Only in Canada, the United States | Screen: Program vetting and calibration |
 | [Data Science Expert, AI Trainer](https://aitraining.jobs/jobs/data-science-expert-ai-trainer-5dcedc2759d8?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev) | Sovrano AI | $40–$125/hr | Open in 5 countries | Screen: AI interview |
 | [Cybersecurity Expert](https://aitraining.jobs/jobs/cybersecurity-expert-f011a30be0fa?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev) | Turing | See listing | Open in 99 countries | Screen: AI interview |
@@ -54,7 +54,7 @@ Every listing is read hourly from hiring platforms' own job boards with closed p
 | [Software Engineer — Early Career](https://aitraining.jobs/jobs/software-engineer-early-career-6d394de72d05?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev) | IXO | $79/hr | 163 countries excluded | Screen: AI interview |
 | [Cybersecurity Expert](https://aitraining.jobs/jobs/cybersecurity-expert-c18bb3119617?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev) | AfterQuery | $75/hr | 104 countries excluded | Screen: interview + skills check |
 | [Junior Machine Learning Engineer](https://aitraining.jobs/jobs/junior-machine-learning-engineer-b4090516ea9e?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev) | micro1 | $60–$120/hr | 21 countries excluded | Screen: The Zara AI interview |
-| [Mid Level Full-Stack Engineer](https://aitraining.jobs/jobs/mid-level-full-stack-engineer-e60369ba1825?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev) | AfterQuery | $80/hr | 104 countries excluded | Screen: interview + skills check |
+| [IT Support Specialist Expert](https://aitraining.jobs/jobs/it-support-specialist-expert-693c22251ed4?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev) | AfterQuery | $45–$80/hr | 104 countries excluded | Screen: interview + skills check |
 
 ## Machine-Readable Data & Live Feeds
 
