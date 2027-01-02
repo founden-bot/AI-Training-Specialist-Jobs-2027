@@ -1,26 +1,26 @@
 {
-  "updated": "2027-01-02T14:06:52.257613+00:00",
-  "refreshed_utc": "2027-01-02 14:30 UTC",
+  "updated": "2027-01-02T16:06:59.318127+00:00",
+  "refreshed_utc": "2027-01-02 16:21 UTC",
   "source": "https://aitraining.jobs/open-roles?src=gh-specialists-2027&utm_source=gh-specialists-2027&utm_medium=github-repo&utm_campaign=specialist-openings-2027",
-  "total_open": 808,
+  "total_open": 809,
   "by_discipline": {
     "coding": 160,
     "medicine-clinical": 136,
     "finance-accounting": 148,
-    "law-legal": 100,
+    "law-legal": 101,
     "stem-phd": 191,
     "bilingual-tier1": 73
   },
   "by_country": {
-    "US": 781,
-    "GB": 563,
-    "CA": 579,
-    "AU": 486,
-    "DE": 535,
-    "FR": 534,
-    "IE": 551,
-    "NL": 534,
-    "CH": 534
+    "US": 782,
+    "GB": 564,
+    "CA": 580,
+    "AU": 487,
+    "DE": 536,
+    "FR": 535,
+    "IE": 552,
+    "NL": 535,
+    "CH": 535
   },
   "roles": [
     {
@@ -37,6 +37,19 @@
       "url": "https://aitraining.jobs/jobs/software-developer-expert-681c82d1e63c?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
+      "id": "96aad076-f8c9-4aa8-acdd-0541a6f7c449",
+      "title": "Data Science Expert",
+      "discipline": "coding",
+      "track": "software-swe",
+      "platform": "Alpheva AI",
+      "pay": "$190\u2013$240/hr",
+      "pay_hourly_low": 190,
+      "pay_hourly_high": 240,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: Short paid domain assessment",
+      "url": "https://aitraining.jobs/jobs/data-science-expert-96aad076f8c9?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
+    },
+    {
       "id": "df231f8e-32ba-4fc6-b0ff-83a7550dd80a",
       "title": "Senior Coding, ML & Security Experts - AI Benchmarking",
       "discipline": "coding",
@@ -48,19 +61,6 @@
       "eligibility": "Open in 25 countries",
       "screening_format": "Screen: interview + skills check",
       "url": "https://aitraining.jobs/jobs/senior-coding-ml-security-experts-ai-benchmarking-df231f8e32ba?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
-    },
-    {
-      "id": "3efd1435-f412-48d6-a54e-fdff2426ad8e",
-      "title": "Principal Software Engineer",
-      "discipline": "coding",
-      "track": "software-swe",
-      "platform": "Alpheva AI",
-      "pay": "$145\u2013$220/hr",
-      "pay_hourly_low": 145,
-      "pay_hourly_high": 220,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/principal-software-engineer-3efd1435f412?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
       "id": "b3d28d35-1dbb-498e-b17f-a8d1375762d6",
@@ -154,19 +154,6 @@
       "url": "https://aitraining.jobs/jobs/college-software-engineering-expert-2077975989fc?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
-      "id": "c0527ace-97dd-441c-9daf-7d06ce95e22d",
-      "title": "Software Developers: Interview on AI Assistant Integrations",
-      "discipline": "coding",
-      "track": "software-swe",
-      "platform": "Terac",
-      "pay": null,
-      "pay_hourly_low": null,
-      "pay_hourly_high": null,
-      "eligibility": "Only in the United States",
-      "screening_format": "Screen: AI interview",
-      "url": "https://aitraining.jobs/jobs/software-developers-interview-on-ai-assistant-integrations-c0527ace97dd?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
-    },
-    {
       "id": "f011a30b-e0fa-4ed4-91aa-6df5c924a732",
       "title": "Cybersecurity Expert",
       "discipline": "coding",
@@ -178,6 +165,19 @@
       "eligibility": "Open in 99 countries",
       "screening_format": "Screen: AI interview",
       "url": "https://aitraining.jobs/jobs/cybersecurity-expert-f011a30be0fa?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
+    },
+    {
+      "id": "c0527ace-97dd-441c-9daf-7d06ce95e22d",
+      "title": "Software Developers: Interview on AI Assistant Integrations",
+      "discipline": "coding",
+      "track": "software-swe",
+      "platform": "Terac",
+      "pay": null,
+      "pay_hourly_low": null,
+      "pay_hourly_high": null,
+      "eligibility": "Only in the United States",
+      "screening_format": "Screen: AI interview",
+      "url": "https://aitraining.jobs/jobs/software-developers-interview-on-ai-assistant-integrations-c0527ace97dd?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
       "id": "ee4d56e0-13ec-486b-a08f-a65972850e04",
@@ -193,17 +193,17 @@
       "url": "https://aitraining.jobs/jobs/data-engineering-expert-ee4d56e013ec?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
-      "id": "85b7b2b7-1b0f-4692-8bc8-91ed70bebb50",
-      "title": "Machine Learning Expert",
+      "id": "8df9565c-6440-4050-92d9-a23b62eb655a",
+      "title": "Software Engineer: AI Expert",
       "discipline": "coding",
-      "track": "ml-gpu",
+      "track": "software-swe",
       "platform": "Alpheva AI",
-      "pay": "$180\u2013$230/hr",
-      "pay_hourly_low": 180,
-      "pay_hourly_high": 230,
+      "pay": "$30\u2013$1,000/hr",
+      "pay_hourly_low": 30,
+      "pay_hourly_high": 1000,
       "eligibility": "Says open worldwide",
       "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/machine-learning-expert-85b7b2b71b0f?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
+      "url": "https://aitraining.jobs/jobs/software-engineer-ai-expert-8df9565c6440?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
       "id": "7ff347ef-5f93-4e63-92c9-e9a0da8e07d6",
@@ -271,17 +271,17 @@
       "url": "https://aitraining.jobs/jobs/cybersecurity-expert-a3507be9e489?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
-      "id": "8df9565c-6440-4050-92d9-a23b62eb655a",
-      "title": "Software Engineer: AI Expert",
+      "id": "85b7b2b7-1b0f-4692-8bc8-91ed70bebb50",
+      "title": "Machine Learning Expert",
       "discipline": "coding",
-      "track": "software-swe",
+      "track": "ml-gpu",
       "platform": "Alpheva AI",
-      "pay": "$30\u2013$1,000/hr",
-      "pay_hourly_low": 30,
-      "pay_hourly_high": 1000,
+      "pay": "$180\u2013$230/hr",
+      "pay_hourly_low": 180,
+      "pay_hourly_high": 230,
       "eligibility": "Says open worldwide",
       "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/software-engineer-ai-expert-8df9565c6440?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
+      "url": "https://aitraining.jobs/jobs/machine-learning-expert-85b7b2b71b0f?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
       "id": "c18bb311-9617-420e-b8f8-26cf712962ff",
@@ -349,17 +349,17 @@
       "url": "https://aitraining.jobs/jobs/junior-machine-learning-engineer-b4090516ea9e?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
-      "id": "c0e0df1e-0e49-4b84-9dc1-745768f4800e",
-      "title": "Cloud Security Architect",
+      "id": "b6106abc-13f7-433d-b756-4d01c60195b0",
+      "title": "Site Reliability Expert",
       "discipline": "coding",
       "track": "security-devops",
       "platform": "Alpheva AI",
-      "pay": "$165\u2013$250/hr",
-      "pay_hourly_low": 165,
-      "pay_hourly_high": 250,
+      "pay": "$145\u2013$220/hr",
+      "pay_hourly_low": 145,
+      "pay_hourly_high": 220,
       "eligibility": "Says open worldwide",
       "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/cloud-security-architect-c0e0df1e0e49?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
+      "url": "https://aitraining.jobs/jobs/site-reliability-expert-b6106abc13f7?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
       "id": "60891b9a-dfe5-44a5-b549-a32212c81718",
@@ -414,30 +414,17 @@
       "url": "https://aitraining.jobs/jobs/senior-javascript-engineer-codebase-owner-9ab26c4d4eb0?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
-      "id": "74b0c35b-ce0b-4ab1-af4b-c1fc709612d5",
-      "title": "Causal Inference Data Scientist",
+      "id": "3efd1435-f412-48d6-a54e-fdff2426ad8e",
+      "title": "Principal Software Engineer",
       "discipline": "coding",
-      "track": "ml-gpu",
+      "track": "software-swe",
       "platform": "Alpheva AI",
-      "pay": "$140\u2013$215/hr",
-      "pay_hourly_low": 140,
-      "pay_hourly_high": 215,
+      "pay": "$145\u2013$220/hr",
+      "pay_hourly_low": 145,
+      "pay_hourly_high": 220,
       "eligibility": "Says open worldwide",
       "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/causal-inference-data-scientist-74b0c35bce0b?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
-    },
-    {
-      "id": "917ac4e3-4efa-4543-8ebd-2f1f37108812",
-      "title": "Information Security Analyst Expert",
-      "discipline": "coding",
-      "track": "security-devops",
-      "platform": "AfterQuery",
-      "pay": "$90\u2013$135/hr",
-      "pay_hourly_low": 90,
-      "pay_hourly_high": 135,
-      "eligibility": "104 countries excluded",
-      "screening_format": "Screen: interview + skills check",
-      "url": "https://aitraining.jobs/jobs/information-security-analyst-expert-917ac4e34efa?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
+      "url": "https://aitraining.jobs/jobs/principal-software-engineer-3efd1435f412?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
       "id": "2bfcbd04-7789-493b-b45d-7e298d888299",
@@ -451,6 +438,19 @@
       "eligibility": "21 countries excluded",
       "screening_format": "Screen: The Zara AI interview",
       "url": "https://aitraining.jobs/jobs/senior-software-engineer-2bfcbd047789?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
+    },
+    {
+      "id": "917ac4e3-4efa-4543-8ebd-2f1f37108812",
+      "title": "Information Security Analyst Expert",
+      "discipline": "coding",
+      "track": "security-devops",
+      "platform": "AfterQuery",
+      "pay": "$90\u2013$135/hr",
+      "pay_hourly_low": 90,
+      "pay_hourly_high": 135,
+      "eligibility": "104 countries excluded",
+      "screening_format": "Screen: interview + skills check",
+      "url": "https://aitraining.jobs/jobs/information-security-analyst-expert-917ac4e34efa?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
       "id": "0aebf313-1592-41d0-aaaa-11bb160ea529",
@@ -479,30 +479,30 @@
       "url": "https://aitraining.jobs/jobs/computational-biologist-experimental-data-and-ml-b45a0b3d319d?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
-      "id": "b6106abc-13f7-433d-b756-4d01c60195b0",
-      "title": "Site Reliability Expert",
+      "id": "c0e0df1e-0e49-4b84-9dc1-745768f4800e",
+      "title": "Cloud Security Architect",
       "discipline": "coding",
       "track": "security-devops",
       "platform": "Alpheva AI",
-      "pay": "$145\u2013$220/hr",
-      "pay_hourly_low": 145,
-      "pay_hourly_high": 220,
+      "pay": "$165\u2013$250/hr",
+      "pay_hourly_low": 165,
+      "pay_hourly_high": 250,
       "eligibility": "Says open worldwide",
       "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/site-reliability-expert-b6106abc13f7?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
+      "url": "https://aitraining.jobs/jobs/cloud-security-architect-c0e0df1e0e49?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
-      "id": "4ee1e471-e829-4079-89aa-83008fb23275",
-      "title": "Earth Science Machine Learning Expert",
+      "id": "4d83225b-b0ed-4efa-8200-9b3785731dfe",
+      "title": "Senior Full-Stack Engineer",
       "discipline": "coding",
-      "track": "ml-gpu",
+      "track": "software-swe",
       "platform": "AfterQuery",
-      "pay": "$150/hr",
-      "pay_hourly_low": 150,
-      "pay_hourly_high": 150,
+      "pay": "$140/hr",
+      "pay_hourly_low": 140,
+      "pay_hourly_high": 140,
       "eligibility": "104 countries excluded",
       "screening_format": "Screen: interview + skills check",
-      "url": "https://aitraining.jobs/jobs/earth-science-machine-learning-expert-4ee1e471e829?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
+      "url": "https://aitraining.jobs/jobs/senior-full-stack-engineer-4d83225bb0ed?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
       "id": "350a8d6c-a02b-4b5b-8662-e7663f39149c",
@@ -531,17 +531,17 @@
       "url": "https://aitraining.jobs/jobs/senior-code-quality-engineer-fcbdadb62c80?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
-      "id": "90c78a96-dcd9-42fb-80bc-b38d390ae1f0",
-      "title": "Cloud Engineer Expert",
+      "id": "4ee1e471-e829-4079-89aa-83008fb23275",
+      "title": "Earth Science Machine Learning Expert",
       "discipline": "coding",
-      "track": "security-devops",
+      "track": "ml-gpu",
       "platform": "AfterQuery",
-      "pay": "$85\u2013$165/hr",
-      "pay_hourly_low": 85,
-      "pay_hourly_high": 165,
+      "pay": "$150/hr",
+      "pay_hourly_low": 150,
+      "pay_hourly_high": 150,
       "eligibility": "104 countries excluded",
       "screening_format": "Screen: interview + skills check",
-      "url": "https://aitraining.jobs/jobs/cloud-engineer-expert-90c78a96dcd9?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
+      "url": "https://aitraining.jobs/jobs/earth-science-machine-learning-expert-4ee1e471e829?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
       "id": "035d7580-f032-4bc6-94b3-e88edd1ac138",
@@ -557,6 +557,32 @@
       "url": "https://aitraining.jobs/jobs/python-full-stack-js-developer-035d7580f032?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
+      "id": "74b0c35b-ce0b-4ab1-af4b-c1fc709612d5",
+      "title": "Causal Inference Data Scientist",
+      "discipline": "coding",
+      "track": "ml-gpu",
+      "platform": "Alpheva AI",
+      "pay": "$140\u2013$215/hr",
+      "pay_hourly_low": 140,
+      "pay_hourly_high": 215,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: Short paid domain assessment",
+      "url": "https://aitraining.jobs/jobs/causal-inference-data-scientist-74b0c35bce0b?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
+    },
+    {
+      "id": "90c78a96-dcd9-42fb-80bc-b38d390ae1f0",
+      "title": "Cloud Engineer Expert",
+      "discipline": "coding",
+      "track": "security-devops",
+      "platform": "AfterQuery",
+      "pay": "$85\u2013$165/hr",
+      "pay_hourly_low": 85,
+      "pay_hourly_high": 165,
+      "eligibility": "104 countries excluded",
+      "screening_format": "Screen: interview + skills check",
+      "url": "https://aitraining.jobs/jobs/cloud-engineer-expert-90c78a96dcd9?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
+    },
+    {
       "id": "b3c63cd6-da52-4ad4-87ad-eccd86cc9f36",
       "title": "Data Science Specialist",
       "discipline": "coding",
@@ -570,30 +596,17 @@
       "url": "https://aitraining.jobs/jobs/data-science-specialist-b3c63cd6da52?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
-      "id": "07c52598-50fe-41b0-aad9-93b4d2603d3d",
-      "title": "Maritime Security Expert",
-      "discipline": "coding",
-      "track": "security-devops",
-      "platform": "Alpheva AI",
-      "pay": "$200\u2013$250/hr",
-      "pay_hourly_low": 200,
-      "pay_hourly_high": 250,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/maritime-security-expert-07c5259850fe?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
-    },
-    {
-      "id": "4d83225b-b0ed-4efa-8200-9b3785731dfe",
-      "title": "Senior Full-Stack Engineer",
+      "id": "58c55395-a244-4fc3-9098-ef0996f6435f",
+      "title": "Software Engineering Expert",
       "discipline": "coding",
       "track": "software-swe",
-      "platform": "AfterQuery",
-      "pay": "$140/hr",
-      "pay_hourly_low": 140,
-      "pay_hourly_high": 140,
-      "eligibility": "104 countries excluded",
-      "screening_format": "Screen: interview + skills check",
-      "url": "https://aitraining.jobs/jobs/senior-full-stack-engineer-4d83225bb0ed?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
+      "platform": "Alpheva AI",
+      "pay": "$170\u2013$220/hr",
+      "pay_hourly_low": 170,
+      "pay_hourly_high": 220,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: Short paid domain assessment",
+      "url": "https://aitraining.jobs/jobs/software-engineering-expert-58c55395a244?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
       "id": "ba622e8b-aace-4696-bb7c-fb9d32feaf7e",
@@ -648,19 +661,6 @@
       "url": "https://aitraining.jobs/jobs/cybersecurity-expert-junior-to-mid-level-us-74167875e1de?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
-      "id": "58c55395-a244-4fc3-9098-ef0996f6435f",
-      "title": "Software Engineering Expert",
-      "discipline": "coding",
-      "track": "software-swe",
-      "platform": "Alpheva AI",
-      "pay": "$170\u2013$220/hr",
-      "pay_hourly_low": 170,
-      "pay_hourly_high": 220,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/software-engineering-expert-58c55395a244?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
-    },
-    {
       "id": "a8c69736-2713-4143-8f6e-ba3e26fa4c5b",
       "title": "IT System Manager",
       "discipline": "coding",
@@ -713,6 +713,19 @@
       "url": "https://aitraining.jobs/jobs/security-onion-specialist-1caac77de8ac?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
+      "id": "07c52598-50fe-41b0-aad9-93b4d2603d3d",
+      "title": "Maritime Security Expert",
+      "discipline": "coding",
+      "track": "security-devops",
+      "platform": "Alpheva AI",
+      "pay": "$200\u2013$250/hr",
+      "pay_hourly_low": 200,
+      "pay_hourly_high": 250,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: Short paid domain assessment",
+      "url": "https://aitraining.jobs/jobs/maritime-security-expert-07c5259850fe?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
+    },
+    {
       "id": "9485b2cf-d18d-4e7f-84a4-7ff56523e285",
       "title": "Application Security Engineer / Penetration Tester",
       "discipline": "coding",
@@ -739,19 +752,6 @@
       "url": "https://aitraining.jobs/jobs/senior-python-engineer-codebase-owner-f67da4fefe3b?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
-      "id": "de36f67f-6378-4448-aeb8-508d8cb3b44d",
-      "title": "Network Engineers: Usability Test on Technical Documentation",
-      "discipline": "coding",
-      "track": "software-swe",
-      "platform": "Terac",
-      "pay": null,
-      "pay_hourly_low": null,
-      "pay_hourly_high": null,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: AI interview",
-      "url": "https://aitraining.jobs/jobs/network-engineers-usability-test-on-technical-documentation-de36f67f6378?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
-    },
-    {
       "id": "0a3e9aab-79d7-4164-9501-372ce740be72",
       "title": "Cybersecurity Expert, AI Red Teaming",
       "discipline": "coding",
@@ -765,17 +765,17 @@
       "url": "https://aitraining.jobs/jobs/cybersecurity-expert-ai-red-teaming-0a3e9aab79d7?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
-      "id": "ab26405b-46b4-492c-9e73-3965ee3a5902",
-      "title": "Data Scientist/Analyst",
+      "id": "de36f67f-6378-4448-aeb8-508d8cb3b44d",
+      "title": "Network Engineers: Usability Test on Technical Documentation",
       "discipline": "coding",
       "track": "software-swe",
-      "platform": "Turing",
+      "platform": "Terac",
       "pay": null,
       "pay_hourly_low": null,
       "pay_hourly_high": null,
-      "eligibility": "30 countries excluded",
+      "eligibility": "Says open worldwide",
       "screening_format": "Screen: AI interview",
-      "url": "https://aitraining.jobs/jobs/data-scientist-analyst-ab26405b46b4?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
+      "url": "https://aitraining.jobs/jobs/network-engineers-usability-test-on-technical-documentation-de36f67f6378?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
       "id": "f816c813-b6fe-4976-a919-33fb08f46bc1",
@@ -791,6 +791,19 @@
       "url": "https://aitraining.jobs/jobs/cybersecurity-challenge-expert-tryhackme-f816c813b6fe?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
+      "id": "ab26405b-46b4-492c-9e73-3965ee3a5902",
+      "title": "Data Scientist/Analyst",
+      "discipline": "coding",
+      "track": "software-swe",
+      "platform": "Turing",
+      "pay": null,
+      "pay_hourly_low": null,
+      "pay_hourly_high": null,
+      "eligibility": "30 countries excluded",
+      "screening_format": "Screen: AI interview",
+      "url": "https://aitraining.jobs/jobs/data-scientist-analyst-ab26405b46b4?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
+    },
+    {
       "id": "0b1df536-833d-4feb-8b06-339b98ef0dcc",
       "title": "Applied Mathematics Machine Learning Expert",
       "discipline": "coding",
@@ -802,19 +815,6 @@
       "eligibility": "104 countries excluded",
       "screening_format": "Screen: interview + skills check",
       "url": "https://aitraining.jobs/jobs/applied-mathematics-machine-learning-expert-0b1df536833d?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
-    },
-    {
-      "id": "52295613-755f-4b06-a6b4-f703a351c1aa",
-      "title": "Cybersecurity Expert",
-      "discipline": "coding",
-      "track": "software-swe",
-      "platform": "Alpheva AI",
-      "pay": "$200\u2013$250/hr",
-      "pay_hourly_low": 200,
-      "pay_hourly_high": 250,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/cybersecurity-expert-52295613755f?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
       "id": "f2f10502-bfe1-4079-81b3-11401b01e9c0",
@@ -882,6 +882,19 @@
       "url": "https://aitraining.jobs/jobs/product-analytics-and-experimentation-expert-a67d2bf77f99?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
+      "id": "52295613-755f-4b06-a6b4-f703a351c1aa",
+      "title": "Cybersecurity Expert",
+      "discipline": "coding",
+      "track": "software-swe",
+      "platform": "Alpheva AI",
+      "pay": "$200\u2013$250/hr",
+      "pay_hourly_low": 200,
+      "pay_hourly_high": 250,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: Short paid domain assessment",
+      "url": "https://aitraining.jobs/jobs/cybersecurity-expert-52295613755f?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
+    },
+    {
       "id": "fe2f210f-0779-4df7-a1fd-058eb798b4ab",
       "title": "Senior Java Engineer (Codebase Owner)",
       "discipline": "coding",
@@ -906,19 +919,6 @@
       "eligibility": "Only in the United States",
       "screening_format": "Screen: AI interview",
       "url": "https://aitraining.jobs/jobs/software-engineer-ai-research-evaluation-us-based-5723c561cdd3?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
-    },
-    {
-      "id": "7806c616-b5ae-4ac3-b877-045ff4451dd3",
-      "title": "GPU Kernel and ML Systems Researcher (Research Coding Tasks)",
-      "discipline": "coding",
-      "track": "ml-gpu",
-      "platform": "AfterQuery",
-      "pay": "$50/hr",
-      "pay_hourly_low": 50,
-      "pay_hourly_high": 50,
-      "eligibility": "104 countries excluded",
-      "screening_format": "Screen: interview + skills check",
-      "url": "https://aitraining.jobs/jobs/gpu-kernel-and-ml-systems-researcher-research-coding-tasks-7806c616b5ae?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
       "id": "bedec171-d6a6-405f-b3be-c15641141fcb",
@@ -947,17 +947,17 @@
       "url": "https://aitraining.jobs/jobs/cloud-engineer-01fbd8c0447a?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
-      "id": "f230d1ad-d43f-4980-9c10-4805d0462478",
-      "title": "Technology Decision Makers: Feedback on Workplace Software Designs",
+      "id": "7806c616-b5ae-4ac3-b877-045ff4451dd3",
+      "title": "GPU Kernel and ML Systems Researcher (Research Coding Tasks)",
       "discipline": "coding",
-      "track": "software-swe",
-      "platform": "Terac",
-      "pay": null,
-      "pay_hourly_low": null,
-      "pay_hourly_high": null,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: AI interview",
-      "url": "https://aitraining.jobs/jobs/technology-decision-makers-feedback-on-workplace-software-designs-f230d1add43f?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
+      "track": "ml-gpu",
+      "platform": "AfterQuery",
+      "pay": "$50/hr",
+      "pay_hourly_low": 50,
+      "pay_hourly_high": 50,
+      "eligibility": "104 countries excluded",
+      "screening_format": "Screen: interview + skills check",
+      "url": "https://aitraining.jobs/jobs/gpu-kernel-and-ml-systems-researcher-research-coding-tasks-7806c616b5ae?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
       "id": "1f0ee3c8-3fa9-4b6e-ac90-0ca0788f15df",
@@ -971,6 +971,19 @@
       "eligibility": "21 countries excluded",
       "screening_format": "Screen: The Zara AI interview",
       "url": "https://aitraining.jobs/jobs/research-scientist-computer-science-computational-physics-1f0ee3c83fa9?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
+    },
+    {
+      "id": "f230d1ad-d43f-4980-9c10-4805d0462478",
+      "title": "Technology Decision Makers: Feedback on Workplace Software Designs",
+      "discipline": "coding",
+      "track": "software-swe",
+      "platform": "Terac",
+      "pay": null,
+      "pay_hourly_low": null,
+      "pay_hourly_high": null,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: AI interview",
+      "url": "https://aitraining.jobs/jobs/technology-decision-makers-feedback-on-workplace-software-designs-f230d1add43f?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
       "id": "60b9f496-af09-4a10-b931-be98ede8c910",
@@ -997,19 +1010,6 @@
       "eligibility": "Says open worldwide",
       "screening_format": "Screen: Program vetting and calibration",
       "url": "https://aitraining.jobs/jobs/bioinformatics-expert-scientific-coding-91218c69ad27?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
-    },
-    {
-      "id": "96aad076-f8c9-4aa8-acdd-0541a6f7c449",
-      "title": "Data Science Expert",
-      "discipline": "coding",
-      "track": "software-swe",
-      "platform": "Alpheva AI",
-      "pay": "$190\u2013$240/hr",
-      "pay_hourly_low": 190,
-      "pay_hourly_high": 240,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/data-science-expert-96aad076f8c9?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
       "id": "86fc4619-9079-417d-8580-f7898deacad1",
@@ -1064,8 +1064,8 @@
       "url": "https://aitraining.jobs/jobs/mechanical-hardware-design-engineer-0b66f3878b20?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
-      "id": "967d94a1-4be8-456e-932e-a45a0e856a1e",
-      "title": "Senior Software Engineer \u2013 LLM Evaluation (US-based)",
+      "id": "919f7836-0412-4fc6-a1c2-08fd672e45fc",
+      "title": "Senior Python Engineer \u2013 LLM Evaluation (US-based)",
       "discipline": "coding",
       "track": "ml-gpu",
       "platform": "Turing",
@@ -1074,7 +1074,7 @@
       "pay_hourly_high": null,
       "eligibility": "Only in the United States",
       "screening_format": "Screen: AI interview",
-      "url": "https://aitraining.jobs/jobs/senior-software-engineer-llm-evaluation-us-based-967d94a14be8?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
+      "url": "https://aitraining.jobs/jobs/senior-python-engineer-llm-evaluation-us-based-919f78360412?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
       "id": "fe490a09-44b1-4b38-9448-692bfe8a55ef",
@@ -1103,19 +1103,6 @@
       "url": "https://aitraining.jobs/jobs/senior-data-platform-engineer-bbc5614ee0ce?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
-      "id": "919f7836-0412-4fc6-a1c2-08fd672e45fc",
-      "title": "Senior Python Engineer \u2013 LLM Evaluation (US-based)",
-      "discipline": "coding",
-      "track": "ml-gpu",
-      "platform": "Turing",
-      "pay": null,
-      "pay_hourly_low": null,
-      "pay_hourly_high": null,
-      "eligibility": "Only in the United States",
-      "screening_format": "Screen: AI interview",
-      "url": "https://aitraining.jobs/jobs/senior-python-engineer-llm-evaluation-us-based-919f78360412?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
-    },
-    {
       "id": "a16020d9-29fb-45d3-8950-68de6a98648f",
       "title": "AI Trainer (ML Engineering)",
       "discipline": "coding",
@@ -1127,6 +1114,19 @@
       "eligibility": "21 countries excluded",
       "screening_format": "Screen: The Zara AI interview",
       "url": "https://aitraining.jobs/jobs/ai-trainer-ml-engineering-a16020d929fb?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
+    },
+    {
+      "id": "967d94a1-4be8-456e-932e-a45a0e856a1e",
+      "title": "Senior Software Engineer \u2013 LLM Evaluation (US-based)",
+      "discipline": "coding",
+      "track": "ml-gpu",
+      "platform": "Turing",
+      "pay": null,
+      "pay_hourly_low": null,
+      "pay_hourly_high": null,
+      "eligibility": "Only in the United States",
+      "screening_format": "Screen: AI interview",
+      "url": "https://aitraining.jobs/jobs/senior-software-engineer-llm-evaluation-us-based-967d94a14be8?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
       "id": "bf1175cc-42c9-4330-8462-388b37555476",
@@ -1155,17 +1155,17 @@
       "url": "https://aitraining.jobs/jobs/media-programmer-audio-video-graphics-3d-9df21b44d573?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
-      "id": "cc4f0338-def7-464e-955d-4eb4c7575d9c",
-      "title": "Senior Software Engineer \u2013 LLM Evaluation & Repository Validation",
+      "id": "b2df5459-167e-45a3-8a7d-4ae906910364",
+      "title": "Senior Software Engineer - AI Evaluation / Coding Agents ($100-150/hr)",
       "discipline": "coding",
-      "track": "ml-gpu",
+      "track": "agent-rl",
       "platform": "Turing",
-      "pay": null,
-      "pay_hourly_low": null,
-      "pay_hourly_high": null,
-      "eligibility": "30 countries excluded",
+      "pay": "$100\u2013$150/hr",
+      "pay_hourly_low": 100,
+      "pay_hourly_high": 150,
+      "eligibility": "Only in Canada, the United States",
       "screening_format": "Screen: AI interview",
-      "url": "https://aitraining.jobs/jobs/senior-software-engineer-llm-evaluation-repository-validation-cc4f0338def7?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
+      "url": "https://aitraining.jobs/jobs/senior-software-engineer-ai-evaluation-coding-agents-100-150-hr-b2df5459167e?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
       "id": "6c17d4ce-b178-40c0-a636-adae3a973dff",
@@ -1181,30 +1181,17 @@
       "url": "https://aitraining.jobs/jobs/parallel-algorithms-and-hpc-researcher-research-coding-tasks-6c17d4ceb178?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
-      "id": "b2df5459-167e-45a3-8a7d-4ae906910364",
-      "title": "Senior Software Engineer - AI Evaluation / Coding Agents ($100-150/hr)",
+      "id": "cc4f0338-def7-464e-955d-4eb4c7575d9c",
+      "title": "Senior Software Engineer \u2013 LLM Evaluation & Repository Validation",
       "discipline": "coding",
-      "track": "agent-rl",
+      "track": "ml-gpu",
       "platform": "Turing",
-      "pay": "$100\u2013$150/hr",
-      "pay_hourly_low": 100,
-      "pay_hourly_high": 150,
-      "eligibility": "Only in Canada, the United States",
+      "pay": null,
+      "pay_hourly_low": null,
+      "pay_hourly_high": null,
+      "eligibility": "30 countries excluded",
       "screening_format": "Screen: AI interview",
-      "url": "https://aitraining.jobs/jobs/senior-software-engineer-ai-evaluation-coding-agents-100-150-hr-b2df5459167e?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
-    },
-    {
-      "id": "a737ada5-ab29-4181-bee1-cba8b2b5b9d3",
-      "title": "Principal Distributed Systems Engineer",
-      "discipline": "coding",
-      "track": "software-swe",
-      "platform": "Alpheva AI",
-      "pay": "$160\u2013$240/hr",
-      "pay_hourly_low": 160,
-      "pay_hourly_high": 240,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/principal-distributed-systems-engineer-a737ada5ab29?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
+      "url": "https://aitraining.jobs/jobs/senior-software-engineer-llm-evaluation-repository-validation-cc4f0338def7?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
       "id": "17a93727-2806-4f5e-8344-b3d61c8a7867",
@@ -1259,6 +1246,19 @@
       "url": "https://aitraining.jobs/jobs/security-engineer-cryptanalysis-reverse-engineering-a69990a5bf7c?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
+      "id": "a737ada5-ab29-4181-bee1-cba8b2b5b9d3",
+      "title": "Principal Distributed Systems Engineer",
+      "discipline": "coding",
+      "track": "software-swe",
+      "platform": "Alpheva AI",
+      "pay": "$160\u2013$240/hr",
+      "pay_hourly_low": 160,
+      "pay_hourly_high": 240,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: Short paid domain assessment",
+      "url": "https://aitraining.jobs/jobs/principal-distributed-systems-engineer-a737ada5ab29?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
+    },
+    {
       "id": "785fbd48-0bff-416b-9d31-bc00ac1e5abf",
       "title": "Networked Systems Researcher (Research Coding Tasks)",
       "discipline": "coding",
@@ -1272,19 +1272,6 @@
       "url": "https://aitraining.jobs/jobs/networked-systems-researcher-research-coding-tasks-785fbd480bff?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
-      "id": "7df5d79e-90e8-4371-8c6d-46c88e881e34",
-      "title": "Applied Cryptography Researcher (Research Coding Tasks)",
-      "discipline": "coding",
-      "track": "agent-rl",
-      "platform": "AfterQuery",
-      "pay": "$50/hr",
-      "pay_hourly_low": 50,
-      "pay_hourly_high": 50,
-      "eligibility": "104 countries excluded",
-      "screening_format": "Screen: interview + skills check",
-      "url": "https://aitraining.jobs/jobs/applied-cryptography-researcher-research-coding-tasks-7df5d79e90e8?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
-    },
-    {
       "id": "00a500ff-3e40-4c95-bfd7-09bf7b992352",
       "title": "Godot Game Developer",
       "discipline": "coding",
@@ -1296,6 +1283,19 @@
       "eligibility": "21 countries excluded",
       "screening_format": "Screen: The Zara AI interview",
       "url": "https://aitraining.jobs/jobs/godot-game-developer-00a500ff3e40?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
+    },
+    {
+      "id": "7df5d79e-90e8-4371-8c6d-46c88e881e34",
+      "title": "Applied Cryptography Researcher (Research Coding Tasks)",
+      "discipline": "coding",
+      "track": "agent-rl",
+      "platform": "AfterQuery",
+      "pay": "$50/hr",
+      "pay_hourly_low": 50,
+      "pay_hourly_high": 50,
+      "eligibility": "104 countries excluded",
+      "screening_format": "Screen: interview + skills check",
+      "url": "https://aitraining.jobs/jobs/applied-cryptography-researcher-research-coding-tasks-7df5d79e90e8?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
       "id": "36d94bb9-cf81-4b0d-9a09-3a63807ff7fb",
@@ -1376,17 +1376,17 @@
       "url": "https://aitraining.jobs/jobs/senior-cybersecurity-expert-1cbf03a3d0bb?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
-      "id": "c699f23a-7937-42ba-a013-4d2d2574e7e6",
-      "title": "Staff Research Engineer, AI / RL",
+      "id": "da58f213-445b-41a9-8817-aeb4b0ac1457",
+      "title": "Senior Cybersecurity Expert (US)",
       "discipline": "coding",
-      "track": "agent-rl",
+      "track": "software-swe",
       "platform": "Applied Work",
       "pay": null,
       "pay_hourly_low": null,
       "pay_hourly_high": null,
-      "eligibility": "Says open worldwide",
+      "eligibility": "Only in the United States",
       "screening_format": "Screen: Program vetting and calibration",
-      "url": "https://aitraining.jobs/jobs/staff-research-engineer-ai-rl-c699f23a7937?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
+      "url": "https://aitraining.jobs/jobs/senior-cybersecurity-expert-us-da58f213445b?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
       "id": "6e5c84f1-3aca-4cff-bf7a-ef619d572bd3",
@@ -1415,17 +1415,17 @@
       "url": "https://aitraining.jobs/jobs/unreal-engine-developer-d416921a97fa?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
-      "id": "da58f213-445b-41a9-8817-aeb4b0ac1457",
-      "title": "Senior Cybersecurity Expert (US)",
+      "id": "c699f23a-7937-42ba-a013-4d2d2574e7e6",
+      "title": "Staff Research Engineer, AI / RL",
       "discipline": "coding",
-      "track": "software-swe",
+      "track": "agent-rl",
       "platform": "Applied Work",
       "pay": null,
       "pay_hourly_low": null,
       "pay_hourly_high": null,
-      "eligibility": "Only in the United States",
+      "eligibility": "Says open worldwide",
       "screening_format": "Screen: Program vetting and calibration",
-      "url": "https://aitraining.jobs/jobs/senior-cybersecurity-expert-us-da58f213445b?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
+      "url": "https://aitraining.jobs/jobs/staff-research-engineer-ai-rl-c699f23a7937?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
       "id": "1b47cd8e-4bb5-4534-95e7-e04b259f20e4",
@@ -1532,19 +1532,6 @@
       "url": "https://aitraining.jobs/jobs/security-researcher-research-coding-tasks-be85505e7df5?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
-      "id": "3c0335f7-5294-4699-a36c-1370c059da96",
-      "title": "Senior Software Engineer for Language Model Evaluation",
-      "discipline": "coding",
-      "track": "software-swe",
-      "platform": "Turing",
-      "pay": null,
-      "pay_hourly_low": null,
-      "pay_hourly_high": null,
-      "eligibility": "Open in 45 countries",
-      "screening_format": "Screen: AI interview",
-      "url": "https://aitraining.jobs/jobs/senior-software-engineer-for-language-model-evaluation-3c0335f75294?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
-    },
-    {
       "id": "5b964619-e437-4dbb-a13d-08a14b2f6a61",
       "title": "ML Research Engineer \u2014 Inference & GPU Kernels",
       "discipline": "coding",
@@ -1569,6 +1556,19 @@
       "eligibility": "30 countries excluded",
       "screening_format": "Screen: AI interview",
       "url": "https://aitraining.jobs/jobs/llm-java-developer-36072fdc7d45?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
+    },
+    {
+      "id": "3c0335f7-5294-4699-a36c-1370c059da96",
+      "title": "Senior Software Engineer for Language Model Evaluation",
+      "discipline": "coding",
+      "track": "software-swe",
+      "platform": "Turing",
+      "pay": null,
+      "pay_hourly_low": null,
+      "pay_hourly_high": null,
+      "eligibility": "Open in 45 countries",
+      "screening_format": "Screen: AI interview",
+      "url": "https://aitraining.jobs/jobs/senior-software-engineer-for-language-model-evaluation-3c0335f75294?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
       "id": "a2af8fb5-5e46-437b-a3db-2ec3319c34c1",
@@ -1805,19 +1805,6 @@
       "url": "https://aitraining.jobs/jobs/programming-languages-researcher-research-coding-tasks-8772e88caf3d?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
-      "id": "be034182-1bf1-44a9-99ba-357df59a6c01",
-      "title": "Senior Software Engineer \u2013 LLM Evaluation (US/Canada/WEU based)",
-      "discipline": "coding",
-      "track": "ml-gpu",
-      "platform": "Turing",
-      "pay": null,
-      "pay_hourly_low": null,
-      "pay_hourly_high": null,
-      "eligibility": "Open in 14 countries",
-      "screening_format": "Screen: AI interview",
-      "url": "https://aitraining.jobs/jobs/senior-software-engineer-llm-evaluation-us-canada-weu-based-be0341821bf1?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
-    },
-    {
       "id": "cff07c44-c80a-49de-bda4-1272951edd15",
       "title": "Puzzle Solver (Coding)",
       "discipline": "coding",
@@ -1829,6 +1816,19 @@
       "eligibility": "21 countries excluded",
       "screening_format": "Screen: The Zara AI interview",
       "url": "https://aitraining.jobs/jobs/puzzle-solver-coding-cff07c44c80a?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
+    },
+    {
+      "id": "be034182-1bf1-44a9-99ba-357df59a6c01",
+      "title": "Senior Software Engineer \u2013 LLM Evaluation (US/Canada/WEU based)",
+      "discipline": "coding",
+      "track": "ml-gpu",
+      "platform": "Turing",
+      "pay": null,
+      "pay_hourly_low": null,
+      "pay_hourly_high": null,
+      "eligibility": "Open in 14 countries",
+      "screening_format": "Screen: AI interview",
+      "url": "https://aitraining.jobs/jobs/senior-software-engineer-llm-evaluation-us-canada-weu-based-be0341821bf1?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-dev"
     },
     {
       "id": "ef884bb5-d978-48cd-a2c1-f811517e8ce3",
@@ -2117,17 +2117,17 @@
       "url": "https://aitraining.jobs/jobs/psychology-research-expert-6b3c66ba6bc4?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "409e6989-ce4c-4d97-9eaa-efd90e2c59b5",
-      "title": "Medication Safety Pharmacist",
+      "id": "9d6ce6c8-ec2f-45d8-abb3-d0724932330b",
+      "title": "Medical & Dental Expert",
       "discipline": "medicine-clinical",
       "track": "medicine-clinical",
       "platform": "Alpheva AI",
-      "pay": "$130\u2013$195/hr",
-      "pay_hourly_low": 130,
-      "pay_hourly_high": 195,
+      "pay": "$150\u2013$200/hr",
+      "pay_hourly_low": 150,
+      "pay_hourly_high": 200,
       "eligibility": "Says open worldwide",
       "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/medication-safety-pharmacist-409e6989ce4c?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+      "url": "https://aitraining.jobs/jobs/medical-dental-expert-9d6ce6c8ec2f?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "baa2ebba-acbf-45e3-8df4-b37ad52a54b4",
@@ -2299,17 +2299,17 @@
       "url": "https://aitraining.jobs/jobs/speech-language-pathologist-expert-14074d041397?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "9d6ce6c8-ec2f-45d8-abb3-d0724932330b",
-      "title": "Medical & Dental Expert",
+      "id": "409e6989-ce4c-4d97-9eaa-efd90e2c59b5",
+      "title": "Medication Safety Pharmacist",
       "discipline": "medicine-clinical",
       "track": "medicine-clinical",
       "platform": "Alpheva AI",
-      "pay": "$150\u2013$200/hr",
-      "pay_hourly_low": 150,
-      "pay_hourly_high": 200,
+      "pay": "$130\u2013$195/hr",
+      "pay_hourly_low": 130,
+      "pay_hourly_high": 195,
       "eligibility": "Says open worldwide",
       "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/medical-dental-expert-9d6ce6c8ec2f?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+      "url": "https://aitraining.jobs/jobs/medication-safety-pharmacist-409e6989ce4c?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "f3348b6c-ffdd-43ed-a7da-560a7b735601",
@@ -2364,19 +2364,6 @@
       "url": "https://aitraining.jobs/jobs/medicine-physician-md-do-doctoral-study-phd-bd557dfe6a56?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "5af9c468-796c-489d-886b-e6219936a4f1",
-      "title": "Physician Expert Panel",
-      "discipline": "medicine-clinical",
-      "track": "medicine-clinical",
-      "platform": "micro1",
-      "pay": "$80\u2013$120/hr",
-      "pay_hourly_low": 80,
-      "pay_hourly_high": 120,
-      "eligibility": "21 countries excluded",
-      "screening_format": "Screen: The Zara AI interview",
-      "url": "https://aitraining.jobs/jobs/physician-expert-panel-5af9c468796c?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "07bb994a-40fe-490d-a01d-8ffa908c6505",
       "title": "Mental Health Expert, Clinical AI Evaluation",
       "discipline": "medicine-clinical",
@@ -2390,17 +2377,17 @@
       "url": "https://aitraining.jobs/jobs/mental-health-expert-clinical-ai-evaluation-07bb994a40fe?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "2af5e10c-ce8f-4d0f-9a55-f541b3f04224",
-      "title": "Surgery Expert",
+      "id": "5af9c468-796c-489d-886b-e6219936a4f1",
+      "title": "Physician Expert Panel",
       "discipline": "medicine-clinical",
       "track": "medicine-clinical",
-      "platform": "Alpheva AI",
-      "pay": "$160\u2013$210/hr",
-      "pay_hourly_low": 160,
-      "pay_hourly_high": 210,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/surgery-expert-2af5e10cce8f?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+      "platform": "micro1",
+      "pay": "$80\u2013$120/hr",
+      "pay_hourly_low": 80,
+      "pay_hourly_high": 120,
+      "eligibility": "21 countries excluded",
+      "screening_format": "Screen: The Zara AI interview",
+      "url": "https://aitraining.jobs/jobs/physician-expert-panel-5af9c468796c?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "7706bd13-2708-4b1d-99af-95a5cdc11723",
@@ -2427,6 +2414,19 @@
       "eligibility": "Only in the United States",
       "screening_format": "Screen: interview + skills check",
       "url": "https://aitraining.jobs/jobs/physician-md-do-ai-training-cc01b04705e2?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "2af5e10c-ce8f-4d0f-9a55-f541b3f04224",
+      "title": "Surgery Expert",
+      "discipline": "medicine-clinical",
+      "track": "medicine-clinical",
+      "platform": "Alpheva AI",
+      "pay": "$160\u2013$210/hr",
+      "pay_hourly_low": 160,
+      "pay_hourly_high": 210,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: Short paid domain assessment",
+      "url": "https://aitraining.jobs/jobs/surgery-expert-2af5e10cce8f?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "1541baca-520a-4625-b642-70001286047e",
@@ -2494,19 +2494,6 @@
       "url": "https://aitraining.jobs/jobs/pharmacist-expert-5a9fc83b0008?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "e65e7bd5-20cb-41a8-992f-c4f76c93fe69",
-      "title": "Clinical Psychology Expert",
-      "discipline": "medicine-clinical",
-      "track": "medicine-clinical",
-      "platform": "Alpheva AI",
-      "pay": "$110\u2013$140/hr",
-      "pay_hourly_low": 110,
-      "pay_hourly_high": 140,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/clinical-psychology-expert-e65e7bd520cb?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "8d3e3287-ece3-43f2-83af-e0394d4daa6d",
       "title": "Internal Medicine Hospitalist",
       "discipline": "medicine-clinical",
@@ -2559,6 +2546,19 @@
       "url": "https://aitraining.jobs/jobs/psychology-phd-dd2ad6cd6663?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
+      "id": "2b7ea5aa-4ed9-463a-a24b-c8e206c4f11d",
+      "title": "Physical Therapist",
+      "discipline": "medicine-clinical",
+      "track": "medicine-clinical",
+      "platform": "IXO",
+      "pay": "$74\u2013$111/hr",
+      "pay_hourly_low": 74,
+      "pay_hourly_high": 111,
+      "eligibility": "Only in the United States",
+      "screening_format": "Screen: AI interview",
+      "url": "https://aitraining.jobs/jobs/physical-therapist-2b7ea5aa4ed9?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
       "id": "6428da7b-09b2-45f1-ac60-dea1c6d27eac",
       "title": "Radiologist / Radiation Sciences Expert (AI Safety)",
       "discipline": "medicine-clinical",
@@ -2572,17 +2572,17 @@
       "url": "https://aitraining.jobs/jobs/radiologist-radiation-sciences-expert-ai-safety-6428da7b09b2?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "2b7ea5aa-4ed9-463a-a24b-c8e206c4f11d",
-      "title": "Physical Therapist",
+      "id": "e65e7bd5-20cb-41a8-992f-c4f76c93fe69",
+      "title": "Clinical Psychology Expert",
       "discipline": "medicine-clinical",
       "track": "medicine-clinical",
-      "platform": "IXO",
-      "pay": "$74\u2013$111/hr",
-      "pay_hourly_low": 74,
-      "pay_hourly_high": 111,
-      "eligibility": "Only in the United States",
-      "screening_format": "Screen: AI interview",
-      "url": "https://aitraining.jobs/jobs/physical-therapist-2b7ea5aa4ed9?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+      "platform": "Alpheva AI",
+      "pay": "$110\u2013$140/hr",
+      "pay_hourly_low": 110,
+      "pay_hourly_high": 140,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: Short paid domain assessment",
+      "url": "https://aitraining.jobs/jobs/clinical-psychology-expert-e65e7bd520cb?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "03a2dcde-3459-4d7f-829e-39450c282029",
@@ -2648,6 +2648,19 @@
       "eligibility": "Only in the United States",
       "screening_format": "Screen: interview + skills check",
       "url": "https://aitraining.jobs/jobs/licensed-physicians-medical-content-reviewer-us-only-remote-freelance-4a8e92190b48?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "72eb3b2a-4e1f-413f-81a3-324e9487f522",
+      "title": "Registered Nurse",
+      "discipline": "medicine-clinical",
+      "track": "medicine-clinical",
+      "platform": "Turing",
+      "pay": null,
+      "pay_hourly_low": null,
+      "pay_hourly_high": null,
+      "eligibility": "Only in the United States",
+      "screening_format": "Screen: AI interview",
+      "url": "https://aitraining.jobs/jobs/registered-nurse-72eb3b2a4e1f?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "d1e6a4f2-0130-4233-9651-8eedcb3662ac",
@@ -2728,32 +2741,6 @@
       "url": "https://aitraining.jobs/jobs/biostatistics-expert-43b003b88306?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "f1da40cb-14ea-4942-92cd-97ac14be77ae",
-      "title": "Resident Medical Specialist (MD/DO)",
-      "discipline": "medicine-clinical",
-      "track": "medicine-clinical",
-      "platform": "Turing",
-      "pay": null,
-      "pay_hourly_low": null,
-      "pay_hourly_high": null,
-      "eligibility": "Only in the United States",
-      "screening_format": "Screen: AI interview",
-      "url": "https://aitraining.jobs/jobs/resident-medical-specialist-md-do-f1da40cb14ea?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
-      "id": "afb96e83-3a58-48d4-9e19-a7ee64c2c234",
-      "title": "Clinical Reasoning Physician",
-      "discipline": "medicine-clinical",
-      "track": "medicine-clinical",
-      "platform": "Alpheva AI",
-      "pay": "$200\u2013$300/hr",
-      "pay_hourly_low": 200,
-      "pay_hourly_high": 300,
-      "eligibility": "Only in the United States",
-      "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/clinical-reasoning-physician-afb96e833a58?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "2aa06217-5f5e-4727-80c7-aff9e90ea9dc",
       "title": "Licensed Clinical Social Worker Expert",
       "discipline": "medicine-clinical",
@@ -2765,6 +2752,19 @@
       "eligibility": "Only in the United States",
       "screening_format": "Screen: interview + skills check",
       "url": "https://aitraining.jobs/jobs/licensed-clinical-social-worker-expert-2aa062175f5e?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "f1da40cb-14ea-4942-92cd-97ac14be77ae",
+      "title": "Resident Medical Specialist (MD/DO)",
+      "discipline": "medicine-clinical",
+      "track": "medicine-clinical",
+      "platform": "Turing",
+      "pay": null,
+      "pay_hourly_low": null,
+      "pay_hourly_high": null,
+      "eligibility": "Only in the United States",
+      "screening_format": "Screen: AI interview",
+      "url": "https://aitraining.jobs/jobs/resident-medical-specialist-md-do-f1da40cb14ea?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "b9031330-ad41-4ebe-8300-eff9728deab4",
@@ -2780,17 +2780,17 @@
       "url": "https://aitraining.jobs/jobs/biostatistician-b9031330ad41?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "72eb3b2a-4e1f-413f-81a3-324e9487f522",
-      "title": "Registered Nurse",
+      "id": "afb96e83-3a58-48d4-9e19-a7ee64c2c234",
+      "title": "Clinical Reasoning Physician",
       "discipline": "medicine-clinical",
       "track": "medicine-clinical",
-      "platform": "Turing",
-      "pay": null,
-      "pay_hourly_low": null,
-      "pay_hourly_high": null,
+      "platform": "Alpheva AI",
+      "pay": "$200\u2013$300/hr",
+      "pay_hourly_low": 200,
+      "pay_hourly_high": 300,
       "eligibility": "Only in the United States",
-      "screening_format": "Screen: AI interview",
-      "url": "https://aitraining.jobs/jobs/registered-nurse-72eb3b2a4e1f?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+      "screening_format": "Screen: Short paid domain assessment",
+      "url": "https://aitraining.jobs/jobs/clinical-reasoning-physician-afb96e833a58?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "407e8af3-5aca-4fee-8afc-1b49621cdbf8",
@@ -2845,19 +2845,6 @@
       "url": "https://aitraining.jobs/jobs/radiologic-technologist-expert-55cf48454abb?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "61ece34f-1c2c-4e6e-9891-4f528e8e5a86",
-      "title": "Social Psychology Expert",
-      "discipline": "medicine-clinical",
-      "track": "medicine-clinical",
-      "platform": "Alpheva AI",
-      "pay": "$120\u2013$150/hr",
-      "pay_hourly_low": 120,
-      "pay_hourly_high": 150,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/social-psychology-expert-61ece34f1c2c?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "c3f992d4-41af-42b0-82c2-a9002196e43c",
       "title": "Clinical Psychologist",
       "discipline": "medicine-clinical",
@@ -2895,6 +2882,19 @@
       "eligibility": "21 countries excluded",
       "screening_format": "Screen: The Zara AI interview",
       "url": "https://aitraining.jobs/jobs/radiologist-562401cdd12d?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "61ece34f-1c2c-4e6e-9891-4f528e8e5a86",
+      "title": "Social Psychology Expert",
+      "discipline": "medicine-clinical",
+      "track": "medicine-clinical",
+      "platform": "Alpheva AI",
+      "pay": "$120\u2013$150/hr",
+      "pay_hourly_low": 120,
+      "pay_hourly_high": 150,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: Short paid domain assessment",
+      "url": "https://aitraining.jobs/jobs/social-psychology-expert-61ece34f1c2c?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "f71736db-9bd4-4b5b-8bcf-7c1f119e7375",
@@ -3118,19 +3118,6 @@
       "url": "https://aitraining.jobs/jobs/pediatrician-fa35823d91f5?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "6e68243d-15da-43fc-9971-c819b84b2f6b",
-      "title": "Nurse Practitioner",
-      "discipline": "medicine-clinical",
-      "track": "medicine-clinical",
-      "platform": "IXO",
-      "pay": "$84\u2013$132/hr",
-      "pay_hourly_low": 84,
-      "pay_hourly_high": 132,
-      "eligibility": "Only in the United States",
-      "screening_format": "Screen: AI interview",
-      "url": "https://aitraining.jobs/jobs/nurse-practitioner-6e68243d15da?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "a308dd96-1a40-48a1-b870-25a6c80d94f9",
       "title": "CDI Specialist",
       "discipline": "medicine-clinical",
@@ -3142,6 +3129,19 @@
       "eligibility": "Only in the United States",
       "screening_format": "Screen: The Zara AI interview",
       "url": "https://aitraining.jobs/jobs/cdi-specialist-a308dd961a40?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "6e68243d-15da-43fc-9971-c819b84b2f6b",
+      "title": "Nurse Practitioner",
+      "discipline": "medicine-clinical",
+      "track": "medicine-clinical",
+      "platform": "IXO",
+      "pay": "$84\u2013$132/hr",
+      "pay_hourly_low": 84,
+      "pay_hourly_high": 132,
+      "eligibility": "Only in the United States",
+      "screening_format": "Screen: AI interview",
+      "url": "https://aitraining.jobs/jobs/nurse-practitioner-6e68243d15da?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "3d2e44fb-7000-406b-aeb3-7bfb87c7523f",
@@ -3170,19 +3170,6 @@
       "url": "https://aitraining.jobs/jobs/pathologists-md-do-paid-ai-project-remote-2ba69c89fbdb?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "147765aa-b586-41a8-b32c-39372c7a6bdb",
-      "title": "Retail Pharmacist",
-      "discipline": "medicine-clinical",
-      "track": "medicine-clinical",
-      "platform": "Turing",
-      "pay": null,
-      "pay_hourly_low": null,
-      "pay_hourly_high": null,
-      "eligibility": "Only in the United States",
-      "screening_format": "Screen: AI interview",
-      "url": "https://aitraining.jobs/jobs/retail-pharmacist-147765aab586?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "631bb79e-7906-4eaf-8536-c8bef30aaca2",
       "title": "Psychologist Expert",
       "discipline": "medicine-clinical",
@@ -3207,6 +3194,19 @@
       "eligibility": "Only in the United States",
       "screening_format": "Screen: The Zara AI interview",
       "url": "https://aitraining.jobs/jobs/psychiatrist-d684086fdfb5?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "147765aa-b586-41a8-b32c-39372c7a6bdb",
+      "title": "Retail Pharmacist",
+      "discipline": "medicine-clinical",
+      "track": "medicine-clinical",
+      "platform": "Turing",
+      "pay": null,
+      "pay_hourly_low": null,
+      "pay_hourly_high": null,
+      "eligibility": "Only in the United States",
+      "screening_format": "Screen: AI interview",
+      "url": "https://aitraining.jobs/jobs/retail-pharmacist-147765aab586?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "23c90826-b976-4d39-961b-a00e0641c647",
@@ -3274,19 +3274,6 @@
       "url": "https://aitraining.jobs/jobs/physical-therapist-expert-673b2f2b2bd5?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "024fba96-503b-4e40-af05-1bcea0303deb",
-      "title": "Inpatient Medical Coder",
-      "discipline": "medicine-clinical",
-      "track": "medicine-clinical",
-      "platform": "micro1",
-      "pay": "$20\u2013$70/hr",
-      "pay_hourly_low": 20,
-      "pay_hourly_high": 70,
-      "eligibility": "21 countries excluded",
-      "screening_format": "Screen: The Zara AI interview",
-      "url": "https://aitraining.jobs/jobs/inpatient-medical-coder-024fba96503b?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "7c3ac27e-b0b6-4585-ad64-1be9ce020ea0",
       "title": "Family Medicine Physician",
       "discipline": "medicine-clinical",
@@ -3298,6 +3285,19 @@
       "eligibility": "Only in the United States",
       "screening_format": "Screen: The Zara AI interview",
       "url": "https://aitraining.jobs/jobs/family-medicine-physician-7c3ac27eb0b6?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "024fba96-503b-4e40-af05-1bcea0303deb",
+      "title": "Inpatient Medical Coder",
+      "discipline": "medicine-clinical",
+      "track": "medicine-clinical",
+      "platform": "micro1",
+      "pay": "$20\u2013$70/hr",
+      "pay_hourly_low": 20,
+      "pay_hourly_high": 70,
+      "eligibility": "21 countries excluded",
+      "screening_format": "Screen: The Zara AI interview",
+      "url": "https://aitraining.jobs/jobs/inpatient-medical-coder-024fba96503b?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "e95064bd-e4c7-48b0-9692-cb29299e7ed4",
@@ -3326,19 +3326,6 @@
       "url": "https://aitraining.jobs/jobs/otolaryngologist-ent-physician-ab15ca6cd660?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "2969e0b4-c8ad-420b-acaa-0c8b25f6d4ce",
-      "title": "Physician Utilization Review Expert",
-      "discipline": "medicine-clinical",
-      "track": "medicine-clinical",
-      "platform": "Alpheva AI",
-      "pay": "$180\u2013$275/hr",
-      "pay_hourly_low": 180,
-      "pay_hourly_high": 275,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/physician-utilization-review-expert-2969e0b4c8ad?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "96068344-532e-4a27-9353-a9deeee0e601",
       "title": "Nurse Practitioner/Physician Assistant",
       "discipline": "medicine-clinical",
@@ -3363,6 +3350,19 @@
       "eligibility": "Only in the United States",
       "screening_format": "Screen: AI interview",
       "url": "https://aitraining.jobs/jobs/hematologist-oncologist-cfac57c25781?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "2969e0b4-c8ad-420b-acaa-0c8b25f6d4ce",
+      "title": "Physician Utilization Review Expert",
+      "discipline": "medicine-clinical",
+      "track": "medicine-clinical",
+      "platform": "Alpheva AI",
+      "pay": "$180\u2013$275/hr",
+      "pay_hourly_low": 180,
+      "pay_hourly_high": 275,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: Short paid domain assessment",
+      "url": "https://aitraining.jobs/jobs/physician-utilization-review-expert-2969e0b4c8ad?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "6b3fa17d-8540-4580-b3e5-3ca6a55fb9e4",
@@ -3885,17 +3885,17 @@
       "url": "https://aitraining.jobs/jobs/corporate-finance-fp-a-expert-4275fb7d521f?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "f7e848c4-97a5-49be-8036-d3a9a7d15b05",
-      "title": "Investment Management Expert",
+      "id": "648c2f61-cfcc-41b9-8567-e30b55f4a980",
+      "title": "Finance Expert",
       "discipline": "finance-accounting",
       "track": "finance-accounting",
       "platform": "Alpheva AI",
-      "pay": "$110\u2013$140/hr",
-      "pay_hourly_low": 110,
-      "pay_hourly_high": 140,
+      "pay": "$90\u2013$120/hr",
+      "pay_hourly_low": 90,
+      "pay_hourly_high": 120,
       "eligibility": "Says open worldwide",
       "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/investment-management-expert-f7e848c497a5?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+      "url": "https://aitraining.jobs/jobs/finance-expert-648c2f61cfcc?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "93eff4c1-537d-4b6d-a621-b646372fe9de",
@@ -3976,19 +3976,6 @@
       "url": "https://aitraining.jobs/jobs/treasury-corporate-financing-expert-898d6f824c03?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "e0311724-a008-4e92-9e23-fb09121f5cd5",
-      "title": "Finance and Operations Leaders: Interview on Reconciliation Infrastructure",
-      "discipline": "finance-accounting",
-      "track": "finance-accounting",
-      "platform": "Terac",
-      "pay": null,
-      "pay_hourly_low": null,
-      "pay_hourly_high": null,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: AI interview",
-      "url": "https://aitraining.jobs/jobs/finance-and-operations-leaders-interview-on-reconciliation-infrastructure-e0311724a008?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "e0e5dad0-ad80-46f2-866a-50bbf83d532b",
       "title": "QuickBooks AI Trainer",
       "discipline": "finance-accounting",
@@ -4000,6 +3987,19 @@
       "eligibility": "Only in the United States",
       "screening_format": "Screen: Program vetting and calibration",
       "url": "https://aitraining.jobs/jobs/quickbooks-ai-trainer-e0e5dad0ad80?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "e0311724-a008-4e92-9e23-fb09121f5cd5",
+      "title": "Finance and Operations Leaders: Interview on Reconciliation Infrastructure",
+      "discipline": "finance-accounting",
+      "track": "finance-accounting",
+      "platform": "Terac",
+      "pay": null,
+      "pay_hourly_low": null,
+      "pay_hourly_high": null,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: AI interview",
+      "url": "https://aitraining.jobs/jobs/finance-and-operations-leaders-interview-on-reconciliation-infrastructure-e0311724a008?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "54d85d3b-8b15-4554-82ae-f0a284dcbcd4",
@@ -4041,17 +4041,17 @@
       "url": "https://aitraining.jobs/jobs/controller-finance-operations-risk-expert-74b3d2b17712?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "7c9ab532-86ff-4bee-9829-97b8e6a9d9af",
-      "title": "Staff & Senior Accountant Expert (Month End Close & Reconciliations)",
+      "id": "f7e848c4-97a5-49be-8036-d3a9a7d15b05",
+      "title": "Investment Management Expert",
       "discipline": "finance-accounting",
       "track": "finance-accounting",
-      "platform": "AfterQuery",
-      "pay": "$115/hr",
-      "pay_hourly_low": 115,
-      "pay_hourly_high": 115,
-      "eligibility": "Open in 30 countries",
-      "screening_format": "Screen: interview + skills check",
-      "url": "https://aitraining.jobs/jobs/staff-senior-accountant-expert-month-end-close-reconciliations-7c9ab53286ff?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+      "platform": "Alpheva AI",
+      "pay": "$110\u2013$140/hr",
+      "pay_hourly_low": 110,
+      "pay_hourly_high": 140,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: Short paid domain assessment",
+      "url": "https://aitraining.jobs/jobs/investment-management-expert-f7e848c497a5?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "e7d965e2-41c9-4a57-944e-89a343a9f9f4",
@@ -4080,19 +4080,6 @@
       "url": "https://aitraining.jobs/jobs/audit-and-controls-reviewer-0ae76077ef85?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "48d393d2-5938-41d2-97fd-0e83901ec799",
-      "title": "Financial Reporting Accountant \u2014 AI Evaluation",
-      "discipline": "finance-accounting",
-      "track": "finance-accounting",
-      "platform": "IXO",
-      "pay": "$119/hr",
-      "pay_hourly_low": 119,
-      "pay_hourly_high": 119,
-      "eligibility": "163 countries excluded",
-      "screening_format": "Screen: AI interview",
-      "url": "https://aitraining.jobs/jobs/financial-reporting-accountant-ai-evaluation-48d393d25938?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "53b7fa5f-3245-4d75-a751-11238bad9c0a",
       "title": "Capital Markets Expert (ECM, DCM, Leveraged Finance)",
       "discipline": "finance-accounting",
@@ -4106,6 +4093,32 @@
       "url": "https://aitraining.jobs/jobs/capital-markets-expert-ecm-dcm-leveraged-finance-53b7fa5f3245?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
+      "id": "48d393d2-5938-41d2-97fd-0e83901ec799",
+      "title": "Financial Reporting Accountant \u2014 AI Evaluation",
+      "discipline": "finance-accounting",
+      "track": "finance-accounting",
+      "platform": "IXO",
+      "pay": "$119/hr",
+      "pay_hourly_low": 119,
+      "pay_hourly_high": 119,
+      "eligibility": "163 countries excluded",
+      "screening_format": "Screen: AI interview",
+      "url": "https://aitraining.jobs/jobs/financial-reporting-accountant-ai-evaluation-48d393d25938?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "7c9ab532-86ff-4bee-9829-97b8e6a9d9af",
+      "title": "Staff & Senior Accountant Expert (Month End Close & Reconciliations)",
+      "discipline": "finance-accounting",
+      "track": "finance-accounting",
+      "platform": "AfterQuery",
+      "pay": "$115/hr",
+      "pay_hourly_low": 115,
+      "pay_hourly_high": 115,
+      "eligibility": "Open in 30 countries",
+      "screening_format": "Screen: interview + skills check",
+      "url": "https://aitraining.jobs/jobs/staff-senior-accountant-expert-month-end-close-reconciliations-7c9ab53286ff?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
       "id": "62507137-350c-4009-9398-0b158c876f65",
       "title": "Credit Analyst Expert (Corporate & Commercial Credit)",
       "discipline": "finance-accounting",
@@ -4117,19 +4130,6 @@
       "eligibility": "Open in 30 countries",
       "screening_format": "Screen: interview + skills check",
       "url": "https://aitraining.jobs/jobs/credit-analyst-expert-corporate-commercial-credit-62507137350c?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
-      "id": "6d1d0247-3e78-49ff-81dc-37fa3dc88fbf",
-      "title": "Tax Research Expert",
-      "discipline": "finance-accounting",
-      "track": "finance-accounting",
-      "platform": "Alpheva AI",
-      "pay": "$140\u2013$210/hr",
-      "pay_hourly_low": 140,
-      "pay_hourly_high": 210,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/tax-research-expert-6d1d02473e78?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "dcc32297-12e4-4fd2-bacf-e0226d462f04",
@@ -4210,19 +4210,6 @@
       "url": "https://aitraining.jobs/jobs/tax-accountant-cpa-realistic-tax-problem-writing-281ec4c57448?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "bedb8cc9-4c21-46c9-a004-2704231f5f18",
-      "title": "Banking Regulatory Compliance Officer",
-      "discipline": "finance-accounting",
-      "track": "finance-accounting",
-      "platform": "Alpheva AI",
-      "pay": "$135\u2013$205/hr",
-      "pay_hourly_low": 135,
-      "pay_hourly_high": 205,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/banking-regulatory-compliance-officer-bedb8cc94c21?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "e0c49bcb-33e5-4c48-a78f-a79bb86026c0",
       "title": "Finance Experts: Develop Investment Scenarios for AI Training",
       "discipline": "finance-accounting",
@@ -4234,6 +4221,19 @@
       "eligibility": "Says open worldwide",
       "screening_format": "Screen: AI interview",
       "url": "https://aitraining.jobs/jobs/finance-experts-develop-investment-scenarios-for-ai-training-e0c49bcb33e5?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "6d1d0247-3e78-49ff-81dc-37fa3dc88fbf",
+      "title": "Tax Research Expert",
+      "discipline": "finance-accounting",
+      "track": "finance-accounting",
+      "platform": "Alpheva AI",
+      "pay": "$140\u2013$210/hr",
+      "pay_hourly_low": 140,
+      "pay_hourly_high": 210,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: Short paid domain assessment",
+      "url": "https://aitraining.jobs/jobs/tax-research-expert-6d1d02473e78?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "b31131ec-aa93-420e-a73a-a1012c2efad9",
@@ -4262,6 +4262,19 @@
       "url": "https://aitraining.jobs/jobs/accountants-auditors-8d8fe2523482?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
+      "id": "32e617b3-61eb-47a6-a916-99328ebb7945",
+      "title": "Finance Expert \u2014 Fundamental Equity Research",
+      "discipline": "finance-accounting",
+      "track": "finance-accounting",
+      "platform": "Applied Work",
+      "pay": null,
+      "pay_hourly_low": null,
+      "pay_hourly_high": null,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: Program vetting and calibration",
+      "url": "https://aitraining.jobs/jobs/finance-expert-fundamental-equity-research-32e617b361eb?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
       "id": "eb1af03a-5455-4aa6-a674-1d7b5e2a3e67",
       "title": "Equity & Credit Research Expert",
       "discipline": "finance-accounting",
@@ -4273,19 +4286,6 @@
       "eligibility": "21 countries excluded",
       "screening_format": "Screen: The Zara AI interview",
       "url": "https://aitraining.jobs/jobs/equity-credit-research-expert-eb1af03a5455?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
-      "id": "c1836c88-6c8f-4629-a2c1-0af2dca2fb89",
-      "title": "Investment Banking and Private Equity Analyst",
-      "discipline": "finance-accounting",
-      "track": "finance-accounting",
-      "platform": "IXO",
-      "pay": "$63\u2013$105/hr",
-      "pay_hourly_low": 63,
-      "pay_hourly_high": 105,
-      "eligibility": "163 countries excluded",
-      "screening_format": "Screen: AI interview",
-      "url": "https://aitraining.jobs/jobs/investment-banking-and-private-equity-analyst-c1836c886c8f?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "ab0c8858-e0e2-4232-9261-8259cf9aafd6",
@@ -4301,17 +4301,17 @@
       "url": "https://aitraining.jobs/jobs/private-equity-private-credit-expert-ai-training-freelance-remote-us-only-ab0c8858e0e2?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "32e617b3-61eb-47a6-a916-99328ebb7945",
-      "title": "Finance Expert \u2014 Fundamental Equity Research",
+      "id": "c1836c88-6c8f-4629-a2c1-0af2dca2fb89",
+      "title": "Investment Banking and Private Equity Analyst",
       "discipline": "finance-accounting",
       "track": "finance-accounting",
-      "platform": "Applied Work",
-      "pay": null,
-      "pay_hourly_low": null,
-      "pay_hourly_high": null,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: Program vetting and calibration",
-      "url": "https://aitraining.jobs/jobs/finance-expert-fundamental-equity-research-32e617b361eb?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+      "platform": "IXO",
+      "pay": "$63\u2013$105/hr",
+      "pay_hourly_low": 63,
+      "pay_hourly_high": 105,
+      "eligibility": "163 countries excluded",
+      "screening_format": "Screen: AI interview",
+      "url": "https://aitraining.jobs/jobs/investment-banking-and-private-equity-analyst-c1836c886c8f?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "194e116a-2bdb-4f50-8038-d6f8af73b3f0",
@@ -4327,6 +4327,19 @@
       "url": "https://aitraining.jobs/jobs/investment-banking-private-equity-expert-194e116a2bdb?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
+      "id": "bedb8cc9-4c21-46c9-a004-2704231f5f18",
+      "title": "Banking Regulatory Compliance Officer",
+      "discipline": "finance-accounting",
+      "track": "finance-accounting",
+      "platform": "Alpheva AI",
+      "pay": "$135\u2013$205/hr",
+      "pay_hourly_low": 135,
+      "pay_hourly_high": 205,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: Short paid domain assessment",
+      "url": "https://aitraining.jobs/jobs/banking-regulatory-compliance-officer-bedb8cc94c21?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
       "id": "6cf81ad2-880f-4fe4-8ebd-cdc9ad17558c",
       "title": "Senior Internal Auditor (SOX and IT Audit)",
       "discipline": "finance-accounting",
@@ -4338,19 +4351,6 @@
       "eligibility": "104 countries excluded",
       "screening_format": "Screen: interview + skills check",
       "url": "https://aitraining.jobs/jobs/senior-internal-auditor-sox-and-it-audit-6cf81ad2880f?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
-      "id": "52dffed9-8960-4d9c-af4a-e1452f08f929",
-      "title": "Behavioral Economics Expert",
-      "discipline": "finance-accounting",
-      "track": "finance-accounting",
-      "platform": "Alpheva AI",
-      "pay": "$180\u2013$230/hr",
-      "pay_hourly_low": 180,
-      "pay_hourly_high": 230,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/behavioral-economics-expert-52dffed98960?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "f985f870-d6e0-4eac-bf27-c22c697f8533",
@@ -4418,19 +4418,6 @@
       "url": "https://aitraining.jobs/jobs/applied-statistician-survey-actuarial-quality-3139d2421515?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "9ebea16a-31a8-48f3-b6db-5f626b87ec68",
-      "title": "Public Finance Expert",
-      "discipline": "finance-accounting",
-      "track": "finance-accounting",
-      "platform": "Alpheva AI",
-      "pay": "$150\u2013$200/hr",
-      "pay_hourly_low": 150,
-      "pay_hourly_high": 200,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/public-finance-expert-9ebea16a31a8?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "4c50717f-990b-4b94-97f4-800e45bc173f",
       "title": "Venture Capital Associate \u2014 AI Evaluation",
       "discipline": "finance-accounting",
@@ -4455,6 +4442,19 @@
       "eligibility": "Says open worldwide",
       "screening_format": "Screen: Program vetting and calibration",
       "url": "https://aitraining.jobs/jobs/finance-expert-regulatory-compliance-d575647a088b?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "9ebea16a-31a8-48f3-b6db-5f626b87ec68",
+      "title": "Public Finance Expert",
+      "discipline": "finance-accounting",
+      "track": "finance-accounting",
+      "platform": "Alpheva AI",
+      "pay": "$150\u2013$200/hr",
+      "pay_hourly_low": 150,
+      "pay_hourly_high": 200,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: Short paid domain assessment",
+      "url": "https://aitraining.jobs/jobs/public-finance-expert-9ebea16a31a8?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "17a575b4-6125-48ba-a7e7-454f83b57769",
@@ -4483,19 +4483,6 @@
       "url": "https://aitraining.jobs/jobs/economics-expert-96748f037df8?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "7e8e36b8-3fc0-4cbe-af34-0c2260e2651f",
-      "title": "Investment Banking M&A Expert",
-      "discipline": "finance-accounting",
-      "track": "finance-accounting",
-      "platform": "Alpheva AI",
-      "pay": "$150\u2013$225/hr",
-      "pay_hourly_low": 150,
-      "pay_hourly_high": 225,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/investment-banking-m-a-expert-7e8e36b83fc0?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "a2a42b67-45bc-484d-87e1-367c9cc892cd",
       "title": "Behavioral Economist Expert",
       "discipline": "finance-accounting",
@@ -4522,19 +4509,6 @@
       "url": "https://aitraining.jobs/jobs/equity-research-analyst-8f719de19bca?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "a7af6dd9-b8c5-4bfb-a331-7cc30dadc3cb",
-      "title": "Insurance Policy Analyst",
-      "discipline": "finance-accounting",
-      "track": "finance-accounting",
-      "platform": "IXO",
-      "pay": "$79/hr",
-      "pay_hourly_low": 79,
-      "pay_hourly_high": 79,
-      "eligibility": "163 countries excluded",
-      "screening_format": "Screen: AI interview",
-      "url": "https://aitraining.jobs/jobs/insurance-policy-analyst-a7af6dd9b8c5?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "d701734b-e4d9-4acc-b4e6-2d8c687f1d9a",
       "title": "Commercial Lines Underwriting Expert",
       "discipline": "finance-accounting",
@@ -4548,6 +4522,19 @@
       "url": "https://aitraining.jobs/jobs/commercial-lines-underwriting-expert-d701734be4d9?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
+      "id": "a7af6dd9-b8c5-4bfb-a331-7cc30dadc3cb",
+      "title": "Insurance Policy Analyst",
+      "discipline": "finance-accounting",
+      "track": "finance-accounting",
+      "platform": "IXO",
+      "pay": "$79/hr",
+      "pay_hourly_low": 79,
+      "pay_hourly_high": 79,
+      "eligibility": "163 countries excluded",
+      "screening_format": "Screen: AI interview",
+      "url": "https://aitraining.jobs/jobs/insurance-policy-analyst-a7af6dd9b8c5?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
       "id": "10dd5869-3a24-4652-85aa-084f5860585f",
       "title": "Econometrics Expert",
       "discipline": "finance-accounting",
@@ -4559,6 +4546,19 @@
       "eligibility": "104 countries excluded",
       "screening_format": "Screen: interview + skills check",
       "url": "https://aitraining.jobs/jobs/econometrics-expert-10dd58693a24?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "7e8e36b8-3fc0-4cbe-af34-0c2260e2651f",
+      "title": "Investment Banking M&A Expert",
+      "discipline": "finance-accounting",
+      "track": "finance-accounting",
+      "platform": "Alpheva AI",
+      "pay": "$150\u2013$225/hr",
+      "pay_hourly_low": 150,
+      "pay_hourly_high": 225,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: Short paid domain assessment",
+      "url": "https://aitraining.jobs/jobs/investment-banking-m-a-expert-7e8e36b83fc0?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "c1263042-3f08-496e-b9d8-150a4a9153a1",
@@ -4626,17 +4626,17 @@
       "url": "https://aitraining.jobs/jobs/quantitative-analyst-finance-91a9b4c6cdc2?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "ad6dac23-b347-4f41-a186-03ff43046e81",
-      "title": "Risk & Insurance Expert",
+      "id": "52dffed9-8960-4d9c-af4a-e1452f08f929",
+      "title": "Behavioral Economics Expert",
       "discipline": "finance-accounting",
       "track": "finance-accounting",
       "platform": "Alpheva AI",
-      "pay": "$150\u2013$200/hr",
-      "pay_hourly_low": 150,
-      "pay_hourly_high": 200,
+      "pay": "$180\u2013$230/hr",
+      "pay_hourly_low": 180,
+      "pay_hourly_high": 230,
       "eligibility": "Says open worldwide",
       "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/risk-insurance-expert-ad6dac23b347?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+      "url": "https://aitraining.jobs/jobs/behavioral-economics-expert-52dffed98960?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "b80b8e47-7efe-490a-98d0-2a2489d82470",
@@ -4665,17 +4665,17 @@
       "url": "https://aitraining.jobs/jobs/quantitative-analyst-expert-b4c5277ac185?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "bbe61868-7608-47a1-ad11-6c32dbf47110",
-      "title": "Banking Expert",
+      "id": "ad6dac23-b347-4f41-a186-03ff43046e81",
+      "title": "Risk & Insurance Expert",
       "discipline": "finance-accounting",
       "track": "finance-accounting",
       "platform": "Alpheva AI",
-      "pay": "$120\u2013$150/hr",
-      "pay_hourly_low": 120,
-      "pay_hourly_high": 150,
+      "pay": "$150\u2013$200/hr",
+      "pay_hourly_low": 150,
+      "pay_hourly_high": 200,
       "eligibility": "Says open worldwide",
       "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/banking-expert-bbe618687608?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+      "url": "https://aitraining.jobs/jobs/risk-insurance-expert-ad6dac23b347?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "f71775c3-091c-4771-aaf0-65717f7ddc90",
@@ -4730,6 +4730,19 @@
       "url": "https://aitraining.jobs/jobs/economists-economic-analysis-for-ai-training-c434ea0510b5?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
+      "id": "bbe61868-7608-47a1-ad11-6c32dbf47110",
+      "title": "Banking Expert",
+      "discipline": "finance-accounting",
+      "track": "finance-accounting",
+      "platform": "Alpheva AI",
+      "pay": "$120\u2013$150/hr",
+      "pay_hourly_low": 120,
+      "pay_hourly_high": 150,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: Short paid domain assessment",
+      "url": "https://aitraining.jobs/jobs/banking-expert-bbe618687608?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
       "id": "8c980a3c-5a88-4c22-9e86-832833c4a80f",
       "title": "Chartered Accountant Expert",
       "discipline": "finance-accounting",
@@ -4743,19 +4756,6 @@
       "url": "https://aitraining.jobs/jobs/chartered-accountant-expert-8c980a3c5a88?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "e2465594-7e8e-4413-8f16-9f8ea643cc2a",
-      "title": "Equity Research Analyst Expert",
-      "discipline": "finance-accounting",
-      "track": "finance-accounting",
-      "platform": "AfterQuery",
-      "pay": "$115/hr",
-      "pay_hourly_low": 115,
-      "pay_hourly_high": 115,
-      "eligibility": "Open in 30 countries",
-      "screening_format": "Screen: interview + skills check",
-      "url": "https://aitraining.jobs/jobs/equity-research-analyst-expert-e24655947e8e?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "6a830f5a-adba-4141-8ba2-532c24473881",
       "title": "Behavioral Economist \u2014 AI Evaluation",
       "discipline": "finance-accounting",
@@ -4767,6 +4767,19 @@
       "eligibility": "163 countries excluded",
       "screening_format": "Screen: AI interview",
       "url": "https://aitraining.jobs/jobs/behavioral-economist-ai-evaluation-6a830f5aadba?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "e2465594-7e8e-4413-8f16-9f8ea643cc2a",
+      "title": "Equity Research Analyst Expert",
+      "discipline": "finance-accounting",
+      "track": "finance-accounting",
+      "platform": "AfterQuery",
+      "pay": "$115/hr",
+      "pay_hourly_low": 115,
+      "pay_hourly_high": 115,
+      "eligibility": "Open in 30 countries",
+      "screening_format": "Screen: interview + skills check",
+      "url": "https://aitraining.jobs/jobs/equity-research-analyst-expert-e24655947e8e?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "5c6297c9-ec12-4aa2-8948-26d02309952d",
@@ -4795,19 +4808,6 @@
       "url": "https://aitraining.jobs/jobs/financial-consulting-expert-be50594cff70?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "2912172e-2238-4cc9-89cf-83445eabf8ff",
-      "title": "Audit Professionals: Paid Review of Financial Controls",
-      "discipline": "finance-accounting",
-      "track": "finance-accounting",
-      "platform": "Terac",
-      "pay": null,
-      "pay_hourly_low": null,
-      "pay_hourly_high": null,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: AI interview",
-      "url": "https://aitraining.jobs/jobs/audit-professionals-paid-review-of-financial-controls-2912172e2238?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "2808c95f-0d21-458c-94c1-b9dcb5407758",
       "title": "Quantitative Researcher \u2014 AI Evaluation",
       "discipline": "finance-accounting",
@@ -4834,17 +4834,17 @@
       "url": "https://aitraining.jobs/jobs/quantitative-rates-researcher-dee77bf1c9b7?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "648c2f61-cfcc-41b9-8567-e30b55f4a980",
-      "title": "Finance Expert",
+      "id": "00baf5d5-6b02-4f36-b286-d8d3e1e1514e",
+      "title": "P&C Insurance Experts: AI Training Tasks",
       "discipline": "finance-accounting",
       "track": "finance-accounting",
-      "platform": "Alpheva AI",
-      "pay": "$90\u2013$120/hr",
-      "pay_hourly_low": 90,
-      "pay_hourly_high": 120,
+      "platform": "Terac",
+      "pay": "$100/hr",
+      "pay_hourly_low": 100,
+      "pay_hourly_high": 100,
       "eligibility": "Says open worldwide",
-      "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/finance-expert-648c2f61cfcc?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+      "screening_format": "Screen: AI interview",
+      "url": "https://aitraining.jobs/jobs/p-c-insurance-experts-ai-training-tasks-00baf5d56b02?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "cca97bdd-6d0a-4f4e-afe4-bde36635c1da",
@@ -4873,17 +4873,17 @@
       "url": "https://aitraining.jobs/jobs/venture-capital-analyst-0d35434c6fed?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "00baf5d5-6b02-4f36-b286-d8d3e1e1514e",
-      "title": "P&C Insurance Experts: AI Training Tasks",
+      "id": "2912172e-2238-4cc9-89cf-83445eabf8ff",
+      "title": "Audit Professionals: Paid Review of Financial Controls",
       "discipline": "finance-accounting",
       "track": "finance-accounting",
       "platform": "Terac",
-      "pay": "$100/hr",
-      "pay_hourly_low": 100,
-      "pay_hourly_high": 100,
+      "pay": null,
+      "pay_hourly_low": null,
+      "pay_hourly_high": null,
       "eligibility": "Says open worldwide",
       "screening_format": "Screen: AI interview",
-      "url": "https://aitraining.jobs/jobs/p-c-insurance-experts-ai-training-tasks-00baf5d56b02?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+      "url": "https://aitraining.jobs/jobs/audit-professionals-paid-review-of-financial-controls-2912172e2238?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "8ce68530-d6b8-44ae-8704-91d3ed660c1e",
@@ -4977,19 +4977,6 @@
       "url": "https://aitraining.jobs/jobs/senior-insurance-claims-expert-liability-property-contents-a58132fa22a8?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "841cd77e-b412-4597-b672-0e83642efefe",
-      "title": "Tax Expert",
-      "discipline": "finance-accounting",
-      "track": "finance-accounting",
-      "platform": "Alpheva AI",
-      "pay": "$160\u2013$210/hr",
-      "pay_hourly_low": 160,
-      "pay_hourly_high": 210,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/tax-expert-841cd77eb412?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "50e66269-3de7-481c-ba7f-b92aca7bb3b8",
       "title": "Investment Banking Analyst",
       "discipline": "finance-accounting",
@@ -5016,19 +5003,6 @@
       "url": "https://aitraining.jobs/jobs/financial-ai-workflow-evaluation-specialist-ceae1b02447b?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "c501ef8a-665f-4b85-a7b2-63b2f6c4aa7c",
-      "title": "Finance Expert",
-      "discipline": "finance-accounting",
-      "track": "finance-accounting",
-      "platform": "AfterQuery",
-      "pay": "$100\u2013$200/hr",
-      "pay_hourly_low": 100,
-      "pay_hourly_high": 200,
-      "eligibility": "Only in the United States",
-      "screening_format": "Screen: interview + skills check",
-      "url": "https://aitraining.jobs/jobs/finance-expert-c501ef8a665f?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "c6910a4f-b277-44df-a783-d8ca18de559b",
       "title": "Actuary \u2014 AI Evaluation",
       "discipline": "finance-accounting",
@@ -5040,6 +5014,19 @@
       "eligibility": "163 countries excluded",
       "screening_format": "Screen: AI interview",
       "url": "https://aitraining.jobs/jobs/actuary-ai-evaluation-c6910a4fb277?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "c501ef8a-665f-4b85-a7b2-63b2f6c4aa7c",
+      "title": "Finance Expert",
+      "discipline": "finance-accounting",
+      "track": "finance-accounting",
+      "platform": "AfterQuery",
+      "pay": "$100\u2013$200/hr",
+      "pay_hourly_low": 100,
+      "pay_hourly_high": 200,
+      "eligibility": "Only in the United States",
+      "screening_format": "Screen: interview + skills check",
+      "url": "https://aitraining.jobs/jobs/finance-expert-c501ef8a665f?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "24a8314f-7d35-4011-a34f-f3ccfd76eaa5",
@@ -5066,19 +5053,6 @@
       "eligibility": "21 countries excluded",
       "screening_format": "Screen: The Zara AI interview",
       "url": "https://aitraining.jobs/jobs/investment-banking-associate-13f6b36f9ae8?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
-      "id": "bd8cca9b-03bb-4370-8784-daa8cc4d26d9",
-      "title": "Accounting Expert",
-      "discipline": "finance-accounting",
-      "track": "finance-accounting",
-      "platform": "Alpheva AI",
-      "pay": "$100\u2013$130/hr",
-      "pay_hourly_low": 100,
-      "pay_hourly_high": 130,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/accounting-expert-bd8cca9b03bb?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "c65f4464-5b45-43c6-a284-6cd119d10468",
@@ -5120,6 +5094,19 @@
       "url": "https://aitraining.jobs/jobs/equity-research-workflow-reviewer-4290fada19d5?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
+      "id": "bd8cca9b-03bb-4370-8784-daa8cc4d26d9",
+      "title": "Accounting Expert",
+      "discipline": "finance-accounting",
+      "track": "finance-accounting",
+      "platform": "Alpheva AI",
+      "pay": "$100\u2013$130/hr",
+      "pay_hourly_low": 100,
+      "pay_hourly_high": 130,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: Short paid domain assessment",
+      "url": "https://aitraining.jobs/jobs/accounting-expert-bd8cca9b03bb?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
       "id": "5decf729-9cd1-4464-93fd-32882d16a25a",
       "title": "Accounting Student / Junior Tax Associate, Tax Problem Writing",
       "discipline": "finance-accounting",
@@ -5144,6 +5131,19 @@
       "eligibility": "163 countries excluded",
       "screening_format": "Screen: AI interview",
       "url": "https://aitraining.jobs/jobs/quantitative-analyst-ai-evaluation-8bc0d6433456?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "841cd77e-b412-4597-b672-0e83642efefe",
+      "title": "Tax Expert",
+      "discipline": "finance-accounting",
+      "track": "finance-accounting",
+      "platform": "Alpheva AI",
+      "pay": "$160\u2013$210/hr",
+      "pay_hourly_low": 160,
+      "pay_hourly_high": 210,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: Short paid domain assessment",
+      "url": "https://aitraining.jobs/jobs/tax-expert-841cd77eb412?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "120adb9b-0293-461a-9660-8e9c92e7b239",
@@ -5224,19 +5224,6 @@
       "url": "https://aitraining.jobs/jobs/quantitative-research-expert-0cebcfa34ca5?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "62d06934-6990-4b29-9aba-de4af7ddc4a0",
-      "title": "Accounting Intern",
-      "discipline": "finance-accounting",
-      "track": "finance-accounting",
-      "platform": "Alpheva AI",
-      "pay": null,
-      "pay_hourly_low": null,
-      "pay_hourly_high": null,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/accounting-intern-62d069346990?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "41e77bbe-5142-488e-b223-a182deaf3048",
       "title": "Finance Practitioner \u2014 Scenario Author and Reviewer",
       "discipline": "finance-accounting",
@@ -5263,17 +5250,17 @@
       "url": "https://aitraining.jobs/jobs/financial-advisor-expert-e0755edde499?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "b1803477-5324-45b9-b4d2-01bffc9e4f2e",
-      "title": "Finance Intern",
+      "id": "28369be8-bd30-494e-9bb5-9ef158eb5b8f",
+      "title": "Property Claims and Disaster Inspector",
       "discipline": "finance-accounting",
       "track": "finance-accounting",
-      "platform": "Alpheva AI",
-      "pay": null,
-      "pay_hourly_low": null,
-      "pay_hourly_high": null,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/finance-intern-b18034775324?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+      "platform": "micro1",
+      "pay": "$20\u2013$60/hr",
+      "pay_hourly_low": 20,
+      "pay_hourly_high": 60,
+      "eligibility": "Only in the United States",
+      "screening_format": "Screen: The Zara AI interview",
+      "url": "https://aitraining.jobs/jobs/property-claims-and-disaster-inspector-28369be8bd30?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "e1ef7746-a641-4c35-927e-c976f9204850",
@@ -5287,19 +5274,6 @@
       "eligibility": "163 countries excluded",
       "screening_format": "Screen: AI interview",
       "url": "https://aitraining.jobs/jobs/econometrics-researcher-ai-evaluation-e1ef7746a641?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
-      "id": "28369be8-bd30-494e-9bb5-9ef158eb5b8f",
-      "title": "Property Claims and Disaster Inspector",
-      "discipline": "finance-accounting",
-      "track": "finance-accounting",
-      "platform": "micro1",
-      "pay": "$20\u2013$60/hr",
-      "pay_hourly_low": 20,
-      "pay_hourly_high": 60,
-      "eligibility": "Only in the United States",
-      "screening_format": "Screen: The Zara AI interview",
-      "url": "https://aitraining.jobs/jobs/property-claims-and-disaster-inspector-28369be8bd30?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "3c9005e4-9418-44ab-8e7f-bf1f7e5c4fa1",
@@ -5328,17 +5302,17 @@
       "url": "https://aitraining.jobs/jobs/tax-preparer-individual-income-tax-form-1040-ty2025-ea-cpa-386a209d381a?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "da0cca26-75da-4888-b889-e5bb2b4cbd86",
-      "title": "CPA Technical Accounting Expert",
+      "id": "62d06934-6990-4b29-9aba-de4af7ddc4a0",
+      "title": "Accounting Intern",
       "discipline": "finance-accounting",
       "track": "finance-accounting",
       "platform": "Alpheva AI",
-      "pay": "$125\u2013$190/hr",
-      "pay_hourly_low": 125,
-      "pay_hourly_high": 190,
+      "pay": null,
+      "pay_hourly_low": null,
+      "pay_hourly_high": null,
       "eligibility": "Says open worldwide",
       "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/cpa-technical-accounting-expert-da0cca2675da?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+      "url": "https://aitraining.jobs/jobs/accounting-intern-62d069346990?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "e848e3e3-3d4c-482a-ae1e-239ea26dac64",
@@ -5352,6 +5326,19 @@
       "eligibility": "Only in the United States",
       "screening_format": "Screen: The Zara AI interview",
       "url": "https://aitraining.jobs/jobs/senior-accounting-expert-cpa-ea-e848e3e33d4c?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "da0cca26-75da-4888-b889-e5bb2b4cbd86",
+      "title": "CPA Technical Accounting Expert",
+      "discipline": "finance-accounting",
+      "track": "finance-accounting",
+      "platform": "Alpheva AI",
+      "pay": "$125\u2013$190/hr",
+      "pay_hourly_low": 125,
+      "pay_hourly_high": 190,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: Short paid domain assessment",
+      "url": "https://aitraining.jobs/jobs/cpa-technical-accounting-expert-da0cca2675da?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "08b42fb4-abd8-479b-8dfe-f0a52f45a49d",
@@ -5380,6 +5367,19 @@
       "url": "https://aitraining.jobs/jobs/health-economics-expert-ce27c0dcd698?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
+      "id": "b1803477-5324-45b9-b4d2-01bffc9e4f2e",
+      "title": "Finance Intern",
+      "discipline": "finance-accounting",
+      "track": "finance-accounting",
+      "platform": "Alpheva AI",
+      "pay": null,
+      "pay_hourly_low": null,
+      "pay_hourly_high": null,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: Short paid domain assessment",
+      "url": "https://aitraining.jobs/jobs/finance-intern-b18034775324?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
       "id": "2785d55b-2fbb-46ab-bb9a-5a3f28c7a0a7",
       "title": "Federal Government Auditor",
       "discipline": "finance-accounting",
@@ -5406,19 +5406,6 @@
       "url": "https://aitraining.jobs/jobs/senior-accounting-finance-advisors-305b34d5166d?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "a7d6bb54-b0c7-4e16-a358-d9668e4532c1",
-      "title": "Forensic Accountant \u2014 AI Evaluation",
-      "discipline": "finance-accounting",
-      "track": "finance-accounting",
-      "platform": "IXO",
-      "pay": "$119/hr",
-      "pay_hourly_low": 119,
-      "pay_hourly_high": 119,
-      "eligibility": "163 countries excluded",
-      "screening_format": "Screen: AI interview",
-      "url": "https://aitraining.jobs/jobs/forensic-accountant-ai-evaluation-a7d6bb54b0c7?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "fdfc0a53-53d3-4ac7-995c-915669720315",
       "title": "Senior Healthcare Actuary (US-Remote)",
       "discipline": "finance-accounting",
@@ -5430,6 +5417,19 @@
       "eligibility": "Only in the United States",
       "screening_format": "Screen: interview + skills check",
       "url": "https://aitraining.jobs/jobs/senior-healthcare-actuary-us-remote-fdfc0a5353d3?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "a7d6bb54-b0c7-4e16-a358-d9668e4532c1",
+      "title": "Forensic Accountant \u2014 AI Evaluation",
+      "discipline": "finance-accounting",
+      "track": "finance-accounting",
+      "platform": "IXO",
+      "pay": "$119/hr",
+      "pay_hourly_low": 119,
+      "pay_hourly_high": 119,
+      "eligibility": "163 countries excluded",
+      "screening_format": "Screen: AI interview",
+      "url": "https://aitraining.jobs/jobs/forensic-accountant-ai-evaluation-a7d6bb54b0c7?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "67231b8c-9520-4057-878f-e982126a64aa",
@@ -5458,19 +5458,6 @@
       "url": "https://aitraining.jobs/jobs/senior-marine-cargo-and-draft-surveyor-f996908d5220?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "49a44171-9b5f-4162-b212-f31f8981dd9a",
-      "title": "Vehicle and Equipment Auction Inspector",
-      "discipline": "finance-accounting",
-      "track": "finance-accounting",
-      "platform": "micro1",
-      "pay": "$20\u2013$60/hr",
-      "pay_hourly_low": 20,
-      "pay_hourly_high": 60,
-      "eligibility": "21 countries excluded",
-      "screening_format": "Screen: The Zara AI interview",
-      "url": "https://aitraining.jobs/jobs/vehicle-and-equipment-auction-inspector-49a441719b5f?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "220289e7-2d8c-4423-b32f-c39d5ed4793d",
       "title": "Insurance Claims Expert, Liability and Property",
       "discipline": "finance-accounting",
@@ -5482,6 +5469,19 @@
       "eligibility": "Only in the United States",
       "screening_format": "Screen: The Zara AI interview",
       "url": "https://aitraining.jobs/jobs/insurance-claims-expert-liability-and-property-220289e72d8c?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "49a44171-9b5f-4162-b212-f31f8981dd9a",
+      "title": "Vehicle and Equipment Auction Inspector",
+      "discipline": "finance-accounting",
+      "track": "finance-accounting",
+      "platform": "micro1",
+      "pay": "$20\u2013$60/hr",
+      "pay_hourly_low": 20,
+      "pay_hourly_high": 60,
+      "eligibility": "21 countries excluded",
+      "screening_format": "Screen: The Zara AI interview",
+      "url": "https://aitraining.jobs/jobs/vehicle-and-equipment-auction-inspector-49a441719b5f?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "0f0b7e52-3587-42ef-a397-41245ddc531d",
@@ -5822,17 +5822,17 @@
       "url": "https://aitraining.jobs/jobs/legal-expert-ai-trainer-63db8a5efa25?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "bb1bd3b7-579f-4233-bafc-34e3a3c72625",
-      "title": "Civil Litigation Expert",
+      "id": "54f8dba1-7f99-488b-a255-3f48371f001b",
+      "title": "Criminal Law Expert",
       "discipline": "law-legal",
       "track": "law-legal",
       "platform": "Alpheva AI",
-      "pay": "$120\u2013$150/hr",
-      "pay_hourly_low": 120,
-      "pay_hourly_high": 150,
+      "pay": "$150\u2013$200/hr",
+      "pay_hourly_low": 150,
+      "pay_hourly_high": 200,
       "eligibility": "Says open worldwide",
       "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/civil-litigation-expert-bb1bd3b7579f?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+      "url": "https://aitraining.jobs/jobs/criminal-law-expert-54f8dba17f99?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "3ccb19c3-3919-431e-9e8d-22d864bb94f5",
@@ -5913,19 +5913,6 @@
       "url": "https://aitraining.jobs/jobs/legal-specialist-attorney-or-paralegal-remote-contract-engagement-468b4f818ee8?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "f8ae2347-86b0-490e-8940-98cef6636787",
-      "title": "Legal Expert, Risk & Compliance (Licensed US Lawyer)",
-      "discipline": "law-legal",
-      "track": "law-legal",
-      "platform": "Applied Work",
-      "pay": null,
-      "pay_hourly_low": null,
-      "pay_hourly_high": null,
-      "eligibility": "Only in the United States",
-      "screening_format": "Screen: Program vetting and calibration",
-      "url": "https://aitraining.jobs/jobs/legal-expert-risk-compliance-licensed-us-lawyer-f8ae234786b0?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "10f61fd4-2d7b-445d-aade-8975911ed535",
       "title": "Contract Law Expert",
       "discipline": "law-legal",
@@ -5937,6 +5924,19 @@
       "eligibility": "Says open worldwide",
       "screening_format": "Screen: Short paid domain assessment",
       "url": "https://aitraining.jobs/jobs/contract-law-expert-10f61fd42d7b?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "f8ae2347-86b0-490e-8940-98cef6636787",
+      "title": "Legal Expert, Risk & Compliance (Licensed US Lawyer)",
+      "discipline": "law-legal",
+      "track": "law-legal",
+      "platform": "Applied Work",
+      "pay": null,
+      "pay_hourly_low": null,
+      "pay_hourly_high": null,
+      "eligibility": "Only in the United States",
+      "screening_format": "Screen: Program vetting and calibration",
+      "url": "https://aitraining.jobs/jobs/legal-expert-risk-compliance-licensed-us-lawyer-f8ae234786b0?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "36009f8e-a3b4-42e2-ba98-be9c8713cea2",
@@ -5963,6 +5963,19 @@
       "eligibility": "21 countries excluded",
       "screening_format": "Screen: The Zara AI interview",
       "url": "https://aitraining.jobs/jobs/paralegal-and-law-school-students-e83bcd17f1fb?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "bb1bd3b7-579f-4233-bafc-34e3a3c72625",
+      "title": "Civil Litigation Expert",
+      "discipline": "law-legal",
+      "track": "law-legal",
+      "platform": "Alpheva AI",
+      "pay": "$120\u2013$150/hr",
+      "pay_hourly_low": 120,
+      "pay_hourly_high": 150,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: Short paid domain assessment",
+      "url": "https://aitraining.jobs/jobs/civil-litigation-expert-bb1bd3b7579f?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "c35cbeda-0886-44f9-987c-bd83346b6172",
@@ -6054,19 +6067,6 @@
       "eligibility": "Only in the United States",
       "screening_format": "Screen: The Zara AI interview",
       "url": "https://aitraining.jobs/jobs/legal-expert-litigation-disputes-db0e492d407c?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
-      "id": "54f8dba1-7f99-488b-a255-3f48371f001b",
-      "title": "Criminal Law Expert",
-      "discipline": "law-legal",
-      "track": "law-legal",
-      "platform": "Alpheva AI",
-      "pay": "$150\u2013$200/hr",
-      "pay_hourly_low": 150,
-      "pay_hourly_high": 200,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/criminal-law-expert-54f8dba17f99?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "fc44e760-b540-418d-9ddd-2a0e614db1ed",
@@ -6199,6 +6199,19 @@
       "url": "https://aitraining.jobs/jobs/legal-expert-entertainment-law-895fcd67a5ad?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
+      "id": "5e9ea9e8-7779-49fa-b31f-3b70a80c65e3",
+      "title": "Funds Attorney",
+      "discipline": "law-legal",
+      "track": "law-legal",
+      "platform": "micro1",
+      "pay": "$90\u2013$110/hr",
+      "pay_hourly_low": 90,
+      "pay_hourly_high": 110,
+      "eligibility": "21 countries excluded",
+      "screening_format": "Screen: The Zara AI interview",
+      "url": "https://aitraining.jobs/jobs/funds-attorney-5e9ea9e87779?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
       "id": "3f7de2d9-7ecc-4cdc-b2c3-769d70cc084a",
       "title": "Legal Expert (Property Law)",
       "discipline": "law-legal",
@@ -6251,19 +6264,6 @@
       "url": "https://aitraining.jobs/jobs/general-counsel-c770500848cd?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "53b8621b-e732-451e-9036-93a2aae413df",
-      "title": "Military Legal Advisor",
-      "discipline": "law-legal",
-      "track": "law-legal",
-      "platform": "micro1",
-      "pay": "$50\u2013$100/hr",
-      "pay_hourly_low": 50,
-      "pay_hourly_high": 100,
-      "eligibility": "21 countries excluded",
-      "screening_format": "Screen: The Zara AI interview",
-      "url": "https://aitraining.jobs/jobs/military-legal-advisor-53b8621be732?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "1a066e16-fb81-404c-a56e-fe76e3c89ec8",
       "title": "Intellectual Property Law Expert",
       "discipline": "law-legal",
@@ -6277,17 +6277,17 @@
       "url": "https://aitraining.jobs/jobs/intellectual-property-law-expert-1a066e16fb81?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "811bfb82-3c61-4e7d-858c-7ede5e99de8c",
-      "title": "Corporate M&A Attorney",
+      "id": "53b8621b-e732-451e-9036-93a2aae413df",
+      "title": "Military Legal Advisor",
       "discipline": "law-legal",
       "track": "law-legal",
-      "platform": "Alpheva AI",
-      "pay": "$175\u2013$275/hr",
-      "pay_hourly_low": 175,
-      "pay_hourly_high": 275,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/corporate-m-a-attorney-811bfb823c61?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+      "platform": "micro1",
+      "pay": "$50\u2013$100/hr",
+      "pay_hourly_low": 50,
+      "pay_hourly_high": 100,
+      "eligibility": "21 countries excluded",
+      "screening_format": "Screen: The Zara AI interview",
+      "url": "https://aitraining.jobs/jobs/military-legal-advisor-53b8621be732?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "b57f8caf-1411-45d5-a846-d36f060ba7bb",
@@ -6314,6 +6314,19 @@
       "eligibility": "21 countries excluded",
       "screening_format": "Screen: The Zara AI interview",
       "url": "https://aitraining.jobs/jobs/legal-expert-patent-litigation-f270179bc7be?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "811bfb82-3c61-4e7d-858c-7ede5e99de8c",
+      "title": "Corporate M&A Attorney",
+      "discipline": "law-legal",
+      "track": "law-legal",
+      "platform": "Alpheva AI",
+      "pay": "$175\u2013$275/hr",
+      "pay_hourly_low": 175,
+      "pay_hourly_high": 275,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: Short paid domain assessment",
+      "url": "https://aitraining.jobs/jobs/corporate-m-a-attorney-811bfb823c61?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "a3be019a-f49e-48e8-a33f-2dc52ef905c9",
@@ -6472,19 +6485,6 @@
       "url": "https://aitraining.jobs/jobs/personal-injury-lawyer-a6772a268053?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "a3720112-445a-47ca-b388-0e8dd95f49c5",
-      "title": "Commercial Attorney",
-      "discipline": "law-legal",
-      "track": "law-legal",
-      "platform": "micro1",
-      "pay": "$90\u2013$110/hr",
-      "pay_hourly_low": 90,
-      "pay_hourly_high": 110,
-      "eligibility": "Only in the United States",
-      "screening_format": "Screen: The Zara AI interview",
-      "url": "https://aitraining.jobs/jobs/commercial-attorney-a3720112445a?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "50096e59-1cc5-4917-b6fa-565cf89901f0",
       "title": "Commercial Litigation Drafting Attorney",
       "discipline": "law-legal",
@@ -6496,6 +6496,19 @@
       "eligibility": "Only in the United States",
       "screening_format": "Screen: AI interview",
       "url": "https://aitraining.jobs/jobs/commercial-litigation-drafting-attorney-50096e591cc5?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "a3720112-445a-47ca-b388-0e8dd95f49c5",
+      "title": "Commercial Attorney",
+      "discipline": "law-legal",
+      "track": "law-legal",
+      "platform": "micro1",
+      "pay": "$90\u2013$110/hr",
+      "pay_hourly_low": 90,
+      "pay_hourly_high": 110,
+      "eligibility": "Only in the United States",
+      "screening_format": "Screen: The Zara AI interview",
+      "url": "https://aitraining.jobs/jobs/commercial-attorney-a3720112445a?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "7750249d-4b88-4adb-8065-ecc717b440ee",
@@ -6680,19 +6693,6 @@
       "url": "https://aitraining.jobs/jobs/legal-expert-food-and-drug-law-8ea63ce935a7?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "26d3397a-2cf8-405e-9d2a-b5f1ccb8ebd6",
-      "title": "Derivatives Counsel (ISDA Specialist)",
-      "discipline": "law-legal",
-      "track": "law-legal",
-      "platform": "micro1",
-      "pay": "$150\u2013$200/hr",
-      "pay_hourly_low": 150,
-      "pay_hourly_high": 200,
-      "eligibility": "Only in the United States",
-      "screening_format": "Screen: The Zara AI interview",
-      "url": "https://aitraining.jobs/jobs/derivatives-counsel-isda-specialist-26d3397a2cf8?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "f4b0c124-4d88-4a65-94fb-399274e320b6",
       "title": "Healthcare & FDA Regulatory Law Expert",
       "discipline": "law-legal",
@@ -6704,6 +6704,19 @@
       "eligibility": "Only in the United States",
       "screening_format": "Screen: AI interview",
       "url": "https://aitraining.jobs/jobs/healthcare-fda-regulatory-law-expert-f4b0c1244d88?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "26d3397a-2cf8-405e-9d2a-b5f1ccb8ebd6",
+      "title": "Derivatives Counsel (ISDA Specialist)",
+      "discipline": "law-legal",
+      "track": "law-legal",
+      "platform": "micro1",
+      "pay": "$150\u2013$200/hr",
+      "pay_hourly_low": 150,
+      "pay_hourly_high": 200,
+      "eligibility": "Only in the United States",
+      "screening_format": "Screen: The Zara AI interview",
+      "url": "https://aitraining.jobs/jobs/derivatives-counsel-isda-specialist-26d3397a2cf8?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "3a2d8d8d-7bb5-4ff6-b640-30de202f2ecb",
@@ -7109,17 +7122,17 @@
       "url": "https://aitraining.jobs/jobs/analytical-physical-chemist-ce2e1b1d2b57?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "3653eb2f-05b5-4ce7-8a14-e6b867015b42",
-      "title": "Mathematics Expert",
+      "id": "886c80d2-93e9-4421-921b-8e625d41fb88",
+      "title": "Pharma & Biotech Expert",
       "discipline": "stem-phd",
       "track": "stem-phd",
       "platform": "Alpheva AI",
-      "pay": "$90\u2013$120/hr",
-      "pay_hourly_low": 90,
-      "pay_hourly_high": 120,
+      "pay": "$190\u2013$240/hr",
+      "pay_hourly_low": 190,
+      "pay_hourly_high": 240,
       "eligibility": "Says open worldwide",
       "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/mathematics-expert-3653eb2f05b5?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+      "url": "https://aitraining.jobs/jobs/pharma-biotech-expert-886c80d293e9?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "395a944c-d345-42a0-9125-2fcea7f6e6f3",
@@ -7135,30 +7148,17 @@
       "url": "https://aitraining.jobs/jobs/research-scientist-ai-evaluation-project-atlas-phd-microbiology-wet-labs-bio-395a944cd345?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "d8ece11c-4e39-4ee1-b167-c9581ecf3920",
-      "title": "Process & Chemical Plant Engineer",
+      "id": "725dd0be-9e2f-4df8-a809-372254027293",
+      "title": "Biology Expert",
       "discipline": "stem-phd",
       "track": "stem-phd",
       "platform": "AfterQuery",
-      "pay": "$50/hr",
-      "pay_hourly_low": 50,
-      "pay_hourly_high": 50,
+      "pay": "$60\u2013$120/hr",
+      "pay_hourly_low": 60,
+      "pay_hourly_high": 120,
       "eligibility": "104 countries excluded",
       "screening_format": "Screen: interview + skills check",
-      "url": "https://aitraining.jobs/jobs/process-chemical-plant-engineer-d8ece11c4e39?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
-      "id": "79baf2bb-d981-46fb-910f-3cfdee9fe4ca",
-      "title": "Experienced Mechanical Engineers: Writing Expert-Level Problems for AI",
-      "discipline": "stem-phd",
-      "track": "stem-phd",
-      "platform": "Terac",
-      "pay": "$1,200/task",
-      "pay_hourly_low": null,
-      "pay_hourly_high": null,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: AI interview",
-      "url": "https://aitraining.jobs/jobs/experienced-mechanical-engineers-writing-expert-level-problems-for-ai-79baf2bbd981?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+      "url": "https://aitraining.jobs/jobs/biology-expert-725dd0be9e2f?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "b80c541c-3b2c-4419-9b34-2c2abaf67894",
@@ -7174,17 +7174,17 @@
       "url": "https://aitraining.jobs/jobs/environmental-science-and-engineering-specialist-b80c541c3b2c?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "1eb8aace-7035-4404-8ad6-6064a3ca60e7",
-      "title": "Biology Expert, AI Trainer",
+      "id": "3653eb2f-05b5-4ce7-8a14-e6b867015b42",
+      "title": "Mathematics Expert",
       "discipline": "stem-phd",
       "track": "stem-phd",
-      "platform": "Sovrano AI",
-      "pay": "$40\u2013$125/hr",
-      "pay_hourly_low": 40,
-      "pay_hourly_high": 125,
-      "eligibility": "Open in 5 countries",
-      "screening_format": "Screen: AI interview",
-      "url": "https://aitraining.jobs/jobs/biology-expert-ai-trainer-1eb8aace7035?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+      "platform": "Alpheva AI",
+      "pay": "$90\u2013$120/hr",
+      "pay_hourly_low": 90,
+      "pay_hourly_high": 120,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: Short paid domain assessment",
+      "url": "https://aitraining.jobs/jobs/mathematics-expert-3653eb2f05b5?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "8a409863-94a8-423b-bf33-8185ef909e45",
@@ -7200,17 +7200,30 @@
       "url": "https://aitraining.jobs/jobs/regulatory-affairs-specialist-8a40986394a8?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "725dd0be-9e2f-4df8-a809-372254027293",
-      "title": "Biology Expert",
+      "id": "1eb8aace-7035-4404-8ad6-6064a3ca60e7",
+      "title": "Biology Expert, AI Trainer",
+      "discipline": "stem-phd",
+      "track": "stem-phd",
+      "platform": "Sovrano AI",
+      "pay": "$40\u2013$125/hr",
+      "pay_hourly_low": 40,
+      "pay_hourly_high": 125,
+      "eligibility": "Open in 5 countries",
+      "screening_format": "Screen: AI interview",
+      "url": "https://aitraining.jobs/jobs/biology-expert-ai-trainer-1eb8aace7035?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "d8ece11c-4e39-4ee1-b167-c9581ecf3920",
+      "title": "Process & Chemical Plant Engineer",
       "discipline": "stem-phd",
       "track": "stem-phd",
       "platform": "AfterQuery",
-      "pay": "$60\u2013$120/hr",
-      "pay_hourly_low": 60,
-      "pay_hourly_high": 120,
+      "pay": "$50/hr",
+      "pay_hourly_low": 50,
+      "pay_hourly_high": 50,
       "eligibility": "104 countries excluded",
       "screening_format": "Screen: interview + skills check",
-      "url": "https://aitraining.jobs/jobs/biology-expert-725dd0be9e2f?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+      "url": "https://aitraining.jobs/jobs/process-chemical-plant-engineer-d8ece11c4e39?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "b290e576-faf5-4836-95e2-d860503876a6",
@@ -7278,17 +7291,30 @@
       "url": "https://aitraining.jobs/jobs/computational-materials-science-researcher-task-author-be79af6f0fd9?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "3a798cfa-c738-46cb-b327-1121ce8ee067",
-      "title": "Biology Expert",
+      "id": "3d144d8f-0e94-4544-b022-e3937d32a158",
+      "title": "Civil Engineering Expert",
       "discipline": "stem-phd",
       "track": "stem-phd",
       "platform": "Alpheva AI",
-      "pay": "$120\u2013$150/hr",
-      "pay_hourly_low": 120,
-      "pay_hourly_high": 150,
+      "pay": "$90\u2013$120/hr",
+      "pay_hourly_low": 90,
+      "pay_hourly_high": 120,
       "eligibility": "Says open worldwide",
       "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/biology-expert-3a798cfac738?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+      "url": "https://aitraining.jobs/jobs/civil-engineering-expert-3d144d8f0e94?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "79baf2bb-d981-46fb-910f-3cfdee9fe4ca",
+      "title": "Experienced Mechanical Engineers: Writing Expert-Level Problems for AI",
+      "discipline": "stem-phd",
+      "track": "stem-phd",
+      "platform": "Terac",
+      "pay": "$1,200/task",
+      "pay_hourly_low": null,
+      "pay_hourly_high": null,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: AI interview",
+      "url": "https://aitraining.jobs/jobs/experienced-mechanical-engineers-writing-expert-level-problems-for-ai-79baf2bbd981?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "256abd55-3771-4d37-915d-6a5b9dfa34be",
@@ -7317,6 +7343,19 @@
       "url": "https://aitraining.jobs/jobs/computational-physics-astrophysics-researcher-task-author-18f8cddbb751?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
+      "id": "f78b2af9-91bf-4a0d-b3e6-28f5042f75f9",
+      "title": "Earth Science Expert",
+      "discipline": "stem-phd",
+      "track": "stem-phd",
+      "platform": "Alpheva AI",
+      "pay": "$150\u2013$200/hr",
+      "pay_hourly_low": 150,
+      "pay_hourly_high": 200,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: Short paid domain assessment",
+      "url": "https://aitraining.jobs/jobs/earth-science-expert-f78b2af991bf?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
       "id": "0905abd3-6d58-42a3-988f-d59e3523e19b",
       "title": "Manufacturing Expert",
       "discipline": "stem-phd",
@@ -7330,19 +7369,6 @@
       "url": "https://aitraining.jobs/jobs/manufacturing-expert-0905abd36d58?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "3403c13e-b6de-44a2-b3ed-9de6f8243249",
-      "title": "Chemistry Expert",
-      "discipline": "stem-phd",
-      "track": "stem-phd",
-      "platform": "Alpheva AI",
-      "pay": "$110\u2013$140/hr",
-      "pay_hourly_low": 110,
-      "pay_hourly_high": 140,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/chemistry-expert-3403c13eb6de?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "e6007740-ea2d-4951-b638-6741c4926cce",
       "title": "Computational Biology & Bioinformatics Researcher (Task Author)",
       "discipline": "stem-phd",
@@ -7354,6 +7380,19 @@
       "eligibility": "104 countries excluded",
       "screening_format": "Screen: interview + skills check",
       "url": "https://aitraining.jobs/jobs/computational-biology-bioinformatics-researcher-task-author-e6007740ea2d?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "447e24c9-04de-4bd0-93f9-963f4883f54d",
+      "title": "Mechanical Engineering Expert",
+      "discipline": "stem-phd",
+      "track": "stem-phd",
+      "platform": "Alpheva AI",
+      "pay": "$170\u2013$220/hr",
+      "pay_hourly_low": 170,
+      "pay_hourly_high": 220,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: Short paid domain assessment",
+      "url": "https://aitraining.jobs/jobs/mechanical-engineering-expert-447e24c904de?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "aa73fefd-9bbb-4f64-8d08-36ae03dd47b7",
@@ -7447,17 +7486,17 @@
       "url": "https://aitraining.jobs/jobs/earth-science-geology-expert-c629ddfd13c9?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "3cadc2cb-d894-41a3-8e28-f58e581c75ba",
-      "title": "Manufacturing Expert",
+      "id": "3a798cfa-c738-46cb-b327-1121ce8ee067",
+      "title": "Biology Expert",
       "discipline": "stem-phd",
       "track": "stem-phd",
       "platform": "Alpheva AI",
-      "pay": "$90\u2013$120/hr",
-      "pay_hourly_low": 90,
-      "pay_hourly_high": 120,
+      "pay": "$120\u2013$150/hr",
+      "pay_hourly_low": 120,
+      "pay_hourly_high": 150,
       "eligibility": "Says open worldwide",
       "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/manufacturing-expert-3cadc2cbd894?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+      "url": "https://aitraining.jobs/jobs/biology-expert-3a798cfac738?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "dc2e4fd2-68b9-4171-b875-342aa09a8b69",
@@ -7538,6 +7577,19 @@
       "url": "https://aitraining.jobs/jobs/biology-specialist-836327d23037?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
+      "id": "3403c13e-b6de-44a2-b3ed-9de6f8243249",
+      "title": "Chemistry Expert",
+      "discipline": "stem-phd",
+      "track": "stem-phd",
+      "platform": "Alpheva AI",
+      "pay": "$110\u2013$140/hr",
+      "pay_hourly_low": 110,
+      "pay_hourly_high": 140,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: Short paid domain assessment",
+      "url": "https://aitraining.jobs/jobs/chemistry-expert-3403c13eb6de?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
       "id": "a9872d00-5089-47dd-8ca3-baf38c65635c",
       "title": "Operations Research & Applied Mathematics Specialist",
       "discipline": "stem-phd",
@@ -7562,19 +7614,6 @@
       "eligibility": "Open in 5 countries",
       "screening_format": "Screen: AI interview",
       "url": "https://aitraining.jobs/jobs/chemical-engineering-expert-ai-trainer-38314e688c64?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
-      "id": "85989827-117c-492c-aa13-b4bde111dc6e",
-      "title": "Regulatory Affairs Expert",
-      "discipline": "stem-phd",
-      "track": "stem-phd",
-      "platform": "Alpheva AI",
-      "pay": "$160\u2013$210/hr",
-      "pay_hourly_low": 160,
-      "pay_hourly_high": 210,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/regulatory-affairs-expert-85989827117c?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "a916bf33-cd6c-428c-bc7c-dd895ec8d5c9",
@@ -7668,19 +7707,6 @@
       "url": "https://aitraining.jobs/jobs/materials-scientist-nanoparticle-sizing-lot-release-c7c5e75ef576?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "9226bc54-6b9b-4698-9af2-45eaf2d8a07b",
-      "title": "Geology Expert",
-      "discipline": "stem-phd",
-      "track": "stem-phd",
-      "platform": "Alpheva AI",
-      "pay": "$90\u2013$120/hr",
-      "pay_hourly_low": 90,
-      "pay_hourly_high": 120,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/geology-expert-9226bc546b9b?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "0d0ecc02-7486-42dc-a609-bd7a4948bed2",
       "title": "Life Sciences Expert, AI Trainer",
       "discipline": "stem-phd",
@@ -7692,6 +7718,19 @@
       "eligibility": "Open in 5 countries",
       "screening_format": "Screen: AI interview",
       "url": "https://aitraining.jobs/jobs/life-sciences-expert-ai-trainer-0d0ecc027486?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "3cadc2cb-d894-41a3-8e28-f58e581c75ba",
+      "title": "Manufacturing Expert",
+      "discipline": "stem-phd",
+      "track": "stem-phd",
+      "platform": "Alpheva AI",
+      "pay": "$90\u2013$120/hr",
+      "pay_hourly_low": 90,
+      "pay_hourly_high": 120,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: Short paid domain assessment",
+      "url": "https://aitraining.jobs/jobs/manufacturing-expert-3cadc2cbd894?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "9867a31a-715d-4ecf-80a4-02e4874bd5c4",
@@ -7733,19 +7772,6 @@
       "url": "https://aitraining.jobs/jobs/research-mathematician-paper-writing-peer-review-8466fcd812d9?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "ff50c112-ef00-469d-b9ec-4c528d362f51",
-      "title": "Statistician & Experimentation Expert",
-      "discipline": "stem-phd",
-      "track": "stem-phd",
-      "platform": "AfterQuery",
-      "pay": "$80\u2013$150/hr",
-      "pay_hourly_low": 80,
-      "pay_hourly_high": 150,
-      "eligibility": "104 countries excluded",
-      "screening_format": "Screen: interview + skills check",
-      "url": "https://aitraining.jobs/jobs/statistician-experimentation-expert-ff50c112ef00?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "4a2c7594-6d30-438b-8111-b9157a919b23",
       "title": "Chemical Engineering Expert",
       "discipline": "stem-phd",
@@ -7757,6 +7783,19 @@
       "eligibility": "Says open worldwide",
       "screening_format": "Screen: Short paid domain assessment",
       "url": "https://aitraining.jobs/jobs/chemical-engineering-expert-4a2c75946d30?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "ff50c112-ef00-469d-b9ec-4c528d362f51",
+      "title": "Statistician & Experimentation Expert",
+      "discipline": "stem-phd",
+      "track": "stem-phd",
+      "platform": "AfterQuery",
+      "pay": "$80\u2013$150/hr",
+      "pay_hourly_low": 80,
+      "pay_hourly_high": 150,
+      "eligibility": "104 countries excluded",
+      "screening_format": "Screen: interview + skills check",
+      "url": "https://aitraining.jobs/jobs/statistician-experimentation-expert-ff50c112ef00?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "54582cf9-03d0-44f9-8e27-7a4befe975f1",
@@ -7850,6 +7889,19 @@
       "url": "https://aitraining.jobs/jobs/power-systems-protection-engineer-225f40335dcf?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
+      "id": "85989827-117c-492c-aa13-b4bde111dc6e",
+      "title": "Regulatory Affairs Expert",
+      "discipline": "stem-phd",
+      "track": "stem-phd",
+      "platform": "Alpheva AI",
+      "pay": "$160\u2013$210/hr",
+      "pay_hourly_low": 160,
+      "pay_hourly_high": 210,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: Short paid domain assessment",
+      "url": "https://aitraining.jobs/jobs/regulatory-affairs-expert-85989827117c?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
       "id": "3be1c5df-e861-4042-a79a-1c3109ee48cf",
       "title": "Computational Chemistry Researcher (Task Author)",
       "discipline": "stem-phd",
@@ -7876,19 +7928,6 @@
       "url": "https://aitraining.jobs/jobs/chemistry-expert-d68cf8a2135f?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "acf511fa-381d-4dcb-befb-12fc653f8ffb",
-      "title": "Construction Expert",
-      "discipline": "stem-phd",
-      "track": "stem-phd",
-      "platform": "AfterQuery",
-      "pay": "$75/hr",
-      "pay_hourly_low": 75,
-      "pay_hourly_high": 75,
-      "eligibility": "104 countries excluded",
-      "screening_format": "Screen: interview + skills check",
-      "url": "https://aitraining.jobs/jobs/construction-expert-acf511fa381d?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "7622d037-67c2-4729-8766-8b17e91e1957",
       "title": "Senior Construction Trades Foreman and Estimator",
       "discipline": "stem-phd",
@@ -7900,6 +7939,19 @@
       "eligibility": "21 countries excluded",
       "screening_format": "Screen: The Zara AI interview",
       "url": "https://aitraining.jobs/jobs/senior-construction-trades-foreman-and-estimator-7622d03767c2?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "acf511fa-381d-4dcb-befb-12fc653f8ffb",
+      "title": "Construction Expert",
+      "discipline": "stem-phd",
+      "track": "stem-phd",
+      "platform": "AfterQuery",
+      "pay": "$75/hr",
+      "pay_hourly_low": 75,
+      "pay_hourly_high": 75,
+      "eligibility": "104 countries excluded",
+      "screening_format": "Screen: interview + skills check",
+      "url": "https://aitraining.jobs/jobs/construction-expert-acf511fa381d?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "47657b6f-266a-4c8b-9344-67ba52004829",
@@ -7954,19 +8006,6 @@
       "url": "https://aitraining.jobs/jobs/physics-expert-f5b79c27148c?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "447e24c9-04de-4bd0-93f9-963f4883f54d",
-      "title": "Mechanical Engineering Expert",
-      "discipline": "stem-phd",
-      "track": "stem-phd",
-      "platform": "Alpheva AI",
-      "pay": "$170\u2013$220/hr",
-      "pay_hourly_low": 170,
-      "pay_hourly_high": 220,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/mechanical-engineering-expert-447e24c904de?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "07d728c4-1c58-46b8-bdc9-96ee3d0cda86",
       "title": "Electrical Engineering Expert, AI Trainer",
       "discipline": "stem-phd",
@@ -7993,6 +8032,19 @@
       "url": "https://aitraining.jobs/jobs/pharmacovigilance-expert-88f2e03b91b1?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
+      "id": "9226bc54-6b9b-4698-9af2-45eaf2d8a07b",
+      "title": "Geology Expert",
+      "discipline": "stem-phd",
+      "track": "stem-phd",
+      "platform": "Alpheva AI",
+      "pay": "$90\u2013$120/hr",
+      "pay_hourly_low": 90,
+      "pay_hourly_high": 120,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: Short paid domain assessment",
+      "url": "https://aitraining.jobs/jobs/geology-expert-9226bc546b9b?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
       "id": "1a36ba6f-ab6c-4210-a971-8eb019a62824",
       "title": "Computational Mathematics Researcher (Task Author)",
       "discipline": "stem-phd",
@@ -8017,19 +8069,6 @@
       "eligibility": "104 countries excluded",
       "screening_format": "Screen: interview + skills check",
       "url": "https://aitraining.jobs/jobs/mechanical-engineering-expert-76811e00e8fb?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
-      "id": "886c80d2-93e9-4421-921b-8e625d41fb88",
-      "title": "Pharma & Biotech Expert",
-      "discipline": "stem-phd",
-      "track": "stem-phd",
-      "platform": "Alpheva AI",
-      "pay": "$190\u2013$240/hr",
-      "pay_hourly_low": 190,
-      "pay_hourly_high": 240,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/pharma-biotech-expert-886c80d293e9?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "19c361c7-dc76-468e-ab77-6ed657d5038c",
@@ -8071,19 +8110,6 @@
       "url": "https://aitraining.jobs/jobs/industrial-engineer-manufacturing-9579ab2983c4?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "3d144d8f-0e94-4544-b022-e3937d32a158",
-      "title": "Civil Engineering Expert",
-      "discipline": "stem-phd",
-      "track": "stem-phd",
-      "platform": "Alpheva AI",
-      "pay": "$90\u2013$120/hr",
-      "pay_hourly_low": 90,
-      "pay_hourly_high": 120,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/civil-engineering-expert-3d144d8f0e94?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "01ac6538-71d6-4216-a06f-c68a6821e714",
       "title": "AI Trainer (Earth & Environmental Sciences)",
       "discipline": "stem-phd",
@@ -8108,19 +8134,6 @@
       "eligibility": "163 countries excluded",
       "screening_format": "Screen: AI interview",
       "url": "https://aitraining.jobs/jobs/materials-engineering-specialist-b67070344fd7?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
-      "id": "f78b2af9-91bf-4a0d-b3e6-28f5042f75f9",
-      "title": "Earth Science Expert",
-      "discipline": "stem-phd",
-      "track": "stem-phd",
-      "platform": "Alpheva AI",
-      "pay": "$150\u2013$200/hr",
-      "pay_hourly_low": 150,
-      "pay_hourly_high": 200,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/earth-science-expert-f78b2af991bf?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "d579257a-555c-47df-a731-77faa1098d13",
@@ -8253,19 +8266,6 @@
       "url": "https://aitraining.jobs/jobs/bioinformatics-computational-genomics-expert-c3d1813ad169?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "3a766db0-5329-4353-b959-1b770acd84bc",
-      "title": "Statistics Expert",
-      "discipline": "stem-phd",
-      "track": "stem-phd",
-      "platform": "Alpheva AI",
-      "pay": "$160\u2013$210/hr",
-      "pay_hourly_low": 160,
-      "pay_hourly_high": 210,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/statistics-expert-3a766db05329?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "bd93d339-6df0-42d0-83ee-de9dd1c1b14e",
       "title": "Science Teacher Expert",
       "discipline": "stem-phd",
@@ -8331,17 +8331,17 @@
       "url": "https://aitraining.jobs/jobs/computational-biologist-proteomics-single-cell-or-pharmacology-d5852f12c041?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "503eb96d-e710-407b-8a59-45227beba671",
-      "title": "Biopharma Clinical Operations Expert",
+      "id": "95979b74-07eb-4e4a-a0c4-913251e6be43",
+      "title": "Mechanical Engineering Expert",
       "discipline": "stem-phd",
       "track": "stem-phd",
-      "platform": "Alpheva AI",
-      "pay": "$130\u2013$200/hr",
-      "pay_hourly_low": 130,
-      "pay_hourly_high": 200,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/biopharma-clinical-operations-expert-503eb96de710?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+      "platform": "micro1",
+      "pay": "$60\u2013$120/hr",
+      "pay_hourly_low": 60,
+      "pay_hourly_high": 120,
+      "eligibility": "21 countries excluded",
+      "screening_format": "Screen: The Zara AI interview",
+      "url": "https://aitraining.jobs/jobs/mechanical-engineering-expert-95979b7407eb?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "a673b66a-64eb-4f5b-94bf-d301f74f4671",
@@ -8357,19 +8357,6 @@
       "url": "https://aitraining.jobs/jobs/aerospace-engineer-expert-a673b66a64eb?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "95979b74-07eb-4e4a-a0c4-913251e6be43",
-      "title": "Mechanical Engineering Expert",
-      "discipline": "stem-phd",
-      "track": "stem-phd",
-      "platform": "micro1",
-      "pay": "$60\u2013$120/hr",
-      "pay_hourly_low": 60,
-      "pay_hourly_high": 120,
-      "eligibility": "21 countries excluded",
-      "screening_format": "Screen: The Zara AI interview",
-      "url": "https://aitraining.jobs/jobs/mechanical-engineering-expert-95979b7407eb?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "a058d8a8-371e-4d45-b418-850fd8c37122",
       "title": "Materials Characterisation Scientist",
       "discipline": "stem-phd",
@@ -8381,19 +8368,6 @@
       "eligibility": "104 countries excluded",
       "screening_format": "Screen: interview + skills check",
       "url": "https://aitraining.jobs/jobs/materials-characterisation-scientist-a058d8a8371e?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
-      "id": "f12a6e18-d4b7-4ff0-9c3b-4fc850f27740",
-      "title": "Polymer Scientist (Plastics & Additives Formulation)",
-      "discipline": "stem-phd",
-      "track": "stem-phd",
-      "platform": "micro1",
-      "pay": "$60\u2013$100/hr",
-      "pay_hourly_low": 60,
-      "pay_hourly_high": 100,
-      "eligibility": "21 countries excluded",
-      "screening_format": "Screen: The Zara AI interview",
-      "url": "https://aitraining.jobs/jobs/polymer-scientist-plastics-additives-formulation-f12a6e18d4b7?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "4710d4c7-da07-4e4a-9412-cf9e62c8010a",
@@ -8409,6 +8383,19 @@
       "url": "https://aitraining.jobs/jobs/electrical-engineering-expert-4710d4c7da07?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
+      "id": "f12a6e18-d4b7-4ff0-9c3b-4fc850f27740",
+      "title": "Polymer Scientist (Plastics & Additives Formulation)",
+      "discipline": "stem-phd",
+      "track": "stem-phd",
+      "platform": "micro1",
+      "pay": "$60\u2013$100/hr",
+      "pay_hourly_low": 60,
+      "pay_hourly_high": 100,
+      "eligibility": "21 countries excluded",
+      "screening_format": "Screen: The Zara AI interview",
+      "url": "https://aitraining.jobs/jobs/polymer-scientist-plastics-additives-formulation-f12a6e18d4b7?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
       "id": "0b39ac21-2a76-48da-8c1b-2cc5a36178bb",
       "title": "Electrical Engineer Expert",
       "discipline": "stem-phd",
@@ -8420,6 +8407,19 @@
       "eligibility": "104 countries excluded",
       "screening_format": "Screen: interview + skills check",
       "url": "https://aitraining.jobs/jobs/electrical-engineer-expert-0b39ac212a76?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "3a766db0-5329-4353-b959-1b770acd84bc",
+      "title": "Statistics Expert",
+      "discipline": "stem-phd",
+      "track": "stem-phd",
+      "platform": "Alpheva AI",
+      "pay": "$160\u2013$210/hr",
+      "pay_hourly_low": 160,
+      "pay_hourly_high": 210,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: Short paid domain assessment",
+      "url": "https://aitraining.jobs/jobs/statistics-expert-3a766db05329?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "ecefca8f-7e24-4a5b-8c6e-6251338df13c",
@@ -8474,6 +8474,19 @@
       "url": "https://aitraining.jobs/jobs/biology-phd-expert-ai-annotation-9fed129640b8?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
+      "id": "503eb96d-e710-407b-8a59-45227beba671",
+      "title": "Biopharma Clinical Operations Expert",
+      "discipline": "stem-phd",
+      "track": "stem-phd",
+      "platform": "Alpheva AI",
+      "pay": "$130\u2013$200/hr",
+      "pay_hourly_low": 130,
+      "pay_hourly_high": 200,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: Short paid domain assessment",
+      "url": "https://aitraining.jobs/jobs/biopharma-clinical-operations-expert-503eb96de710?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
       "id": "b46b512a-8e87-4c70-9899-d2aded38ebb9",
       "title": "Natural Sciences Education Specialist",
       "discipline": "stem-phd",
@@ -8500,19 +8513,6 @@
       "url": "https://aitraining.jobs/jobs/optics-and-photonics-specialist-c8ba6038ca46?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "96dd4fb5-3974-4d70-a061-212be8051b0f",
-      "title": "Biomedical Engineer Expert",
-      "discipline": "stem-phd",
-      "track": "stem-phd",
-      "platform": "AfterQuery",
-      "pay": "$108/hr",
-      "pay_hourly_low": 108,
-      "pay_hourly_high": 108,
-      "eligibility": "104 countries excluded",
-      "screening_format": "Screen: interview + skills check",
-      "url": "https://aitraining.jobs/jobs/biomedical-engineer-expert-96dd4fb53974?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "97e1f524-f883-4507-94ca-0df906f98035",
       "title": "Mechanical Engineering Expert, AI Trainer",
       "discipline": "stem-phd",
@@ -8524,6 +8524,19 @@
       "eligibility": "Open in 5 countries",
       "screening_format": "Screen: AI interview",
       "url": "https://aitraining.jobs/jobs/mechanical-engineering-expert-ai-trainer-97e1f524f883?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "96dd4fb5-3974-4d70-a061-212be8051b0f",
+      "title": "Biomedical Engineer Expert",
+      "discipline": "stem-phd",
+      "track": "stem-phd",
+      "platform": "AfterQuery",
+      "pay": "$108/hr",
+      "pay_hourly_low": 108,
+      "pay_hourly_high": 108,
+      "eligibility": "104 countries excluded",
+      "screening_format": "Screen: interview + skills check",
+      "url": "https://aitraining.jobs/jobs/biomedical-engineer-expert-96dd4fb53974?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "16b0d4b8-5907-46e4-b4a5-a10113be21ab",
@@ -8604,6 +8617,19 @@
       "url": "https://aitraining.jobs/jobs/materials-science-expert-ai-safety-a00763fefe0a?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
+      "id": "d16aee2b-3ade-482d-99f5-e3bfd98ece07",
+      "title": "Manufacturing Specialist (Fusion360 CAM)",
+      "discipline": "stem-phd",
+      "track": "stem-phd",
+      "platform": "micro1",
+      "pay": "$60\u2013$100/hr",
+      "pay_hourly_low": 60,
+      "pay_hourly_high": 100,
+      "eligibility": "21 countries excluded",
+      "screening_format": "Screen: The Zara AI interview",
+      "url": "https://aitraining.jobs/jobs/manufacturing-specialist-fusion360-cam-d16aee2b3ade?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
       "id": "976a8bef-649e-4aaf-bb45-41b06c3d5574",
       "title": "Statistics and Experimentation Specialist",
       "discipline": "stem-phd",
@@ -8643,19 +8669,6 @@
       "url": "https://aitraining.jobs/jobs/physics-expert-ai-trainer-b305c6008a44?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "da82cc29-85ea-47e8-b99b-8407b28aea7f",
-      "title": "Sensors, Electronics, and Communications SME",
-      "discipline": "stem-phd",
-      "track": "stem-phd",
-      "platform": "micro1",
-      "pay": "$80\u2013$250/hr",
-      "pay_hourly_low": 80,
-      "pay_hourly_high": 250,
-      "eligibility": "Only in the United States",
-      "screening_format": "Screen: The Zara AI interview",
-      "url": "https://aitraining.jobs/jobs/sensors-electronics-and-communications-sme-da82cc2985ea?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "36f3f5a8-c29c-42b2-a235-e5435b8e2f8a",
       "title": "Scientific Computing Research Expert",
       "discipline": "stem-phd",
@@ -8667,6 +8680,19 @@
       "eligibility": "104 countries excluded",
       "screening_format": "Screen: interview + skills check",
       "url": "https://aitraining.jobs/jobs/scientific-computing-research-expert-36f3f5a8c29c?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "da82cc29-85ea-47e8-b99b-8407b28aea7f",
+      "title": "Sensors, Electronics, and Communications SME",
+      "discipline": "stem-phd",
+      "track": "stem-phd",
+      "platform": "micro1",
+      "pay": "$80\u2013$250/hr",
+      "pay_hourly_low": 80,
+      "pay_hourly_high": 250,
+      "eligibility": "Only in the United States",
+      "screening_format": "Screen: The Zara AI interview",
+      "url": "https://aitraining.jobs/jobs/sensors-electronics-and-communications-sme-da82cc2985ea?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "efa4b1b2-603c-4df1-ae14-60ee62f545b9",
@@ -8695,19 +8721,6 @@
       "url": "https://aitraining.jobs/jobs/students-across-all-disciplines-masters-phd-145b9134bfe0?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "81d8a230-d458-4845-bce9-c12177d655c3",
-      "title": "Engineering PhD",
-      "discipline": "stem-phd",
-      "track": "stem-phd",
-      "platform": "micro1",
-      "pay": "$80\u2013$95/hr",
-      "pay_hourly_low": 80,
-      "pay_hourly_high": 95,
-      "eligibility": "21 countries excluded",
-      "screening_format": "Screen: The Zara AI interview",
-      "url": "https://aitraining.jobs/jobs/engineering-phd-81d8a230d458?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "5a88503d-424c-4e79-a87b-4e32ef33626a",
       "title": "Computational Materials Science Expert",
       "discipline": "stem-phd",
@@ -8734,17 +8747,17 @@
       "url": "https://aitraining.jobs/jobs/explosives-energetic-materials-engineer-ai-safety-17945e3a2b18?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "18cebc98-047f-4818-aae3-8d386584c9b7",
-      "title": "Materials Science Expert",
+      "id": "81d8a230-d458-4845-bce9-c12177d655c3",
+      "title": "Engineering PhD",
       "discipline": "stem-phd",
       "track": "stem-phd",
       "platform": "micro1",
-      "pay": "$60\u2013$120/hr",
-      "pay_hourly_low": 60,
-      "pay_hourly_high": 120,
+      "pay": "$80\u2013$95/hr",
+      "pay_hourly_low": 80,
+      "pay_hourly_high": 95,
       "eligibility": "21 countries excluded",
       "screening_format": "Screen: The Zara AI interview",
-      "url": "https://aitraining.jobs/jobs/materials-science-expert-18cebc98047f?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+      "url": "https://aitraining.jobs/jobs/engineering-phd-81d8a230d458?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "6d4cb021-fed2-4024-94d1-e3ac774d3b53",
@@ -8760,17 +8773,17 @@
       "url": "https://aitraining.jobs/jobs/structural-engineer-expert-6d4cb021fed2?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "1f231676-da69-4f80-8113-4d1648291431",
-      "title": "Quant Intern",
+      "id": "18cebc98-047f-4818-aae3-8d386584c9b7",
+      "title": "Materials Science Expert",
       "discipline": "stem-phd",
       "track": "stem-phd",
-      "platform": "Alpheva AI",
-      "pay": null,
-      "pay_hourly_low": null,
-      "pay_hourly_high": null,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/quant-intern-1f231676da69?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+      "platform": "micro1",
+      "pay": "$60\u2013$120/hr",
+      "pay_hourly_low": 60,
+      "pay_hourly_high": 120,
+      "eligibility": "21 countries excluded",
+      "screening_format": "Screen: The Zara AI interview",
+      "url": "https://aitraining.jobs/jobs/materials-science-expert-18cebc98047f?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "6865dfe3-c095-4574-befa-379515799a03",
@@ -8825,6 +8838,19 @@
       "url": "https://aitraining.jobs/jobs/ai-trainer-life-sciences-d51f793220db?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
+      "id": "1f231676-da69-4f80-8113-4d1648291431",
+      "title": "Quant Intern",
+      "discipline": "stem-phd",
+      "track": "stem-phd",
+      "platform": "Alpheva AI",
+      "pay": null,
+      "pay_hourly_low": null,
+      "pay_hourly_high": null,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: Short paid domain assessment",
+      "url": "https://aitraining.jobs/jobs/quant-intern-1f231676da69?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
       "id": "0f27dcb2-4cea-4051-96ca-edddf4e931a2",
       "title": "5-Axis & Mill-Turn CAM Expert",
       "discipline": "stem-phd",
@@ -8836,19 +8862,6 @@
       "eligibility": "Open in 20 countries",
       "screening_format": "Screen: The Zara AI interview",
       "url": "https://aitraining.jobs/jobs/5-axis-mill-turn-cam-expert-0f27dcb24cea?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
-      "id": "d16aee2b-3ade-482d-99f5-e3bfd98ece07",
-      "title": "Manufacturing Specialist (Fusion360 CAM)",
-      "discipline": "stem-phd",
-      "track": "stem-phd",
-      "platform": "micro1",
-      "pay": "$60\u2013$100/hr",
-      "pay_hourly_low": 60,
-      "pay_hourly_high": 100,
-      "eligibility": "21 countries excluded",
-      "screening_format": "Screen: The Zara AI interview",
-      "url": "https://aitraining.jobs/jobs/manufacturing-specialist-fusion360-cam-d16aee2b3ade?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "fd006779-e169-4e9a-ba11-3a3789b4b279",
@@ -9410,19 +9423,6 @@
       "url": "https://aitraining.jobs/jobs/military-intelligence-expert-russian-speaking-d8d5e220b024?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "d900227f-405a-4247-bdb2-fe324c4ab9b8",
-      "title": "Military Operations & IHL Expert",
-      "discipline": "stem-phd",
-      "track": "stem-phd",
-      "platform": "micro1",
-      "pay": "$50\u2013$90/hr",
-      "pay_hourly_low": 50,
-      "pay_hourly_high": 90,
-      "eligibility": "21 countries excluded",
-      "screening_format": "Screen: The Zara AI interview",
-      "url": "https://aitraining.jobs/jobs/military-operations-ihl-expert-d900227f405a?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "9a271f8e-3677-4673-8528-df282accfbf0",
       "title": "Military Operations Expert \u2013 French Speaking",
       "discipline": "stem-phd",
@@ -9434,6 +9434,19 @@
       "eligibility": "21 countries excluded",
       "screening_format": "Screen: The Zara AI interview",
       "url": "https://aitraining.jobs/jobs/military-operations-expert-french-speaking-9a271f8e3677?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "d900227f-405a-4247-bdb2-fe324c4ab9b8",
+      "title": "Military Operations & IHL Expert",
+      "discipline": "stem-phd",
+      "track": "stem-phd",
+      "platform": "micro1",
+      "pay": "$50\u2013$90/hr",
+      "pay_hourly_low": 50,
+      "pay_hourly_high": 90,
+      "eligibility": "21 countries excluded",
+      "screening_format": "Screen: The Zara AI interview",
+      "url": "https://aitraining.jobs/jobs/military-operations-ihl-expert-d900227f405a?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "24c647f3-0efb-4536-ba80-ce0afba55913",
@@ -9657,6 +9670,19 @@
       "url": "https://aitraining.jobs/jobs/ai-quality-analyst-personalization-portuguese-5fad49ae54ac?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
+      "id": "a55a9df1-3e68-4392-9d95-327b343cfbaa",
+      "title": "Computational Linguist (French) - AI Training",
+      "discipline": "bilingual-tier1",
+      "track": "bilingual-tier1",
+      "platform": "Braintrust",
+      "pay": "$50\u2013$90/hr",
+      "pay_hourly_low": 50,
+      "pay_hourly_high": 90,
+      "eligibility": "Open in 50 countries",
+      "screening_format": "Screen: interview + skills check",
+      "url": "https://aitraining.jobs/jobs/computational-linguist-french-ai-training-a55a9df13e68?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
       "id": "a78eae35-0908-4fc7-8ba9-08a97fd4d5a2",
       "title": "Computational Linguist (German) - AI Training",
       "discipline": "bilingual-tier1",
@@ -9694,19 +9720,6 @@
       "eligibility": "Says open worldwide",
       "screening_format": "Screen: Short paid domain assessment",
       "url": "https://aitraining.jobs/jobs/linguistics-expert-5c0c8cbae62c?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
-      "id": "a55a9df1-3e68-4392-9d95-327b343cfbaa",
-      "title": "Computational Linguist (French) - AI Training",
-      "discipline": "bilingual-tier1",
-      "track": "bilingual-tier1",
-      "platform": "Braintrust",
-      "pay": "$50\u2013$90/hr",
-      "pay_hourly_low": 50,
-      "pay_hourly_high": 90,
-      "eligibility": "Open in 50 countries",
-      "screening_format": "Screen: interview + skills check",
-      "url": "https://aitraining.jobs/jobs/computational-linguist-french-ai-training-a55a9df13e68?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "31ff52a8-b050-48c9-aa7c-e064135c2c64",
@@ -9813,6 +9826,19 @@
       "url": "https://aitraining.jobs/jobs/ai-data-collection-contributor-swedish-sweden-2eb2a22b1ae2?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
+      "id": "e1b7dce6-df6a-4325-b817-978cdc05c9a6",
+      "title": "Localization Expert",
+      "discipline": "bilingual-tier1",
+      "track": "bilingual-tier1",
+      "platform": "Alpheva AI",
+      "pay": "$100\u2013$130/hr",
+      "pay_hourly_low": 100,
+      "pay_hourly_high": 130,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: Short paid domain assessment",
+      "url": "https://aitraining.jobs/jobs/localization-expert-e1b7dce6df6a?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
       "id": "88eb560a-a209-4b78-994a-7a125763f32e",
       "title": "AI Data Collection Contributor - Bulgarian (Bulgaria)",
       "discipline": "bilingual-tier1",
@@ -9852,19 +9878,6 @@
       "url": "https://aitraining.jobs/jobs/business-analyst-arabic-language-78aab765f37f?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "e1b7dce6-df6a-4325-b817-978cdc05c9a6",
-      "title": "Localization Expert",
-      "discipline": "bilingual-tier1",
-      "track": "bilingual-tier1",
-      "platform": "Alpheva AI",
-      "pay": "$100\u2013$130/hr",
-      "pay_hourly_low": 100,
-      "pay_hourly_high": 130,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/localization-expert-e1b7dce6df6a?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "23350808-6475-45d8-985d-96c55c3c209d",
       "title": "AI Data Collection Contributor - Italian (Switzerland)",
       "discipline": "bilingual-tier1",
@@ -9878,19 +9891,6 @@
       "url": "https://aitraining.jobs/jobs/ai-data-collection-contributor-italian-switzerland-233508086475?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "7dfea037-d7cb-450b-b6ea-a454a2877fd1",
-      "title": "AI Quality Analyst (Personalization) - Indonesian",
-      "discipline": "bilingual-tier1",
-      "track": "bilingual-tier1",
-      "platform": "Turing",
-      "pay": "$15/hr",
-      "pay_hourly_low": 15,
-      "pay_hourly_high": 15,
-      "eligibility": "30 countries excluded",
-      "screening_format": "Screen: AI interview",
-      "url": "https://aitraining.jobs/jobs/ai-quality-analyst-personalization-indonesian-7dfea037d7cb?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "41586f1b-5d70-41e9-a73a-ac5e7e654cd4",
       "title": "AI Data Collection Contributor - German",
       "discipline": "bilingual-tier1",
@@ -9902,6 +9902,19 @@
       "eligibility": "Only in Austria, Germany",
       "screening_format": "Screen: interview + skills check",
       "url": "https://aitraining.jobs/jobs/ai-data-collection-contributor-german-41586f1b5d70?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "7dfea037-d7cb-450b-b6ea-a454a2877fd1",
+      "title": "AI Quality Analyst (Personalization) - Indonesian",
+      "discipline": "bilingual-tier1",
+      "track": "bilingual-tier1",
+      "platform": "Turing",
+      "pay": "$15/hr",
+      "pay_hourly_low": 15,
+      "pay_hourly_high": 15,
+      "eligibility": "30 countries excluded",
+      "screening_format": "Screen: AI interview",
+      "url": "https://aitraining.jobs/jobs/ai-quality-analyst-personalization-indonesian-7dfea037d7cb?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "720ae27c-0ec1-4786-9de9-20fc4b3ced37",
@@ -9982,19 +9995,6 @@
       "url": "https://aitraining.jobs/jobs/ai-quality-analyst-personalization-russian-4f88d5ee6e12?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "d89e0991-32e5-4f8c-abb8-a0bd4bb00874",
-      "title": "AI Data Collection Contributor - French (Switzerland)",
-      "discipline": "bilingual-tier1",
-      "track": "bilingual-tier1",
-      "platform": "Braintrust",
-      "pay": "$30 fixed",
-      "pay_hourly_low": null,
-      "pay_hourly_high": null,
-      "eligibility": "Only in Switzerland",
-      "screening_format": "Screen: interview + skills check",
-      "url": "https://aitraining.jobs/jobs/ai-data-collection-contributor-french-switzerland-d89e099132e5?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "0b92ddc1-173e-4e4f-a26d-9756378bd8cd",
       "title": "AI Data Collection Contributor - French",
       "discipline": "bilingual-tier1",
@@ -10006,6 +10006,19 @@
       "eligibility": "Only in Canada, France, Morocco",
       "screening_format": "Screen: interview + skills check",
       "url": "https://aitraining.jobs/jobs/ai-data-collection-contributor-french-0b92ddc1173e?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "d89e0991-32e5-4f8c-abb8-a0bd4bb00874",
+      "title": "AI Data Collection Contributor - French (Switzerland)",
+      "discipline": "bilingual-tier1",
+      "track": "bilingual-tier1",
+      "platform": "Braintrust",
+      "pay": "$30 fixed",
+      "pay_hourly_low": null,
+      "pay_hourly_high": null,
+      "eligibility": "Only in Switzerland",
+      "screening_format": "Screen: interview + skills check",
+      "url": "https://aitraining.jobs/jobs/ai-data-collection-contributor-french-switzerland-d89e099132e5?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "ffb7fbc1-e801-4396-9a16-8244ec2d047a",
@@ -10216,19 +10229,6 @@
       "url": "https://aitraining.jobs/jobs/ai-data-collection-contributor-english-64264a849073?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "20fda234-1434-4ccf-9806-afccebfdc9aa",
-      "title": "Interpretation Expert",
-      "discipline": "bilingual-tier1",
-      "track": "bilingual-tier1",
-      "platform": "Alpheva AI",
-      "pay": "$120\u2013$150/hr",
-      "pay_hourly_low": 120,
-      "pay_hourly_high": 150,
-      "eligibility": "Says open worldwide",
-      "screening_format": "Screen: Short paid domain assessment",
-      "url": "https://aitraining.jobs/jobs/interpretation-expert-20fda2341434?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
-    },
-    {
       "id": "5ad2cf66-17ff-474e-8121-19a1899afae5",
       "title": "Business Analyst (Tagalog Language)",
       "discipline": "bilingual-tier1",
@@ -10281,17 +10281,17 @@
       "url": "https://aitraining.jobs/jobs/ai-data-collection-contributor-english-67e87463dc0d?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
-      "id": "b52af147-dad3-4476-a034-90d5bbe20398",
-      "title": "Business Analyst (Japanese Language)",
+      "id": "20fda234-1434-4ccf-9806-afccebfdc9aa",
+      "title": "Interpretation Expert",
       "discipline": "bilingual-tier1",
       "track": "bilingual-tier1",
-      "platform": "Turing",
-      "pay": null,
-      "pay_hourly_low": null,
-      "pay_hourly_high": null,
-      "eligibility": "30 countries excluded",
-      "screening_format": "Screen: AI interview",
-      "url": "https://aitraining.jobs/jobs/business-analyst-japanese-language-b52af147dad3?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+      "platform": "Alpheva AI",
+      "pay": "$120\u2013$150/hr",
+      "pay_hourly_low": 120,
+      "pay_hourly_high": 150,
+      "eligibility": "Says open worldwide",
+      "screening_format": "Screen: Short paid domain assessment",
+      "url": "https://aitraining.jobs/jobs/interpretation-expert-20fda2341434?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "6ee1faf7-3e78-4840-ba51-6393daaba220",
@@ -10305,6 +10305,19 @@
       "eligibility": "30 countries excluded",
       "screening_format": "Screen: AI interview",
       "url": "https://aitraining.jobs/jobs/business-analyst-thai-language-6ee1faf73e78?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "id": "b52af147-dad3-4476-a034-90d5bbe20398",
+      "title": "Business Analyst (Japanese Language)",
+      "discipline": "bilingual-tier1",
+      "track": "bilingual-tier1",
+      "platform": "Turing",
+      "pay": null,
+      "pay_hourly_low": null,
+      "pay_hourly_high": null,
+      "eligibility": "30 countries excluded",
+      "screening_format": "Screen: AI interview",
+      "url": "https://aitraining.jobs/jobs/business-analyst-japanese-language-b52af147dad3?utm_source=gh-specialists-2027&utm_medium=feed&utm_campaign=q1-2027-domain-experts"
     },
     {
       "id": "65b3dafe-9be9-4764-9d03-f03bfcdc757a",
